@@ -1,14 +1,186 @@
-# AC-101 — PORTUGUÊS INSTRUMENTAL
-# CURSO TÉCNICO DE NÍVEL MÉDIO EM ANÁLISES CLÍNICAS — PRÉ-CURSO CAMPUS IA (200 HORAS NO PRÉ-CURSO)
-# MÓDULO: Módulo I — Básico | CARGA HORÁRIA PRÉ-CURSO: 10 HORAS
-# REFERÊNCIA DOCUMENTAL: Matriz Curricular CETAM (não confundir carga horária oficial com a carga de 10h por disciplina do pré-curso).
+CURSO TÉCNICO DE NÍVEL MÉDIO EM ANÁLISES CLÍNICAS — PRÉ-CURSO CAMPUS IA
 
---- Página 1: Secao 1: Contextualizacao e Ementa Tecnica — Português Instrumental
-Leitura crítica, interpretação de protocolos laboratoriais, redação técnica clara, coesão e terminologia aplicada à área de saúde e análises clínicas. No Pre-Curso CAMPUS IA, esta unidade curricular possui carga horaria padronizada de 10 horas, preparando o estudante com fundamentos teoricos, terminologia tecnica e boas praticas laboratoriais antes ou em paralelo a formacao oficial da matriz CETAM.
+PORTUGUÊS INSTRUMENTAL
+Livro didático • Comunicação, leitura, escrita e linguagem profissional
+Material didático para o Pré-Curso Campus IA • Curso Técnico de Nível Médio em Análises Clínicas
 
---- Página 2: Secao 2: Competencias Profissionais e Procedimentos Operacionais (POP)
-Competencias centrais desta unidade: Interpretar manuais de equipamentos, bulas de reagentes e Procedimentos Operacionais Padrão (POPs); Redigir comunicações técnicas, registros de ocorrência e sínteses laboratoriais com precisão gramatical; Aplicar terminologia científica e normas ortográficas na documentação clínica. Todo procedimento laboratorial deve seguir Procedimentos Operacionais Padrao (POPs), respeitando as fases pre-analitica, analitica e pos-analitica, bem como rastreabilidade documental e normas sanitarias vigentes (RDC ANVISA e NR-32).
 
---- Página 3: Secao 3: Controle de Qualidade, Biosseguranca e Correlacao Clinica
-A seguranca do paciente e a confiabilidade diagnostica dependem de identificacao correta em dois passos, uso rigoroso de EPIs e EPCs, calibracao periodica de equipamentos, monitoramento de controles internos (CIQ / regras de Westgard) e sigilo profissional em conformidade com a LGPD.
+SUMÁRIO
+APRESENTAÇÃO
+CAPÍTULO 1 — COMUNICAÇÃO E LINGUAGEM
+CAPÍTULO 2 — LÍNGUA, FALA E VARIAÇÃO LINGUÍSTICA
+CAPÍTULO 3 — LEITURA E INTERPRETAÇÃO DE TEXTOS
+CAPÍTULO 4 — TIPOLOGIA E GÊNEROS TEXTUAIS
+CAPÍTULO 5 — COESÃO E COERÊNCIA
+CAPÍTULO 6 — ORTOGRAFIA E ACENTUAÇÃO
+CAPÍTULO 7 — CLASSES DE PALAVRAS E ESTRUTURA DA FRASE
+CAPÍTULO 8 — PONTUAÇÃO E CLAREZA TEXTUAL
+CAPÍTULO 9 — PRODUÇÃO DE TEXTOS
+CAPÍTULO 10 — PORTUGUÊS INSTRUMENTAL NO AMBIENTE PROFISSIONAL
+CAPÍTULO 11 — COMUNICAÇÃO TÉCNICA E CIENTÍFICA
+CAPÍTULO 12 — REVISÃO GERAL E GABARITO
 
+
+APRESENTAÇÃO
+Boas-vindas
+Este livro foi preparado para apoiar o desenvolvimento das habilidades de leitura, interpretação e produção textual necessárias à vida acadêmica e profissional. O estudo do Português Instrumental ajuda o estudante a compreender instruções, organizar ideias, comunicar informações e produzir textos claros.
+Como utilizar este livro
+Leia os conceitos, observe os exemplos, realize as atividades e confira o gabarito ao final. Sempre que possível, reescreva suas respostas após a correção. A aprendizagem da língua acontece com prática, leitura e revisão.
+Objetivos de aprendizagem
+Ao final, espera-se que o estudante consiga compreender textos de diferentes gêneros, identificar informações explícitas e implícitas, reconhecer recursos de coesão e coerência, aplicar convenções básicas da escrita e produzir textos adequados a situações acadêmicas e profissionais.
+CAPÍTULO 1 — COMUNICAÇÃO E LINGUAGEM
+1.1 O que é comunicação?
+Comunicação é o processo pelo qual pessoas compartilham informações, ideias, sentimentos ou instruções. Para que a comunicação seja eficiente, a mensagem precisa ser compreendida pelo interlocutor.
+1.2 Elementos da comunicação
+Emissor: quem produz a mensagem. Receptor: quem a recebe. Mensagem: conteúdo transmitido. Código: sistema de sinais utilizado, como a língua portuguesa. Canal: meio pelo qual a mensagem circula, como fala, papel ou mensagem digital. Contexto: situação em que a comunicação ocorre.
+1.3 Linguagem verbal e não verbal
+A linguagem verbal utiliza palavras, faladas ou escritas. A linguagem não verbal utiliza gestos, expressões faciais, imagens, símbolos e sinais. Em muitas situações, as duas formas aparecem juntas.
+Exemplo aplicado
+Uma orientação escrita sobre o horário de atendimento é linguagem verbal. Um símbolo de silêncio colocado na recepção é linguagem não verbal. A combinação de texto e símbolo pode tornar a informação mais acessível.
+Atividade
+Identifique emissor, receptor, mensagem e canal na situação: uma professora envia pelo ambiente virtual um aviso sobre a entrega de uma atividade.
+CAPÍTULO 2 — LÍNGUA, FALA E VARIAÇÃO LINGUÍSTICA
+2.1 Língua e fala
+A língua é um sistema compartilhado por uma comunidade. A fala é uma realização individual e concreta desse sistema. A escrita também é uma forma de uso da língua, com convenções próprias.
+2.2 Variação linguística
+A língua varia conforme região, grupo social, época e situação comunicativa. Essas diferenças são naturais e fazem parte da diversidade linguística. Não se deve confundir variação com falta de capacidade intelectual.
+2.3 Adequação da linguagem
+A escolha das palavras depende do público, do objetivo e do contexto. Em conversas informais, expressões coloquiais podem ser adequadas. Em relatórios, solicitações formais e documentos acadêmicos, recomenda-se linguagem objetiva e compatível com o gênero textual.
+Atividade
+Reescreva a frase informal 'A gente viu que o papel tá faltando' em uma forma adequada a um registro profissional.
+CAPÍTULO 3 — LEITURA E INTERPRETAÇÃO DE TEXTOS
+3.1 Estratégias de leitura
+Antes de ler, observe título, autoria, fonte e organização. Durante a leitura, identifique palavras-chave, tema e informações relevantes. Depois, resuma a ideia central e verifique se a interpretação está apoiada no texto
+3.2 Tema e ideia principal
+Tema é o assunto geral. Ideia principal é a informação central que o texto apresenta sobre esse assunto. Um texto pode conter detalhes, exemplos e explicações que apoiam a ideia principal
+3.3 Informação explícita e implícita
+Informação explícita está declarada diretamente. Informação implícita é compreendida por pistas do texto e pelo contexto; sua interpretação deve ser justificada, não baseada apenas em opinião
+Texto para leitura
+A organização de documentos e a leitura cuidadosa de instruções contribuem para a rotina acadêmica. Ao receber uma orientação, o estudante deve identificar o prazo, o formato solicitado e os critérios de entrega. Em caso de dúvida, é importante pedir esclarecimento antes de enviar o trabalho.
+Questões
+1) Qual é o tema do texto? 2) Cite duas informações explícitas. 3) Por que é recomendável esclarecer dúvidas antes da entrega? 4) Sugira um título adequado
+CAPÍTULO 4 — TIPOLOGIA E GÊNEROS TEXTUAIS
+4.1 Tipos textuais
+Narração apresenta acontecimentos; descrição caracteriza pessoas, objetos ou situações; exposição explica ou informa; argumentação defende um ponto de vista; injunção orienta ações por meio de instruções
+4.2 Gêneros textuais
+Gêneros são formas de texto utilizadas em situações sociais específicas. Exemplos: notícia, e-mail, relatório, aviso, manual, resumo, formulário, artigo e protocolo de instruções
+4.3 Reconhecendo o gênero
+Para identificar um gênero, observe finalidade, público, linguagem, estrutura e meio de circulação. Um relatório, por exemplo, registra informações de forma organizada e objetiva
+Atividade
+Associe: (a) manual de procedimento; (b) notícia; (c) resumo; (d) e-mail formal. Finalidades: informar um acontecimento; orientar etapas; condensar ideias principais; comunicar-se formalmente
+CAPÍTULO 5 — COESÃO E COERÊNCIA
+5.1 Coerência
+Coerência é a organização lógica das ideias. Um texto coerente mantém relação entre o tema, as informações e a conclusão, sem contradições que prejudiquem a compreensão
+5.2 Coesão
+Coesão é a ligação entre palavras, frases e parágrafos. Pode ocorrer por repetição controlada, substituição de termos e uso de conectivos
+5.3 Conectivos úteis
+Adição: além disso, também. Oposição: porém, entretanto. Causa: porque, visto que. Consequência: portanto, por isso. Sequência: primeiro, em seguida, por fim
+Exemplo
+A atividade foi concluída; portanto, o arquivo foi enviado. O conectivo portanto indica consequência
+Atividade
+Complete com conectivos adequados: 'O texto estava bem organizado, ____ apresentava alguns erros de pontuação. ____ foi revisado antes da entrega.'
+CAPÍTULO 6 — ORTOGRAFIA E ACENTUAÇÃO
+6.1 Ortografia
+Ortografia é o conjunto de convenções que orienta a escrita correta das palavras. Em caso de dúvida, consulte um dicionário confiável e observe o uso em textos revisados
+6.2 Acentuação
+Acentos gráficos indicam características da pronúncia e seguem regras. É importante reconhecer palavras oxítonas, paroxítonas e proparoxítonas e consultar as regras vigentes quando necessário
+6.3 Dúvidas frequentes
+Mas indica oposição; mais indica quantidade ou intensidade. Há pode indicar tempo passado ou existência; a pode indicar tempo futuro ou distância. Por que costuma aparecer em perguntas; porque em respostas explicativas; por quê no fim de pergunta; porquê como substantivo
+Atividade
+Complete: 'Não compreendi ____ o formulário foi devolvido. A resposta foi enviada ____ faltava uma informação.'
+CAPÍTULO 7 — CLASSES DE PALAVRAS E ESTRUTURA DA FRASE
+7.1 Classes de palavras
+Substantivo nomeia seres, objetos, lugares ou ideias. Adjetivo caracteriza. Verbo expressa ação, estado ou fenômeno. Pronome acompanha ou substitui nomes. Advérbio modifica verbo, adjetivo ou outro advérbio. Preposição e conjunção estabelecem relações
+7.2 Sujeito e predicado
+Sujeito é o termo sobre o qual se declara algo. Predicado é aquilo que se declara sobre o sujeito. Identificar esses elementos ajuda a construir frases claras
+7.3 Concordância
+A concordância verbal relaciona o verbo ao sujeito. A concordância nominal relaciona nomes e seus determinantes. Em textos formais, revise se as formas estão de acordo
+Exemplo
+Os estudantes entregaram os relatórios. Sujeito: os estudantes. Predicado: entregaram os relatórios
+Atividade
+Corrija: 'As orientações foi enviada aos aluno.'
+CAPÍTULO 8 — PONTUAÇÃO E CLAREZA TEXTUAL
+8.1 Ponto final
+Indica o encerramento de uma declaração. Use-o para separar ideias completas
+8.2 Vírgula
+A vírgula pode separar itens de uma enumeração, marcar certos deslocamentos e isolar explicações. Não separe sujeito e verbo por vírgula sem justificativa sintática
+8.3 Dois-pontos e ponto e vírgula
+Dois-pontos introduzem explicações, exemplos ou listas. Ponto e vírgula pode separar partes de uma enumeração complexa ou orações relacionadas
+Exemplo
+Materiais necessários: caderno, caneta e documento de identificação
+Atividade
+Pontue: 'Para a aula o estudante deverá trazer caderno caneta e o texto indicado'
+CAPÍTULO 9 — PRODUÇÃO DE TEXTOS
+9.1 Planejamento
+Antes de escrever, defina objetivo, leitor, gênero e ideia central. Organize as informações em uma sequência: introdução, desenvolvimento e conclusão, quando o gênero exigir
+9.2 Parágrafo
+Um parágrafo desenvolve uma ideia principal com frases de apoio. Evite reunir muitas ideias diferentes em um único parágrafo
+9.3 Revisão
+Revise conteúdo, organização, clareza, ortografia, pontuação e adequação ao leitor. Leia em voz baixa para perceber trechos confusos
+9.4 Resumo
+O resumo apresenta as ideias essenciais de um texto de forma breve e fiel. Não deve acrescentar opiniões pessoais nem copiar grandes trechos sem indicação
+Atividade de escrita
+Produza um parágrafo de 8 a 10 linhas explicando por que a comunicação clara é importante na formação técnica. Inclua uma ideia principal, duas justificativas e uma frase de fechamento
+CAPÍTULO 10 — PORTUGUÊS INSTRUMENTAL NO AMBIENTE PROFISSIONAL
+10.1 Comunicação no trabalho
+A comunicação profissional deve ser clara, respeitosa, objetiva e adequada ao interlocutor. Informações importantes precisam ser organizadas e verificáveis
+10.2 E-mail formal
+Um e-mail formal apresenta assunto específico, saudação, objetivo, informações necessárias, despedida e identificação. Evite abreviações informais e mensagens vagas
+10.3 Avisos e instruções
+Avisos devem destacar o que será feito, por quem, quando e onde. Instruções devem apresentar etapas em ordem lógica e utilizar verbos de ação
+Modelo de e-mail
+Assunto: Solicitação de orientação sobre atividade. Prezada professora, gostaria de confirmar o formato de entrega da atividade da unidade 3. Agradeço pela atenção. Atenciosamente, [nome do estudante]
+Atividade
+Escreva um e-mail formal solicitando esclarecimento sobre o prazo de uma atividade
+CAPÍTULO 11 — COMUNICAÇÃO TÉCNICA E CIENTÍFICA
+11.1 Linguagem técnica
+Textos técnicos priorizam precisão, clareza e consistência. Termos específicos devem ser utilizados com sentido adequado e, quando necessário, explicados
+11.2 Relatório
+Um relatório registra uma atividade ou observação de forma organizada. A estrutura pode incluir título, objetivo, procedimentos, resultados ou observações, conclusão e referências, conforme a orientação da instituição
+11.3 Ética na escrita
+Não invente dados, não altere informações para produzir uma conclusão desejada e não divulgue dados pessoais sem autorização. Ao utilizar ideias ou informações de fontes, indique a referência conforme as orientações acadêmicas
+Exemplo educacional
+Em uma atividade simulada, registre apenas o que foi observado no exercício. Diferencie observação, interpretação e conclusão. O exemplo é didático e não substitui protocolos institucionais ou orientação profissional
+Atividade
+Elabore um relatório curto de uma prática escolar fictícia, com objetivo, procedimento, observação e conclusão. Use dados inventados e identifique-os como simulados
+CAPÍTULO 12 — REVISÃO GERAL E GABARITO
+Revisão
+Comunicação envolve emissor, receptor, mensagem, código, canal e contexto. A leitura exige identificar tema e ideias principais. A produção textual requer planejamento, organização e revisão. A linguagem deve ser adequada à situação e ao gênero
+Exercícios
+1) Cite três elementos da comunicação. 2) Diferencie linguagem verbal e não verbal. 3) Explique tema e ideia principal. 4) Dê um exemplo de gênero injuntivo. 5) Diferencie coesão e coerência. 6) Complete: 'Estudou, ____ realizou a atividade.' 7) Corrija: 'Os documento foi entregue.' 8) Escreva uma saudação apropriada para e-mail formal. 9) Indique duas etapas de revisão textual. 10) Por que é importante referenciar fontes?
+Gabarito sugerido
+1) Emissor, receptor, mensagem, código, canal ou contexto. 2) Verbal utiliza palavras; não verbal utiliza sinais, gestos ou imagens. 3) Tema é assunto; ideia principal é a informação central sobre ele. 4) Manual ou instrução. 5) Coesão liga partes do texto; coerência organiza o sentido lógico. 6) portanto/assim. 7) Os documentos foram entregues. 8) Prezado(a) [nome] ou Prezada professora. 9) Revisar conteúdo e organização; revisar ortografia e pontuação. 10) Para reconhecer autoria e permitir consulta à fonte.
+Referências de consulta
+BECHARA, Evanildo. Moderna gramática portuguesa. Rio de Janeiro: Nova Fronteira. Consulte a edição disponível na biblioteca. BRASIL. Ministério da Educação. Materiais e orientações de língua portuguesa disponíveis no portal oficial. Dicionários de língua portuguesa e manuais de redação institucional também podem apoiar a revisão. As referências devem ser completadas conforme a edição efetivamente consultada.
+
+
+SEQUÊNCIA DIDÁTICA — PLANEJAMENTO DE AULAS
+Sugestão de organização para nove encontros. A carga horária pode ser ajustada pelo docente.
+Aula 1 — Comunicação e linguagem
+Conteúdo: Elementos da comunicação; verbal e não verbal
+Atividade/resultado esperado: Analisar situações comunicativas
+Aula 2 — Língua e variação
+Conteúdo: Língua, fala, variação e adequação
+Atividade/resultado esperado: Reescrever registro informal em formal
+Aula 3 — Leitura e interpretação
+Conteúdo: Tema, ideia principal, explícito e implícito
+Atividade/resultado esperado: Interpretar texto contextualizado
+Aula 4 — Gêneros textuais
+Conteúdo: Tipos e gêneros; finalidade e público
+Atividade/resultado esperado: Classificar gêneros e finalidades
+Aula 5 — Coesão e coerência
+Conteúdo: Conectivos, progressão e sentido
+Atividade/resultado esperado: Completar e revisar parágrafos
+Aula 6 — Ortografia e gramática
+Conteúdo: Acentuação, classes e concordância
+Atividade/resultado esperado: Corrigir frases
+Aula 7 — Pontuação e escrita
+Conteúdo: Pontuação, parágrafo e resumo
+Atividade/resultado esperado: Produzir e revisar texto
+Aula 8 — Comunicação profissional
+Conteúdo: E-mail, aviso, relatório e ética
+Atividade/resultado esperado: Produzir texto técnico simulado
+Aula 9 — Avaliação e revisão
+Conteúdo: Exercícios integrados
+Atividade/resultado esperado: Avaliação final e devolutiva
+CAMPUS IA • Português Instrumental • Material de apoio educacional
