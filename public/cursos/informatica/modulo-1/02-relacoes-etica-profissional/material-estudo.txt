@@ -1,0 +1,54 @@
+# TI-102 — RELAÇÕES INTERPESSOAIS E ÉTICA PROFISSIONAL
+# Técnico de Nível Médio em Informática — Pré-Curso CAMPUS IA (200 HORAS NA CAMPUS IA)
+# MÓDULO: Módulo I | CARGA HORÁRIA CAMPUS IA: 10 HORAS
+# REFERÊNCIA CURRICULAR OFICIAL: Matriz de 1.200 horas totais (400h por módulo), preservada apenas como referência curricular.
+
+--- Página 1: Secao 1: Ementa, Topicos e Subtopicos — TI-102: Relações Interpessoais e Ética Profissional
+Comunicação assertiva em equipes de TI, trabalho colaborativo, postura ética diante de dados confidenciais, propriedade intelectual, LGPD aplicada à tecnologia e responsabilidade socioambiental.
+
+Topicos estruturados:
+1.1 Comunicação assertiva, escuta ativa e postura profissional no atendimento de TI
+1.2 Trabalho em equipe, feedback construtivo e gestão de conflitos técnicos
+1.3 Ética digital, sigilo de informações, propriedade intelectual e LGPD (Lei 13.709/2018)
+1.4 TI Verde, acessibilidade digital e responsabilidade socioambiental
+
+Competencias esperadas:
+- Praticar comunicação empática, escuta ativa e colaboração com usuários e equipes técnicas
+- Aplicar princípios éticos, sigilo de informações e conformidade com a LGPD no exercício profissional
+- Gerenciar conflitos e demandas de atendimento com postura respeitosa e inclusiva
+
+--- Página 2: Secao 2: Explicacao Didatica, Exemplo Pratico e Aplicacoes Profissionais
+Exemplo prático de atendimento ético: ao receber um chamado de lentidão em estação do setor financeiro, o técnico solicita acesso consentido, oculta relatórios confidenciais da tela, registra apenas os logs técnicos do processo no sistema de chamados e encaminha baterias inservíveis para coleta de logística reversa certificada.
+
+Aplicacoes profissionais:
+Atendimento presencial e remoto em equipes de suporte, tratamento adequado de incidentes envolvendo dados pessoais e relacionamento com clientes internos e externos.
+
+--- Página 3: Secao 3: Atividades de Fixacao, Exercicios Praticos e Recursos Complementares
+Exercicios praticos:
+Exercício 1: Reescreva 3 mensagens técnicas cheias de jargões em orientações claras para um usuário iniciante.
+Exercício 2: Identifique 4 dados pessoais sensíveis que exigem proteção estrita segundo a LGPD em sistemas escolares.
+
+Materiais complementares e status de videoaula:
+Leitura complementar: Cartilha de Boas Práticas da ANPD (LGPD) e Política Nacional de Resíduos Sólidos. Videoaula expositiva institucional: pendente de gravação pelo estúdio.
+
+--- Página 4: Secao 4: Questionario de Avaliacao e Gabarito Comentado
+1. Um técnico de suporte acessa um computador corporativo para corrigir falha de rede e visualiza planilhas confidenciais de clientes. Qual é a conduta ética e legal obrigatória?
+  A) Copiar os arquivos para backup pessoal caso o cliente peça depois.
+  B) Manter sigilo absoluto, acessar somente o estritamente necessário ao chamado e respeitar a LGPD.
+  C) Comentar os dados observados com colegas no intervalo.
+Gabarito: Alternativa B
+
+2. Na comunicação com usuários sem formação técnica, o que caracteriza um atendimento assertivo?
+  A) Utilizar siglas complexas para demonstrar superioridade técnica.
+  B) Ouvir com empatia, explicar em linguagem clara e confirmar se o usuário conseguiu executar a orientação.
+  C) Encerrar o chamado sem validar o funcionamento da solução.
+Gabarito: Alternativa B
+
+3. Qual prática contribui para a responsabilidade socioambiental na área de Informática (TI Verde)?
+  A) Descartar baterias e placas queimadas no lixo orgânico comum.
+  B) Destinar resíduos eletroeletrônicos para pontos de logística reversa e reciclagem certificada.
+  C) Manter servidores ociosos ligados sem gerenciamento de energia.
+Gabarito: Alternativa B
+
+Criterio de correcao e justificativa: A atuação ética em TI combina sigilo e conformidade com a LGPD, comunicação clara sem jargões excludentes e descarte ambientalmente correto de lixo eletrônico. (Nota minima 7,0 na plataforma CAMPUS IA).
+

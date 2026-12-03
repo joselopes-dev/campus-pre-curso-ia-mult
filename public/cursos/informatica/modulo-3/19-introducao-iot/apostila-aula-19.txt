@@ -1,0 +1,54 @@
+# TI-306 — INTRODUÇÃO À INTERNET DAS COISAS (IOT)
+# Técnico de Nível Médio em Informática — Pré-Curso CAMPUS IA (200 HORAS NA CAMPUS IA)
+# MÓDULO: Módulo III | CARGA HORÁRIA CAMPUS IA: 10 HORAS
+# REFERÊNCIA CURRICULAR OFICIAL: Matriz de 1.200 horas totais (400h por módulo), preservada apenas como referência curricular.
+
+--- Página 1: Secao 1: Ementa, Topicos e Subtopicos — TI-306: Introdução à Internet das Coisas (IoT)
+Arquitetura IoT (camadas de sensoriamento, rede, processamento e aplicação), microcontroladores (ESP32/Arduino), sensores e atuadores, protocolos leves (MQTT, HTTP), telemetria em nuvem e segurança em dispositivos IoT.
+
+Topicos estruturados:
+1.1 Arquitetura em camadas de IoT: sensoriamento, rede/gateway, nuvem e aplicação
+1.2 Microcontroladores (ESP32/Arduino), entradas digitais/analógicas (GPIO/ADC) e atuadores
+1.3 Protocolos de comunicação IoT: MQTT (Broker, Publish/Subscribe, QoS) e HTTP/REST
+1.4 Segurança em IoT: troca de credenciais padrão, TLS, atualização OTA e segmentação de rede
+
+Competencias esperadas:
+- Compreender o fluxo ponta a ponta entre sensores, microcontroladores, rede e aplicações em nuvem
+- Modelar comunicação publish/subscribe via protocolo MQTT para coleta de telemetria
+- Identificar vulnerabilidades típicas em dispositivos IoT e aplicar medidas básicas de proteção
+
+--- Página 2: Secao 2: Explicacao Didatica, Exemplo Pratico e Aplicacoes Profissionais
+Exemplo prático de fluxo MQTT: um ESP32 conectado a um sensor de temperatura publica JSON `{"sala":"lab-01","temp":24.8}` a cada 30s no tópico `campus/lab01/telemetria` com autenticação TLS no Broker MQTT. Um serviço consumidor assina `campus/+/telemetria`, grava no banco e dispara alerta se `temp > 30`.
+
+Aplicacoes profissionais:
+Monitoramento ambiental de salas de servidores (temperatura/umidade), automação predial, agricultura inteligente e telemetria industrial.
+
+--- Página 3: Secao 3: Atividades de Fixacao, Exercicios Praticos e Recursos Complementares
+Exercicios praticos:
+Exercício 1: Desenhe a hierarquia de tópicos MQTT para monitorar temperatura e energia em 3 laboratórios distintos.
+Exercício 2: Liste 4 medidas essenciais de segurança ao colocar dispositivos IoT na rede corporativa.
+
+Materiais complementares e status de videoaula:
+Leitura complementar: Especificação MQTT v5.0 e documentação oficial Espressif ESP32. Videoaula expositiva institucional: pendente de gravação pelo estúdio.
+
+--- Página 4: Secao 4: Questionario de Avaliacao e Gabarito Comentado
+1. Em uma solução de Internet das Coisas (IoT) usando o protocolo MQTT, como funciona o modelo de comunicação?
+  A) Baseado em Publish/Subscribe intermediado por um Broker, onde sensores publicam em tópicos e aplicações assinam os tópicos de interesse.
+  B) Exclusivamente por impressão física de gráficos em papel.
+  C) Sem uso de qualquer endereço de rede ou servidor intermediário.
+Gabarito: Alternativa A
+
+2. Qual é a função de um transdutor/sensor (ex.: DHT22 de temperatura e umidade) conectado a um microcontrolador como o ESP32?
+  A) Captar grandezas físicas do ambiente e convertê-las em sinais elétricos/digitais para leitura e transmissão.
+  B) Substituir o banco de dados PostgreSQL na nuvem.
+  C) Compilar aplicações web em CSS.
+Gabarito: Alternativa A
+
+3. Qual falha grave de segurança é comum em dispositivos IoT mal configurados e como evitá-la?
+  A) Manter senhas padrão de fábrica e tráfego sem TLS; deve-se exigir credenciais únicas, firmware atualizado e comunicação criptografada.
+  B) Desligar o sensor durante a noite.
+  C) Usar cabos de cor diferente na bancada.
+Gabarito: Alternativa A
+
+Criterio de correcao e justificativa: MQTT desacopla produtores e consumidores via Broker em tópicos, sensores convertem grandezas físicas em telemetria e segurança IoT começa removendo credenciais padrão e usando TLS. (Nota minima 7,0 na plataforma CAMPUS IA).
+

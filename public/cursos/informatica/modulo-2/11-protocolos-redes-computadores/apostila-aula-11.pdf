@@ -1,0 +1,181 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 6 0 R 9 0 R 12 0 R] /Count 4 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1462 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([TI-204: PROTOCOLOS DE REDES DE COMPUTADORES - PAGINA 1]) '
+(Tecnico de Nivel Medio em Informatica   Pre-Curso CAMPUS IA \(200H NA CAMPUS) '
+(IA | MATRIZ OFICIAL 1.200H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL   PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Curricular Oficial: 1.200h \(400h/modulo\) | Pre-Curso CAMPUS IA:) '
+(200h \(20 x 10h\)) '
+(Secao 1: Ementa, Topicos e Subtopicos   TI-204: Protocolos de Redes de) '
+(Computadores) '
+(Modelos OSI e TCP/IP, encapsulamento, enderecamento IPv4 e IPv6, mascaras e) '
+(sub-redes CIDR, ARP, ICMP, TCP versus UDP, portas logicas e ferramentas de) '
+(diagnostico \(ping, traceroute, ip/ss, nslookup\).) '
+(Topicos estruturados:) '
+(1.1 Comparacao entre o Modelo OSI \(7 camadas\) e a Arquitetura TCP/IP \(4/5) '
+(camadas\)) '
+(1.2 Encapsulamento de dados: quadros, pacotes, segmentos e portas logicas) '
+(bem conhecidas) '
+(1.3 Enderecamento IPv4, mascaras de sub-rede, notacao CIDR \(/24, /25, /26\) e) '
+(introducao ao IPv6) '
+(1.4 Protocolos TCP, UDP, ARP, ICMP e ferramentas de diagnostico \(ping,) '
+(traceroute, ip addr, ss\)) '
+(Competencias esperadas:) '
+(- Correlacionar camadas dos modelos OSI e TCP/IP aos respectivos protocolos) '
+(e unidades de dados) '
+(- Calcular enderecos de rede, broadcast e faixas de hosts em sub-redes IPv4) '
+(CIDR) '
+(- Utilizar utilitarios de diagnostico de rede para identificar falhas de) '
+(roteamento e conectividade) '
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 8 0 R >> >> >>
+endobj
+7 0 obj
+<< /Length 923 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([TI-204: PROTOCOLOS DE REDES DE COMPUTADORES - PAGINA 2]) '
+(Tecnico de Nivel Medio em Informatica   Pre-Curso CAMPUS IA \(200H NA CAMPUS) '
+(IA | MATRIZ OFICIAL 1.200H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL   PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Curricular Oficial: 1.200h \(400h/modulo\) | Pre-Curso CAMPUS IA:) '
+(200h \(20 x 10h\)) '
+(Secao 2: Explicacao Didatica, Exemplo Pratico e Aplicacoes Profissionais) '
+(Exemplo pratico de sub-rede CIDR: dada a rede `192.168.50.0/26`, a mascara e) '
+(`255.255.255.192`. O tamanho do bloco e 256 - 192 = 64 enderecos por) '
+(sub-rede. A primeira sub-rede vai de `.0` \(rede\) ate `.63` \(broadcast\), com) '
+(62 IPs validos para hosts \(`.1` a `.62`\).) '
+(Aplicacoes profissionais:) '
+(Planejamento de enderecamento IP em redes corporativas, leitura de trafego e) '
+(solucao sistematica de falhas de conectividade.) '
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 10 0 R /Resources << /Font << /F1 11 0 R >> >> >>
+endobj
+10 0 obj
+<< /Length 992 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([TI-204: PROTOCOLOS DE REDES DE COMPUTADORES - PAGINA 3]) '
+(Tecnico de Nivel Medio em Informatica   Pre-Curso CAMPUS IA \(200H NA CAMPUS) '
+(IA | MATRIZ OFICIAL 1.200H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL   PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Curricular Oficial: 1.200h \(400h/modulo\) | Pre-Curso CAMPUS IA:) '
+(200h \(20 x 10h\)) '
+(Secao 3: Atividades de Fixacao, Exercicios Praticos e Recursos) '
+(Complementares) '
+(Exercicios praticos:) '
+(Exercicio 1: Divida a rede `10.20.0.0/24` em 4 sub-redes iguais \(/26\)) '
+(listando rede, primeiro host, ultimo host e broadcast.) '
+(Exercicio 2: Associe as portas padrao 22, 53, 80, 443 e 5432 aos respectivos) '
+(protocolos e aplicacoes.) '
+(Materiais complementares e status de videoaula:) '
+(Leitura complementar: RFCs fundamentais do IETF e guias de Wireshark /) '
+(tcpdump para analise de pacotes. Videoaula expositiva institucional:) '
+(pendente de gravacao pelo estudio.) '
+ET
+endstream
+endobj
+11 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 13 0 R /Resources << /Font << /F1 14 0 R >> >> >>
+endobj
+13 0 obj
+<< /Length 1568 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([TI-204: PROTOCOLOS DE REDES DE COMPUTADORES - PAGINA 4]) '
+(Tecnico de Nivel Medio em Informatica   Pre-Curso CAMPUS IA \(200H NA CAMPUS) '
+(IA | MATRIZ OFICIAL 1.200H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL   PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Curricular Oficial: 1.200h \(400h/modulo\) | Pre-Curso CAMPUS IA:) '
+(200h \(20 x 10h\)) '
+(Secao 4: Questionario de Avaliacao e Gabarito Comentado) '
+(1. Em uma sub-rede IPv4 `192.168.10.0/24`, quantos enderecos sao utilizaveis) '
+(para hosts finais?) '
+(A\) 256 enderecos.) '
+(B\) 254 enderecos \(excluindo o endereco de rede .0 e o broadcast .255\).) '
+(C\) 128 enderecos.) '
+(Gabarito: Alternativa B) '
+(2. Qual diferenca principal distingue os protocolos de transporte TCP e UDP?) '
+(A\) TCP e orientado a conexao com garantia de entrega e ordenacao \(ex.:) '
+(HTTPS, SSH\); UDP nao estabelece conexao e prioriza baixa latencia \(ex.: DNS,) '
+(streaming\).) '
+(B\) UDP sempre criptografa pacotes e TCP nao usa portas.) '
+(C\) Ambos operam exclusivamente na camada fisica.) '
+(Gabarito: Alternativa A) '
+(3. Qual utilitario de diagnostico verifica conectividade IP basica) '
+(utilizando mensagens Echo Request/Reply do protocolo ICMP?) '
+(A\) ping) '
+(B\) chmod) '
+(C\) tar) '
+(Gabarito: Alternativa A) '
+(Criterio de correcao e justificativa: Uma rede /24 possui 256 IPs totais e) '
+(254 validos para hosts; TCP garante confiabilidade enquanto UDP prioriza) '
+(agilidade; e `ping` testa alcance via ICMP. \(Nota minima 7,0 na plataforma) '
+(CAMPUS IA\).) '
+ET
+endstream
+endobj
+14 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 15
+0000000000 65535 f 
+0000000009 0000 n 
+0000000058 0000 n 
+0000000134 0000 n 
+0000000260 0000 n 
+0000001774 0000 n 
+0000001871 0000 n 
+0000001997 0000 n 
+0000002971 0000 n 
+0000003068 0000 n 
+0000003196 0000 n 
+0000004240 0000 n 
+0000004338 0000 n 
+0000004467 0000 n 
+0000006088 0000 n 
+trailer
+<< /Size 15 /Root 1 0 R >>
+startxref
+6186
+%%EOF

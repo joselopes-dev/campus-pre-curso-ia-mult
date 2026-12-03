@@ -1,0 +1,58 @@
+# JD-107 — PRÁTICA PROFISSIONAL SUPERVISIONADA I
+# Curso Técnico de Nível Médio em Programação de Jogos Digitais — Pré-Curso CAMPUS IA (190 HORAS NA CAMPUS IA)
+# MÓDULO: Módulo I | CARGA HORÁRIA CAMPUS IA: 10 HORAS
+# Referência Documental: Matriz Curricular CETAM (1.000h totais na matriz oficial; 60h neste componente como referência documental).
+
+--- Página 1: Secao 1: Ementa, Topicos e Competencias — JD-107: Prática Profissional Supervisionada I
+Projeto integrador do Módulo I: concepção de GDD enxuto, produção de assets visuais 2D e implementação de protótipo jogável com movimentação vetorial, colisão e pontuação documentados. Referência oficial na matriz CETAM: 60h (padronizada em 10h no pré-curso CAMPUS IA).
+
+Referencia oficial do componente na Matriz Curricular CETAM: 60h (padronizada em 10h no pre-curso CAMPUS IA).
+
+Topicos estruturados:
+7.1 Integracao dos fundamentos do Modulo I em um projeto jogavel 2D de escopo controlado
+7.2 Organizacao de repositorio Git (.gitignore, pastas src/, assets/, docs/) e README instrucional
+7.3 Construcao de prototipo funcional com loop, entrada responsiva, movimento vetorial, colisoes e placar
+7.4 Conducao de sessao de playtest supervisionado e registro de melhorias aplicadas
+7.5 Apresentacao tecnica do prototipo demonstrando GDD enxuto e codigo comentado
+
+Competencias esperadas:
+- Integrar game design, arte 2D básica, matemática vetorial e programação de game loop em um protótipo
+- Versionar código e assets com organização de pastas e README técnico de execução
+- Registrar evidências de playtest inicial e ajustes de jogabilidade realizados
+
+--- Página 2: Secao 2: Explicacao Didatica, Exemplo Pratico e Aplicacoes Profissionais
+Explicacao didatica: A Pratica Profissional Supervisionada I marca a transicao da teoria para a primeira entrega integrada do tecnico em jogos. O foco nao e quantidade excessiva de fases, mas solidez tecnica e jogabilidade clara: um prototipo completo com tela inicial, gameplay fluido independente de FPS, feedback visual/sonoro nas colisoes, pontuacao e reinicio limpo apos vitoria ou derrota. Exemplo pratico de estrutura de projeto: pasta /docs contendo gdd-resumido.md e registro de playtest; pasta /assets separando sprites, tilesets e audio; pasta /src dividindo gameLoop, player, colisoes e estados. Ao fim do playtest, cada bug ou ajuste de balanceamento vira um commit documentado.
+
+Aplicacoes profissionais:
+Composicao de portfolio inicial, participacao em Game Jams e entregas de prototipos funcionais em ambiente de estudio.
+
+--- Página 3: Secao 3: Atividades de Fixacao, Exercicios Praticos e Recursos Complementares
+Exercicios praticos:
+Exercicio 1: Estruturar o diretorio do prototipo 2D integrando o GDD de 1 pagina e o arquivo README com controles e objetivo.
+Exercicio 2: Gravar checklist de testes verificando movimentacao diagonal normalizada, colisao AABB sem travar em paredes e reinicio do placar.
+Exercicio 3: Documentar 3 ajustes reais realizados apos observar outra pessoa jogar o prototipo sem ajuda verbal.
+
+Materiais complementares e status de videoaula:
+Videoaula pendente de gravacao pelo estudio institucional (isAvailable: false). Utilize a apostila como roteiro de entrega da Pratica I.
+
+--- Página 4: Secao 4: Questionario de Avaliacao e Gabarito Comentado
+1. Na entrega da Prática Profissional Supervisionada I, qual conjunto de artefatos comprova a integração completa das competências do Módulo I?
+  A) GDD enxuto, protótipo 2D jogável com loop/colisão/pontuação, assets organizados em repositório versionado e registro de playtest inicial.
+  B) Apenas uma captura de tela estática sem código-fonte nem instruções de execução.
+  C) Somente um texto genérico copiado sem relação com as mecânicas implementadas.
+Gabarito: Alternativa A
+
+2. Ao versionar o protótipo em Git durante a Prática I, qual boa prática evita corromper o projeto ou expor arquivos desnecessários?
+  A) Subir arquivos binários temporários de build e caches gigantes em um único commit final sem histórico.
+  B) Utilizar arquivo .gitignore adequado, commits frequentes com mensagens claras e organização modular entre scripts, cenas e assets.
+  C) Editar o mesmo arquivo diretamente sem testar se o jogo inicia após as alterações.
+Gabarito: Alternativa B
+
+3. O que deve ser observado prioritariamente durante um playtest supervisionado do protótipo inicial?
+  A) Apenas se a tela inicial possui logotipos animados por mais de 30 segundos.
+  B) Ignorar falhas de colisão relatadas pelos testadores para manter o cronograma visual.
+  C) Se o jogador compreende os controles, objetivos, feedback de colisão e nível de desafio sem explicações externas constantes.
+Gabarito: Alternativa C
+
+Criterio de correcao e justificativa: A Prática I consolida GDD, arte 2D, lógica, matemática vetorial e game loop em um protótipo jogável, versionado e validado com playtest real. (Nota minima 7,0 na plataforma CAMPUS IA).
+

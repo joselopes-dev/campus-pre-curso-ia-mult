@@ -1,0 +1,58 @@
+# JD-104 — INTRODUÇÃO AO DESIGN DE JOGOS
+# Curso Técnico de Nível Médio em Programação de Jogos Digitais — Pré-Curso CAMPUS IA (190 HORAS NA CAMPUS IA)
+# MÓDULO: Módulo I | CARGA HORÁRIA CAMPUS IA: 10 HORAS
+# Referência Documental: Matriz Curricular CETAM (1.000h totais na matriz oficial; 40h neste componente como referência documental).
+
+--- Página 1: Secao 1: Ementa, Topicos e Competencias — JD-104: Introdução ao Design de Jogos
+Elaboração de Game Design Document (GDD), core loop, curva de dificuldade e fluxo (Flow), design de níveis (level design), narrativa interativa, prototipagem em papel e playtesting. Referência oficial na matriz CETAM: 40h (padronizada em 10h no pré-curso CAMPUS IA).
+
+Referencia oficial do componente na Matriz Curricular CETAM: 40h (padronizada em 10h no pre-curso CAMPUS IA).
+
+Topicos estruturados:
+4.1 Concepcao de jogo: high concept, pilares de design, publico-alvo e definicao de escopo viavel
+4.2 Game Design Document (GDD) enxuto e vivo: visao geral, mecanicas, progressao e referencias
+4.3 Core Loop, economia interna (fontes e sumidouros de recursos) e curva de aprendizado/Flow
+4.4 Principios de Level Design: introducao segura, variacao de desafio, ritmo e marcos visuais (landmarks)
+4.5 Prototipagem rapida em papel/digital e conducao estruturada de sessoes de playtesting
+
+Competencias esperadas:
+- Estruturar um Game Design Document (GDD) claro com escopo, pilares e público-alvo
+- Projetar core loops equilibrados, progressão de desafio e mecânicas de feedback
+- Conduzir sessões de playtest em protótipos de baixa fidelidade para validar diversão e clareza
+
+--- Página 2: Secao 2: Explicacao Didatica, Exemplo Pratico e Aplicacoes Profissionais
+Explicacao didatica: Projetar um jogo antes de programar evita retrabalho e aumento descontrolado de escopo (scope creep). O Core Loop define o ciclo minimo repetitivo: por exemplo, explorar sala -> enfrentar obstaculo -> coletar recurso -> aprimorar habilidade. Pelo canal de Flow, se a dificuldade sobe rapido demais sem ensinar a mecanica, surge frustracao; se nao ha desafio, surge tedio. Exemplo pratico: no Level Design da primeira fase, apresentamos um salto curto sobre chao seguro (ensina sem punir), depois sobre um fosso pequeno (aplica com risco controlado) e por fim combinando salto com plataforma movel (sintese). Antes do codigo final, um prototipo em cartolina valida se as regras sao divertidas e compreensiveis.
+
+Aplicacoes profissionais:
+Atuacao como Game Designer, Level Designer, Product Designer de jogos e lideranca de prototipagem em equipes multidisciplinares.
+
+--- Página 3: Secao 3: Atividades de Fixacao, Exercicios Praticos e Recursos Complementares
+Exercicios praticos:
+Exercicio 1: Redigir um One-Page GDD para um jogo 2D original contendo titulo, genero, pilares, core loop e condicao de vitoria.
+Exercicio 2: Desenhar a curva de 3 fases aplicando introducao segura, desenvolvimento e desafio final para uma mecanica de gancho.
+Exercicio 3: Elaborar roteiro de playtest com 5 perguntas observacionais neutras para aplicar a novos jogadores sem induzir respostas.
+
+Materiais complementares e status de videoaula:
+Videoaula pendente de gravacao pelo estudio institucional (isAvailable: false). Consulte o modelo de GDD na apostila e debata pilares com o Tutor IA.
+
+--- Página 4: Secao 4: Questionario de Avaliacao e Gabarito Comentado
+1. Qual é a função principal do Core Loop (ciclo central) no Game Design?
+  A) Listar exclusivamente os requisitos mínimos de placa de vídeo na loja digital.
+  B) Descrever a sequência repetitiva fundamental de ações, desafios e recompensas que sustenta o engajamento minuto a minuto do jogador.
+  C) Substituir totalmente os testes com jogadores reais após o lançamento.
+Gabarito: Alternativa B
+
+2. Segundo a teoria do Flow (Csíkszentmihályi) aplicada ao balanceamento de níveis, o que ocorre quando a dificuldade cresce muito além da habilidade atual do jogador?
+  A) O jogador tende a experimentar frustração e ansiedade, podendo abandonar a partida.
+  B) O jogo entra automaticamente em modo de tutorial passivo infinito.
+  C) A curva de aprendizado torna-se perfeitamente equilibrada sem necessidade de feedback.
+Gabarito: Alternativa A
+
+3. Por que protótipos em papel e sessões iniciais de playtesting são recomendados antes de escrever código complexo?
+  A) Impedem qualquer mudança no Game Design Document durante a produção.
+  B) Eliminam a necessidade de programação nas etapas seguintes do projeto.
+  C) Permitem validar clareza das regras, ritmo e diversão com baixo custo, descobrindo falhas de design precocemente.
+Gabarito: Alternativa C
+
+Criterio de correcao e justificativa: O Core Loop define a experiência central recorrente; o canal de Flow equilibra desafio e habilidade; e o playtest em protótipos de baixa fidelidade valida mecânicas antes de investir alto esforço técnico. (Nota minima 7,0 na plataforma CAMPUS IA).
+

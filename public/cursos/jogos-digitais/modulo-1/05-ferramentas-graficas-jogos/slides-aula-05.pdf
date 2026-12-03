@@ -1,0 +1,128 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 6 0 R 9 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1143 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([SLIDES JD-105: FERRAMENTAS GRAFICAS BASICAS PARA JOGOS - PAGINA 1]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(LAMINA 1 - APRESENTACAO E TOPICOS \(JD-105\)) '
+(Ferramentas Graficas Basicas para Jogos) '
+(Modulo: Modulo I | Carga Horaria Pre-Curso: 10h \(Ref. CETAM: 40h\)) '
+(5.1 Imagens raster \(pixel art, sprites\) vs. imagens vetoriais \(SVG\) e) '
+(resolucoes em jogos 2D) '
+(5.2 Teoria das cores aplicada a jogabilidade: contraste figura-fundo, paleta) '
+(limitada e acessibilidade cromatica) '
+(5.3 Producao de spritesheets, tilesets modulares \(auto-tiling\) e) '
+(configuracao de ponto de pivo) '
+(5.4 Principios basicos de animacao 2D: idle, walk, jump, hit flash e) '
+(antecipacao de movimento) '
+(5.5 Organizacao e exportacao de assets: canal alfa \(PNG\), Texture Atlas,) '
+(potencias de dois e nomenclatura) '
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 8 0 R >> >> >>
+endobj
+7 0 obj
+<< /Length 1388 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([SLIDES JD-105: FERRAMENTAS GRAFICAS BASICAS PARA JOGOS - PAGINA 2]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(LAMINA 2 - EXEMPLO PRATICO E APLICACAO) '
+(Explicacao didatica: Mesmo quando o programador trabalha em conjunto com) '
+(artistas, compreender como assets graficos sao produzidos e integrados evita) '
+(falhas visuais e gargalos de GPU. Em jogos 2D, cenarios sao montados a) '
+(partir de tilesets \(ex.: blocos de 16x16 ou 32x32 pixels\) e personagens sao) '
+(animados em sequencias agrupadas em um unico spritesheet. Exemplo pratico:) '
+(exportar um personagem com 6 quadros de corrida de 64x64 pixels em uma tira) '
+(horizontal de 384x64 PNG transparente, alinhando o pivo na base dos pes para) '
+(que a troca de animacao nao faca o sprite flutuar ou afundar no chao. Manter) '
+(fundo com menor contraste e saturacao garante que projeteis e inimigos se) '
+(destaquem instantaneamente.) '
+(Mercado e Pratica: Preparacao e integracao de pipelines de arte 2D, direcao) '
+(tecnica de sprites/UI, otimizacao de texturas e prototipagem visual) '
+(independente.) '
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 10 0 R /Resources << /Font << /F1 11 0 R >> >> >>
+endobj
+10 0 obj
+<< /Length 1013 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([SLIDES JD-105: FERRAMENTAS GRAFICAS BASICAS PARA JOGOS - PAGINA 3]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(LAMINA 3 - EXERCICIOS E CRITERIOS DE APROVACAO) '
+(Exercicio 1: Planejar a grade de um spritesheet 4x4 \(tiles de 32x32 px\)) '
+(listando os estados idle, corrida, pulo e dano.) '
+(Exercicio 2: Definir paleta de 8 cores separando 4 tons dessaturados para) '
+(cenario e 4 tons de alto contraste para jogador, coletaveis e perigos.) '
+(Exercicio 3: Padronizar uma convencao de nomes de arquivos de assets \(ex.:) '
+(spr_player_run_strip6.png, bg_floresta_camada1.png\).) '
+(Avaliacao CAMPUS IA: Teste de Fixacao \(nota >= 7,0\) e Avaliacao Final de 10) '
+(questoes \(nota >= 7,0\).) '
+ET
+endstream
+endobj
+11 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000009 0000 n 
+0000000058 0000 n 
+0000000127 0000 n 
+0000000253 0000 n 
+0000001448 0000 n 
+0000001545 0000 n 
+0000001671 0000 n 
+0000003111 0000 n 
+0000003208 0000 n 
+0000003336 0000 n 
+0000004402 0000 n 
+trailer
+<< /Size 12 /Root 1 0 R >>
+startxref
+4500
+%%EOF

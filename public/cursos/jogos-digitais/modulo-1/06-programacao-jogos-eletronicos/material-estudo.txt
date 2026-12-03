@@ -1,0 +1,58 @@
+# JD-106 — PROGRAMAÇÃO DE JOGOS ELETRÔNICOS
+# Curso Técnico de Nível Médio em Programação de Jogos Digitais — Pré-Curso CAMPUS IA (190 HORAS NA CAMPUS IA)
+# MÓDULO: Módulo I | CARGA HORÁRIA CAMPUS IA: 10 HORAS
+# Referência Documental: Matriz Curricular CETAM (1.000h totais na matriz oficial; 40h neste componente como referência documental).
+
+--- Página 1: Secao 1: Ementa, Topicos e Competencias — JD-106: Programação de Jogos Eletrônicos
+Arquitetura do Game Loop (Input, Update, Render), independência de taxa de quadros com deltaTime, leitura de controles, máquina de estados básica do jogo, colisões AABB/Círculo e reprodução de áudio/efeitos. Referência oficial na matriz CETAM: 40h (padronizada em 10h no pré-curso CAMPUS IA).
+
+Referencia oficial do componente na Matriz Curricular CETAM: 40h (padronizada em 10h no pre-curso CAMPUS IA).
+
+Topicos estruturados:
+6.1 Arquitetura do Game Loop classico: Processar Entradas (Input) -> Atualizar Estado (Update) -> Renderizar (Render)
+6.2 Temporizacao e deltaTime para simulacao independente da taxa de quadros (frame-rate independence)
+6.3 Leitura de entradas continuas e pontuais (teclado, mouse e controle/gamepad) com input buffering
+6.4 Deteccao de colisoes 2D: caixas alinhadas aos eixos (AABB), circulos e resolucao basica de sobreposicao
+6.5 Maquina de estados global do jogo (Menu, Jogando, Pausado, Vitoria, Game Over) e audio/pontuacao
+
+Competencias esperadas:
+- Implementar um game loop estável com cálculo de deltaTime e gerenciamento de estados de cena
+- Programar detecção e resposta a colisões 2D (AABB e círculos) e entrada de teclado/mouse/gamepad
+- Integrar áudio espacial básico, pontuação e condições de vitória/derrota em protótipos jogáveis
+
+--- Página 2: Secao 2: Explicacao Didatica, Exemplo Pratico e Aplicacoes Profissionais
+Explicacao didatica: Um programa tradicional espera cliques do usuario; ja um jogo eletronico executa um laco continuo dezenas de vezes por segundo. A cada iteracao, medimos quanto tempo passou desde o quadro anterior (deltaTime em segundos, cerca de 0.0167s a 60 FPS). Multiplicar deslocamentos por deltaTime impede que o jogo rode rapido demais em monitores 144 Hz. Exemplo pratico de colisao AABB entre dois retangulos A e B: ha colisao se (A.x < B.x + B.w) && (A.x + A.w > B.x) && (A.y < B.y + B.h) && (A.y + A.h > B.y). Ao detectar colisao com uma moeda, incrementamos pontos, tocamos o efeito sonoro e desativamos a moeda; com um espinho, mudamos o estado para Game Over.
+
+Aplicacoes profissionais:
+Desenvolvimento de mecanicas centrais de jogos 2D, motores leves em Canvas/SDL/Pygame/Love2D e programacao de gameplay.
+
+--- Página 3: Secao 3: Atividades de Fixacao, Exercicios Praticos e Recursos Complementares
+Exercicios praticos:
+Exercicio 1: Implementar a funcao de intersecao entre dois circulos comparando distancia ao quadrado com (r1 + r2)^2 sem raiz quadrada.
+Exercicio 2: Desenhar o diagrama de transicao de estados entre MenuPrincipal, Jogando, Pausado e FimDeJogo indicando quais entradas disparam cada transicao.
+Exercicio 3: Calcular quantos pixels um personagem com velocidade 240 px/s percorre em um frame com deltaTime = 0.016s e em 0.033s.
+
+Materiais complementares e status de videoaula:
+Videoaula pendente de gravacao pelo estudio institucional (isAvailable: false). Estude os trechos de codigo de game loop e AABB na apostila.
+
+--- Página 4: Secao 4: Questionario de Avaliacao e Gabarito Comentado
+1. Em um Game Loop clássico (Process Input → Update → Render), qual é a finalidade do parâmetro deltaTime na etapa de Update?
+  A) Garantir que movimentações e temporizadores avancem na mesma velocidade real, independentemente de o computador rodar a 30, 60 ou 144 FPS.
+  B) Aumentar a velocidade do personagem proporcionalmente à quantidade de frames perdidos.
+  C) Desativar a leitura do teclado durante a renderização da tela.
+Gabarito: Alternativa A
+
+2. Como funciona a detecção de colisão AABB (Axis-Aligned Bounding Box) entre dois retângulos alinhados aos eixos X e Y?
+  A) Calcula a média das cores RGB dos cantos superiores direitos dos sprites.
+  B) Verifica se há sobreposição simultânea nas projeções horizontais (eixo X) e verticais (eixo Y) de ambas as caixas.
+  C) Exige malha tridimensional com iluminação em tempo real para funcionar.
+Gabarito: Alternativa B
+
+3. Por que separar estados globais do jogo (Menu, Jogando, Pausado, Game Over) em uma máquina de estados limpa evita bugs?
+  A) Obriga o jogador a reiniciar o sistema operacional a cada transição de tela.
+  B) Remove a necessidade de tratar condições de vitória e derrota.
+  C) Impede que entradas de movimentação continuem movendo o personagem ou consumindo recursos enquanto o jogo está pausado ou no menu.
+Gabarito: Alternativa C
+
+Criterio de correcao e justificativa: O deltaTime garante simulação independente de FPS; a colisão AABB checa sobreposição nos eixos X e Y; e uma máquina de estados de cena isola regras de Menu, Gameplay, Pausa e Game Over. (Nota minima 7,0 na plataforma CAMPUS IA).
+

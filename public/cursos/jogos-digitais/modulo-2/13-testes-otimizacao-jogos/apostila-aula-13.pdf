@@ -1,0 +1,196 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 6 0 R 9 0 R 12 0 R] /Count 4 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1907 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([JD-206: TESTES E OTIMIZACAO DE JOGOS DIGITAIS - PAGINA 1]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(Secao 1: Ementa, Topicos e Competencias - JD-206: Testes e Otimizacao de) '
+(Jogos Digitais) '
+(Qualidade de software para jogos \(Game QA\), planos de teste funcional e de) '
+(regressao, testes unitarios de regras de negocio, profiling de) '
+(CPU/GPU/memoria, draw calls, Object Pooling e prevencao de memory leaks.) '
+(Referencia oficial na matriz CETAM: 40h \(padronizada em 10h no pre-curso) '
+(CAMPUS IA\).) '
+(Referencia oficial do componente na Matriz Curricular CETAM: 40h) '
+(\(padronizada em 10h no pre-curso CAMPUS IA\).) '
+(Topicos estruturados:) '
+(13.1 Fundamentos de Game QA: planos de teste funcional, exploratorio, de) '
+(regressao e compatibilidade) '
+(13.2 Escrita de relatorios de bugs reproduziveis e testes unitarios) '
+(automatizados para regras de jogo) '
+(13.3 Orcamento de quadro \(16,6 ms para 60 FPS\) e uso de Profiler para) '
+(localizar gargalos em CPU, GPU e memoria) '
+(13.4 Otimizacao de memoria e CPU: Object Pooling, evitacao de alocacoes em) '
+(Update e particionamento espacial) '
+(13.5 Otimizacao de renderizacao: batching, Texture Atlases, compressao de) '
+(texturas e reducao de draw calls) '
+(Competencias esperadas:) '
+(- Estruturar planos de QA, reporte reproduzivel de bugs e testes) '
+(automatizados para mecanicas criticas) '
+(- Identificar gargalos de frame time, garbage collection e draw calls com) '
+(ferramentas de profiling) '
+(- Aplicar tecnicas de otimizacao como Object Pooling, atlas de texturas e) '
+(particionamento espacial) '
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 8 0 R >> >> >>
+endobj
+7 0 obj
+<< /Length 1326 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([JD-206: TESTES E OTIMIZACAO DE JOGOS DIGITAIS - PAGINA 2]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(Secao 2: Explicacao Didatica, Exemplo Pratico e Aplicacoes Profissionais) '
+(Explicacao didatica: "Otimizacao prematura sem medicao gera complexidade) '
+(desnecessaria" - primeiro medimos com o Profiler onde estao os milissegundos) '
+(perdidos em cada quadro. Em 60 FPS, todo o trabalho de fisica, logica, audio) '
+(e renderizacao precisa caber em 16,6 ms. Um vilao classico em linguagens) '
+(gerenciadas \(C#, JavaScript\) sao travamentos \(spikes\) de Garbage Collection) '
+(causados ao criar e destruir centenas de tiros/particulas por segundo. A) '
+(solucao e Object Pooling: pre-alocamos um pool de 100 projeteis no inicio da) '
+(fase e apenas ativamos/reciclamos instancias disponiveis em O\(1\), mantendo o) '
+(frame time estavel.) '
+(Aplicacoes profissionais:) '
+(Engenharia de QA para jogos, otimizacao de performance multiplataforma,) '
+(automacao de testes e certificacao tecnica de builds.) '
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 10 0 R /Resources << /Font << /F1 11 0 R >> >> >>
+endobj
+10 0 obj
+<< /Length 1122 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([JD-206: TESTES E OTIMIZACAO DE JOGOS DIGITAIS - PAGINA 3]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(Secao 3: Atividades de Fixacao, Exercicios Praticos e Recursos) '
+(Complementares) '
+(Exercicios praticos:) '
+(Exercicio 1: Redigir um relatorio completo de bug \(titulo, severidade,) '
+(ambiente, passos de reproducao, esperado vs. obtido\).) '
+(Exercicio 2: Escrever casos de teste unitario para validar que) '
+(ReceberDano\(50\) nunca deixa HP menor que 0 e ativa isDead.) '
+(Exercicio 3: Descrever o funcionamento passo a passo de um Object Pool de) '
+(tamanho fixo para particulas de explosao.) '
+(Materiais complementares e status de videoaula:) '
+(Videoaula pendente de gravacao pelo estudio institucional \(isAvailable:) '
+(false\). Estude os roteiros de QA e Object Pooling nesta apostila.) '
+ET
+endstream
+endobj
+11 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 13 0 R /Resources << /Font << /F1 14 0 R >> >> >>
+endobj
+13 0 obj
+<< /Length 2034 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([JD-206: TESTES E OTIMIZACAO DE JOGOS DIGITAIS - PAGINA 4]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(Secao 4: Questionario de Avaliacao e Gabarito Comentado) '
+(1. Em jogos com alta criacao e destruicao de projeteis ou particulas por) '
+(segundo, qual tecnica de otimizacao evita travamentos \(stuttering\) causados) '
+(pelo Garbage Collector?) '
+(A\) Object Pooling: pre-alocar um conjunto reutilizavel de objetos e apenas) '
+(ativa-los/desativa-los em vez de instanciar e destruir continuamente.) '
+(B\) Instanciar novas texturas do disco a cada tiro disparado pelo jogador.) '
+(C\) Desativar todas as verificacoes de colisao apos os primeiros 10 segundos) '
+(de jogo.) '
+(Gabarito: Alternativa A) '
+(2. Para rodar a 60 quadros por segundo \(60 FPS\) de forma fluida, qual e o) '
+(orcamento maximo aproximado de tempo total \(CPU + GPU\) por quadro?) '
+(A\) Exatamente 1.000 milissegundos por quadro.) '
+(B\) Cerca de 16,6 milissegundos por quadro.) '
+(C\) Pelo menos 250 milissegundos por quadro.) '
+(Gabarito: Alternativa B) '
+(3. Qual elemento NAO pode faltar em um relatorio profissional de bug durante) '
+(o QA de Jogos Digitais?) '
+(A\) Apenas uma frase vaga como "o jogo quebrou em algum lugar".) '
+(B\) Alteracao aleatoria do codigo sem registrar o comportamento observado.) '
+(C\) Passos objetivos para reproduzir o defeito, resultado esperado vs.) '
+(obtido, versao do build, plataforma e evidencias \(video/log\).) '
+(Gabarito: Alternativa C) '
+(Criterio de correcao e justificativa: Object Pooling elimina alocacoes) '
+(repetitivas em runtime; 60 FPS correspondem a ~16,6 ms/frame; e relatorios) '
+(reproduziveis aceleram a correcao de bugs em QA. \(Nota minima 7,0 na) '
+(plataforma CAMPUS IA\).) '
+ET
+endstream
+endobj
+14 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 15
+0000000000 65535 f 
+0000000009 0000 n 
+0000000058 0000 n 
+0000000134 0000 n 
+0000000260 0000 n 
+0000002219 0000 n 
+0000002316 0000 n 
+0000002442 0000 n 
+0000003820 0000 n 
+0000003917 0000 n 
+0000004045 0000 n 
+0000005220 0000 n 
+0000005318 0000 n 
+0000005447 0000 n 
+0000007534 0000 n 
+trailer
+<< /Size 15 /Root 1 0 R >>
+startxref
+7632
+%%EOF

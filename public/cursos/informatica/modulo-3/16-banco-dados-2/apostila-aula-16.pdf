@@ -1,0 +1,190 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 6 0 R 9 0 R 12 0 R] /Count 4 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1411 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([TI-303: BANCO DE DADOS II - PAGINA 1]) '
+(Tecnico de Nivel Medio em Informatica   Pre-Curso CAMPUS IA \(200H NA CAMPUS) '
+(IA | MATRIZ OFICIAL 1.200H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL   PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Curricular Oficial: 1.200h \(400h/modulo\) | Pre-Curso CAMPUS IA:) '
+(200h \(20 x 10h\)) '
+(Secao 1: Ementa, Topicos e Subtopicos   TI-303: Banco de Dados II) '
+(Consultas SQL avancadas \(JOINs multiplos, agregacoes, subqueries, CTEs\),) '
+(views, indices e planos de execucao, transacoes ACID, procedimentos) '
+(armazenados, triggers, backup/restore e introducao a NoSQL.) '
+(Topicos estruturados:) '
+(1.1 Consultas SQL avancadas: INNER/LEFT JOIN, GROUP BY, HAVING, subqueries e) '
+(CTEs \(WITH\)) '
+(1.2 Indices B-Tree, analise de planos de execucao \(EXPLAIN ANALYZE\) e tuning) '
+(basico) '
+(1.3 Transacoes ACID \(BEGIN, COMMIT, ROLLBACK\), visoes \(Views\) e) '
+(procedimentos/triggers) '
+(1.4 Estrategias de backup/restore \(pg_dump/pg_restore\) e introducao a bancos) '
+(NoSQL) '
+(Competencias esperadas:) '
+(- Escrever consultas analiticas com agregacoes, subconsultas e juncoes) '
+(complexas com clareza) '
+(- Otimizar desempenho de consultas usando indices apropriados e analise de) '
+(planos de execucao) '
+(- Gerenciar transacoes ACID, rotinas de backup/restore e distinguir cenarios) '
+(relacionais e NoSQL) '
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 8 0 R >> >> >>
+endobj
+7 0 obj
+<< /Length 992 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([TI-303: BANCO DE DADOS II - PAGINA 2]) '
+(Tecnico de Nivel Medio em Informatica   Pre-Curso CAMPUS IA \(200H NA CAMPUS) '
+(IA | MATRIZ OFICIAL 1.200H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL   PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Curricular Oficial: 1.200h \(400h/modulo\) | Pre-Curso CAMPUS IA:) '
+(200h \(20 x 10h\)) '
+(Secao 2: Explicacao Didatica, Exemplo Pratico e Aplicacoes Profissionais) '
+(Exemplo pratico de CTE e agregacao SQL:) '
+(```sql) '
+(WITH chamados_por_tec AS \() '
+(SELECT tecnico_id, COUNT\(*\) AS total) '
+(FROM chamados WHERE status = 'resolvido') '
+(GROUP BY tecnico_id) '
+(\)) '
+(SELECT t.nome, c.total FROM tecnicos t) '
+(LEFT JOIN chamados_por_tec c ON c.tecnico_id = t.id) '
+(ORDER BY COALESCE\(c.total, 0\) DESC;) '
+(```) '
+(Aplicacoes profissionais:) '
+(Otimizacao de sistemas corporativos em producao, geracao de relatorios) '
+(gerenciais em SQL, administracao de backups e integridade transacional.) '
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 10 0 R /Resources << /Font << /F1 11 0 R >> >> >>
+endobj
+10 0 obj
+<< /Length 986 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([TI-303: BANCO DE DADOS II - PAGINA 3]) '
+(Tecnico de Nivel Medio em Informatica   Pre-Curso CAMPUS IA \(200H NA CAMPUS) '
+(IA | MATRIZ OFICIAL 1.200H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL   PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Curricular Oficial: 1.200h \(400h/modulo\) | Pre-Curso CAMPUS IA:) '
+(200h \(20 x 10h\)) '
+(Secao 3: Atividades de Fixacao, Exercicios Praticos e Recursos) '
+(Complementares) '
+(Exercicios praticos:) '
+(Exercicio 1: Escreva uma consulta usando LEFT JOIN e GROUP BY para listar) '
+(departamentos e quantidade de equipamentos ativos \(inclusive zeros\).) '
+(Exercicio 2: Explique quando um indice acelera a leitura e qual e o impacto) '
+(em operacoes intensas de escrita.) '
+(Materiais complementares e status de videoaula:) '
+(Leitura complementar: Documentacao oficial PostgreSQL \(Indexes, EXPLAIN,) '
+(Transactions\). Videoaula expositiva institucional: pendente de gravacao pelo) '
+(estudio.) '
+ET
+endstream
+endobj
+11 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 13 0 R /Resources << /Font << /F1 14 0 R >> >> >>
+endobj
+13 0 obj
+<< /Length 1994 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([TI-303: BANCO DE DADOS II - PAGINA 4]) '
+(Tecnico de Nivel Medio em Informatica   Pre-Curso CAMPUS IA \(200H NA CAMPUS) '
+(IA | MATRIZ OFICIAL 1.200H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL   PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Curricular Oficial: 1.200h \(400h/modulo\) | Pre-Curso CAMPUS IA:) '
+(200h \(20 x 10h\)) '
+(Secao 4: Questionario de Avaliacao e Gabarito Comentado) '
+(1. Para que serve a criacao de um indice B-Tree em colunas frequentemente) '
+(usadas em clausulas WHERE ou JOIN de uma tabela grande?) '
+(A\) Acelerar substancialmente as buscas evitando varreduras sequenciais) '
+(completas \(Full Table Scan\) em toda a tabela.) '
+(B\) Remover automaticamente todas as chaves estrangeiras.) '
+(C\) Impedir a insercao de novos registros.) '
+(Gabarito: Alternativa A) '
+(2. Em uma transferencia financeira entre duas contas bancarias dentro de uma) '
+(transacao SQL, o que garante a propriedade da Atomicidade \(do acronimo) '
+(ACID\)?) '
+(A\) Ou todas as operacoes \(debito e credito\) sao confirmadas juntas \(COMMIT\),) '
+(ou todas sao desfeitas \(ROLLBACK\) em caso de falha.) '
+(B\) O debito ocorre mesmo se o credito falhar permanentemente.) '
+(C\) Os dados ficam salvos apenas no navegador do cliente.) '
+(Gabarito: Alternativa A) '
+(3. Quando um banco de dados NoSQL orientado a documentos \(como MongoDB\)) '
+(costuma ser uma escolha complementar adequada?) '
+(A\) Quando os dados possuem estrutura semiestruturada variavel \(JSON\) e) '
+(exigem escalabilidade horizontal flexivel.) '
+(B\) Quando o objetivo e impedir qualquer consulta por chaves.) '
+(C\) Exclusivamente para substituir planilhas impressas em papel.) '
+(Gabarito: Alternativa A) '
+(Criterio de correcao e justificativa: Indices B-Tree otimizam consultas SQL,) '
+(transacoes atomicas evitam estados parciais inconsistentes e bancos NoSQL) '
+(complementam o modelo relacional em dados flexiveis. \(Nota minima 7,0 na) '
+(plataforma CAMPUS IA\).) '
+ET
+endstream
+endobj
+14 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 15
+0000000000 65535 f 
+0000000009 0000 n 
+0000000058 0000 n 
+0000000134 0000 n 
+0000000260 0000 n 
+0000001723 0000 n 
+0000001820 0000 n 
+0000001946 0000 n 
+0000002989 0000 n 
+0000003086 0000 n 
+0000003214 0000 n 
+0000004252 0000 n 
+0000004350 0000 n 
+0000004479 0000 n 
+0000006526 0000 n 
+trailer
+<< /Size 15 /Root 1 0 R >>
+startxref
+6624
+%%EOF

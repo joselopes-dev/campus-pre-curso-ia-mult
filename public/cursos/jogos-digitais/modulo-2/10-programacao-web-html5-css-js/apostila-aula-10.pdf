@@ -1,0 +1,201 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 6 0 R 9 0 R 12 0 R] /Count 4 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1904 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([JD-203: PROGRAMACAO PARA WEB \(HTML5, CSS, JAVASCRIPT\) - PAGINA 1]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(Secao 1: Ementa, Topicos e Competencias - JD-203: Programacao para Web) '
+(\(HTML5, CSS, JavaScript\)) '
+(Desenvolvimento de jogos e interfaces interativas no navegador com HTML5) '
+(Canvas 2D, requestAnimationFrame, estilizacao responsiva em CSS3, eventos) '
+(DOM, Web Audio API e consumo assincrono de APIs em JavaScript. Referencia) '
+(oficial na matriz CETAM: 60h \(padronizada em 10h no pre-curso CAMPUS IA\).) '
+(Referencia oficial do componente na Matriz Curricular CETAM: 60h) '
+(\(padronizada em 10h no pre-curso CAMPUS IA\).) '
+(Topicos estruturados:) '
+(10.1 HTML5 semantico e elemento <canvas> 2D: contexto grafico, desenhos) '
+(vetoriais e transformacoes de tela) '
+(10.2 CSS3 responsivo \(Flexbox, Grid, unidades relativas\) para menus e) '
+(overlays HUD sobre o Canvas) '
+(10.3 JavaScript moderno \(ES Modules, classes, manipulacao DOM, eventos de) '
+(teclado/ponteiro e Web Audio API\)) '
+(10.4 Loop de jogo Web com requestAnimationFrame, controle de visibilidade de) '
+(aba e calculo preciso de deltaTime) '
+(10.5 Persistencia local \(localStorage com cuidado\), Fetch API assincrona e) '
+(integracao segura com placar no servidor) '
+(Competencias esperadas:) '
+(- Construir jogos 2D responsivos no navegador utilizando HTML5 Canvas e) '
+(requestAnimationFrame) '
+(- Criar menus, HUDs e telas responsivas com HTML5 semantico e CSS3 moderno) '
+(\(Flexbox/Grid\)) '
+(- Integrar audio, armazenamento local e requisicoes Fetch/JSON para placares) '
+(online) '
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 8 0 R >> >> >>
+endobj
+7 0 obj
+<< /Length 1371 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([JD-203: PROGRAMACAO PARA WEB \(HTML5, CSS, JAVASCRIPT\) - PAGINA 2]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(Secao 2: Explicacao Didatica, Exemplo Pratico e Aplicacoes Profissionais) '
+(Explicacao didatica: A Web permite distribuir jogos instantaneamente sem) '
+(instalacao previa. O elemento <canvas> oferece desenho rapido quadro a) '
+(quadro via ctx.clearRect, ctx.drawImage e transformacoes \(save/restore\),) '
+(enquanto HTML5 + CSS3 constroem menus e HUDs acessiveis e responsivos sobre) '
+(a viewport. Nunca use lacos infinitos bloqueantes ou setInterval impreciso:) '
+(utilize window.requestAnimationFrame\(loop\), que recebe o timestamp em) '
+(milissegundos sincronizado ao monitor. Exemplo pratico: calcular const dt =) '
+(Math.min\(\(now - lastTime\) / 1000, 0.05\) evita saltos gigantes de fisica se o) '
+(jogador trocar de aba e voltar depois de alguns segundos.) '
+(Aplicacoes profissionais:) '
+(Desenvolvimento de jogos HTML5 multiplataforma, advergames, jogos educativos) '
+(em navegador, prototipos interativos e interfaces Web.) '
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 10 0 R /Resources << /Font << /F1 11 0 R >> >> >>
+endobj
+10 0 obj
+<< /Length 1160 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([JD-203: PROGRAMACAO PARA WEB \(HTML5, CSS, JAVASCRIPT\) - PAGINA 3]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(Secao 3: Atividades de Fixacao, Exercicios Praticos e Recursos) '
+(Complementares) '
+(Exercicios praticos:) '
+(Exercicio 1: Criar pagina HTML5 com Canvas 800x450 responsivo e HUD em CSS) '
+(Flexbox exibindo vida e pontuacao no topo.) '
+(Exercicio 2: Escrever funcao loop\(timestamp\) com requestAnimationFrame) '
+(limitando deltaTime maximo a 0.05s ao alternar abas.) '
+(Exercicio 3: Implementar envio assincrono de pontuacao via fetch\(\) com) '
+(async/await e tratamento de erro amigavel caso o servidor esteja offline.) '
+(Materiais complementares e status de videoaula:) '
+(Videoaula pendente de gravacao pelo estudio institucional \(isAvailable:) '
+(false\). Utilize os exemplos comentados de Canvas e Fetch na apostila.) '
+ET
+endstream
+endobj
+11 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 13 0 R /Resources << /Font << /F1 14 0 R >> >> >>
+endobj
+13 0 obj
+<< /Length 2326 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([JD-203: PROGRAMACAO PARA WEB \(HTML5, CSS, JAVASCRIPT\) - PAGINA 4]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(Secao 4: Questionario de Avaliacao e Gabarito Comentado) '
+(1. Ao desenvolver um jogo 2D em HTML5 Canvas com JavaScript, qual API do) '
+(navegador deve conduzir o loop de atualizacao visual sincronizado com a taxa) '
+(de atualizacao do monitor?) '
+(A\) Um laco while\(true\) bloqueante na thread principal do navegador.) '
+(B\) requestAnimationFrame\(\), utilizando o timestamp fornecido para calcular o) '
+(deltaTime entre quadros.) '
+(C\) setInterval com intervalo de 1 milissegundo sem verificacao de foco de) '
+(aba.) '
+(Gabarito: Alternativa B) '
+(2. No contexto de HUDs e telas responsivas construidas com HTML5 e CSS3) '
+(sobre um jogo Web, qual abordagem assegura adaptacao adequada a telas) '
+(desktop e mobile?) '
+(A\) Utilizar layouts flexiveis \(Flexbox/CSS Grid\), unidades relativas, media) '
+(queries e area segura para controles touch.) '
+(B\) Fixar todas as dimensoes em pixels absolutos para monitor 1920 1080) '
+(apenas.) '
+(C\) Usar tabelas HTML aninhadas exclusivamente para posicionar botoes de) '
+(ataque.) '
+(Gabarito: Alternativa A) '
+(3. Por que requisicoes de placar online \(ranking\) via fetch\(\) em JavaScript) '
+(devem utilizar tratamento assincrono \(async/await + try/catch\) e validacao) '
+(no servidor?) '
+(A\) Porque o protocolo HTTP exige que a tela congele por 10 segundos a cada) '
+(pacote.) '
+(B\) Para armazenar senhas administrativas em variaveis globais do navegador.) '
+(C\) Para nao travar a interface do jogo durante a chamada de rede e impedir) '
+(que jogadores enviem pontuacoes adulteradas diretamente pelo console.) '
+(Gabarito: Alternativa C) '
+(Criterio de correcao e justificativa: requestAnimationFrame sincroniza) '
+(renderizacao com o VSync sem bloquear a UI; CSS moderno garante) '
+(responsividade multi-tela; e chamadas assincronas seguras com validacao no) '
+(backend protegem placares. \(Nota minima 7,0 na plataforma CAMPUS IA\).) '
+ET
+endstream
+endobj
+14 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 15
+0000000000 65535 f 
+0000000009 0000 n 
+0000000058 0000 n 
+0000000134 0000 n 
+0000000260 0000 n 
+0000002216 0000 n 
+0000002313 0000 n 
+0000002439 0000 n 
+0000003862 0000 n 
+0000003959 0000 n 
+0000004087 0000 n 
+0000005300 0000 n 
+0000005398 0000 n 
+0000005527 0000 n 
+0000007906 0000 n 
+trailer
+<< /Size 15 /Root 1 0 R >>
+startxref
+8004
+%%EOF

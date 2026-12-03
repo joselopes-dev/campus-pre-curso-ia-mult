@@ -1,0 +1,198 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 6 0 R 9 0 R 12 0 R] /Count 4 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1763 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([JD-102: LOGICA DE PROGRAMACAO E ALGORITMO - PAGINA 1]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(Secao 1: Ementa, Topicos e Competencias - JD-102: Logica de Programacao e) '
+(Algoritmo) '
+(Pensamento computacional, variaveis e tipos de estado, operadores booleanos) '
+(para regras de jogo, desvios condicionais, lacos de repeticao, funcoes,) '
+(matrizes de mapa e depuracao passo a passo. Referencia oficial na matriz) '
+(CETAM: 60h \(padronizada em 10h no pre-curso CAMPUS IA\).) '
+(Referencia oficial do componente na Matriz Curricular CETAM: 60h) '
+(\(padronizada em 10h no pre-curso CAMPUS IA\).) '
+(Topicos estruturados:) '
+(2.1 Pensamento computacional, decomposicao de problemas e representacao por) '
+(fluxogramas e pseudocodigo) '
+(2.2 Variaveis, constantes, tipos primitivos \(int, float, bool, string\) e) '
+(estado de entidades) '
+(2.3 Operadores aritmeticos, relacionais e logicos \(&&, ||, !\) aplicados a) '
+(regras de jogo) '
+(2.4 Estruturas condicionais simples/encadeadas e lacos de repeticao \(for,) '
+(while\) em turnos e ondas) '
+(2.5 Vetores, matrizes bidimensionais \(grids/tilemaps\), funcoes modulares e) '
+(teste de mesa) '
+(Competencias esperadas:) '
+(- Traduzir regras de jogo em algoritmos deterministicos com fluxogramas e) '
+(pseudocodigo) '
+(- Implementar condicionais, lacos, funcoes e matrizes bidimensionais) '
+(\(grids/mapas\)) '
+(- Realizar testes de mesa e rastreamento de estado para depuracao logica) '
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 8 0 R >> >> >>
+endobj
+7 0 obj
+<< /Length 1353 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([JD-102: LOGICA DE PROGRAMACAO E ALGORITMO - PAGINA 2]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(Secao 2: Explicacao Didatica, Exemplo Pratico e Aplicacoes Profissionais) '
+(Explicacao didatica: Todo comportamento de um jogo nasce de logica) '
+(deterministica traduzida em instrucoes. Condicionais validam se o personagem) '
+(possui mana suficiente e esta fora de recarga \(cooldown == 0 && mana >=) '
+(custo\), enquanto lacos percorrem listas de inimigos ou celulas de um) '
+(tabuleiro. Exemplo pratico em pseudocodigo para mapa em grade 4x4: declarar) '
+(matriz mapa[4][4] onde 0 representa chao livre e 1 representa parede; antes) '
+(de mover o jogador para \(proxX, proxY\), verificar se proxX >= 0 && proxX < 4) '
+(&& proxY >= 0 && proxY < 4 && mapa[proxY][proxX] == 0. O teste de mesa) '
+(garante que nenhuma borda gere erro de indice fora do limite.) '
+(Aplicacoes profissionais:) '
+(Base obrigatoria para programacao de gameplay, prototipagem rapida em) '
+(engines, scripts de eventos e automacao de ferramentas internas.) '
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 10 0 R /Resources << /Font << /F1 11 0 R >> >> >>
+endobj
+10 0 obj
+<< /Length 1180 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([JD-102: LOGICA DE PROGRAMACAO E ALGORITMO - PAGINA 3]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(Secao 3: Atividades de Fixacao, Exercicios Praticos e Recursos) '
+(Complementares) '
+(Exercicios praticos:) '
+(Exercicio 1: Escrever o pseudocodigo de um sistema de combate por turnos com) '
+(calculo de dano critico e bloqueio condicional.) '
+(Exercicio 2: Implementar funcao que percorre uma matriz 8x8 de tabuleiro e) '
+(conta quantas pecas ou obstaculos existem em cada linha.) '
+(Exercicio 3: Executar teste de mesa completo de um laco while de contagem) '
+(regressiva de partida identificando condicao de parada.) '
+(Materiais complementares e status de videoaula:) '
+(Videoaula pendente de gravacao pelo estudio institucional \(isAvailable:) '
+(false\). Estude os exemplos comentados nesta apostila e consulte o Tutor IA) '
+(para simular testes de mesa.) '
+ET
+endstream
+endobj
+11 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 13 0 R /Resources << /Font << /F1 14 0 R >> >> >>
+endobj
+13 0 obj
+<< /Length 2142 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([JD-102: LOGICA DE PROGRAMACAO E ALGORITMO - PAGINA 4]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(Secao 4: Questionario de Avaliacao e Gabarito Comentado) '
+(1. Em um algoritmo de jogo de plataforma, a condicao "podePular = estaNoChao) '
+(&& !estaAtordoado" utiliza operadores logicos para decidir o salto. Quando) '
+("podePular" sera verdadeiro?) '
+(A\) Sempre que o jogador estiver atordoado no ar.) '
+(B\) Somente quando "estaNoChao" for verdadeiro E "estaAtordoado" for falso.) '
+(C\) Quando pelo menos uma das duas condicoes for falsa, independentemente do) '
+(chao.) '
+(Gabarito: Alternativa B) '
+(2. Para representar um mapa quadriculado de fase \(tilemap\) com 10 linhas e) '
+(15 colunas e verificar colisoes em cada celula, qual estrutura basica de) '
+(logica e mais indicada?) '
+(A\) Uma matriz bidimensional combinada com lacos de repeticao aninhados para) '
+(percorrer linhas e colunas.) '
+(B\) Apenas uma unica variavel booleana global sem indexacao de posicao.) '
+(C\) Cento e cinquenta variaveis individuais nomeadas manualmente sem uso de) '
+(vetores.) '
+(Gabarito: Alternativa A) '
+(3. Por que o teste de mesa e a modularizacao em funcoes sao essenciais ao) '
+(programar regras de jogos?) '
+(A\) Aumentam propositalmente o acoplamento para impedir a depuracao.) '
+(B\) Eliminam a necessidade de definir tipos de dados ou condicoes de parada) '
+(em lacos.) '
+(C\) Permitem rastrear mudancas de estado passo a passo, isolar erros logicos) '
+(e reutilizar comportamentos sem duplicar codigo.) '
+(Gabarito: Alternativa C) '
+(Criterio de correcao e justificativa: Operadores booleanos combinados) '
+(controlam regras de estado, matrizes 2D com lacos aninhados modelam mapas em) '
+(grade e funcoes modulares com teste de mesa facilitam depuracao e) '
+(manutencao. \(Nota minima 7,0 na plataforma CAMPUS IA\).) '
+ET
+endstream
+endobj
+14 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 15
+0000000000 65535 f 
+0000000009 0000 n 
+0000000058 0000 n 
+0000000134 0000 n 
+0000000260 0000 n 
+0000002075 0000 n 
+0000002172 0000 n 
+0000002298 0000 n 
+0000003703 0000 n 
+0000003800 0000 n 
+0000003928 0000 n 
+0000005161 0000 n 
+0000005259 0000 n 
+0000005388 0000 n 
+0000007583 0000 n 
+trailer
+<< /Size 15 /Root 1 0 R >>
+startxref
+7681
+%%EOF

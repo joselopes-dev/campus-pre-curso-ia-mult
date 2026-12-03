@@ -1,0 +1,128 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 6 0 R 9 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1164 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([SLIDES JD-106: PROGRAMACAO DE JOGOS ELETRONICOS - PAGINA 1]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(LAMINA 1 - APRESENTACAO E TOPICOS \(JD-106\)) '
+(Programacao de Jogos Eletronicos) '
+(Modulo: Modulo I | Carga Horaria Pre-Curso: 10h \(Ref. CETAM: 40h\)) '
+(6.1 Arquitetura do Game Loop classico: Processar Entradas \(Input\) ->) '
+(Atualizar Estado \(Update\) -> Renderizar \(Render\)) '
+(6.2 Temporizacao e deltaTime para simulacao independente da taxa de quadros) '
+(\(frame-rate independence\)) '
+(6.3 Leitura de entradas continuas e pontuais \(teclado, mouse e) '
+(controle/gamepad\) com input buffering) '
+(6.4 Deteccao de colisoes 2D: caixas alinhadas aos eixos \(AABB\), circulos e) '
+(resolucao basica de sobreposicao) '
+(6.5 Maquina de estados global do jogo \(Menu, Jogando, Pausado, Vitoria, Game) '
+(Over\) e audio/pontuacao) '
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 8 0 R >> >> >>
+endobj
+7 0 obj
+<< /Length 1340 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([SLIDES JD-106: PROGRAMACAO DE JOGOS ELETRONICOS - PAGINA 2]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(LAMINA 2 - EXEMPLO PRATICO E APLICACAO) '
+(Explicacao didatica: Um programa tradicional espera cliques do usuario; ja) '
+(um jogo eletronico executa um laco continuo dezenas de vezes por segundo. A) '
+(cada iteracao, medimos quanto tempo passou desde o quadro anterior) '
+(\(deltaTime em segundos, cerca de 0.0167s a 60 FPS\). Multiplicar) '
+(deslocamentos por deltaTime impede que o jogo rode rapido demais em) '
+(monitores 144 Hz. Exemplo pratico de colisao AABB entre dois retangulos A e) '
+(B: ha colisao se \(A.x < B.x + B.w\) && \(A.x + A.w > B.x\) && \(A.y < B.y + B.h\)) '
+(&& \(A.y + A.h > B.y\). Ao detectar colisao com uma moeda, incrementamos) '
+(pontos, tocamos o efeito sonoro e desativamos a moeda; com um espinho,) '
+(mudamos o estado para Game Over.) '
+(Mercado e Pratica: Desenvolvimento de mecanicas centrais de jogos 2D,) '
+(motores leves em Canvas/SDL/Pygame/Love2D e programacao de gameplay.) '
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 10 0 R /Resources << /Font << /F1 11 0 R >> >> >>
+endobj
+10 0 obj
+<< /Length 1040 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([SLIDES JD-106: PROGRAMACAO DE JOGOS ELETRONICOS - PAGINA 3]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(LAMINA 3 - EXERCICIOS E CRITERIOS DE APROVACAO) '
+(Exercicio 1: Implementar a funcao de intersecao entre dois circulos) '
+(comparando distancia ao quadrado com \(r1 + r2\)^2 sem raiz quadrada.) '
+(Exercicio 2: Desenhar o diagrama de transicao de estados entre) '
+(MenuPrincipal, Jogando, Pausado e FimDeJogo indicando quais entradas) '
+(disparam cada transicao.) '
+(Exercicio 3: Calcular quantos pixels um personagem com velocidade 240 px/s) '
+(percorre em um frame com deltaTime = 0.016s e em 0.033s.) '
+(Avaliacao CAMPUS IA: Teste de Fixacao \(nota >= 7,0\) e Avaliacao Final de 10) '
+(questoes \(nota >= 7,0\).) '
+ET
+endstream
+endobj
+11 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000009 0000 n 
+0000000058 0000 n 
+0000000127 0000 n 
+0000000253 0000 n 
+0000001469 0000 n 
+0000001566 0000 n 
+0000001692 0000 n 
+0000003084 0000 n 
+0000003181 0000 n 
+0000003309 0000 n 
+0000004402 0000 n 
+trailer
+<< /Size 12 /Root 1 0 R >>
+startxref
+4500
+%%EOF

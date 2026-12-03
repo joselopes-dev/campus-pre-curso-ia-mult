@@ -1,0 +1,54 @@
+# TI-307 — PRÁTICA PROFISSIONAL SUPERVISIONADA III
+# Técnico de Nível Médio em Informática — Pré-Curso CAMPUS IA (200 HORAS NA CAMPUS IA)
+# MÓDULO: Módulo III | CARGA HORÁRIA CAMPUS IA: 10 HORAS
+# REFERÊNCIA CURRICULAR OFICIAL: Matriz de 1.200 horas totais (400h por módulo), preservada apenas como referência curricular.
+
+--- Página 1: Secao 1: Ementa, Topicos e Subtopicos — TI-307: Prática Profissional Supervisionada III
+Projeto integrador final do pré-curso de Informática: concepção, desenvolvimento e testes de solução tecnológica completa integrando interface web, banco de dados, rede/IoT, apoio de IA e gestão de suporte.
+
+Topicos estruturados:
+1.1 Consolidação arquitetural: Web + API/Python + Banco de Dados + Redes/IoT + IA + QA
+1.2 Execução de plano de testes integrados, validação de segurança e acessibilidade
+1.3 Estruturação de manual operacional, gestão de incidentes e roteiro de apresentação
+1.4 Regras acadêmicas do pré-curso CAMPUS IA (20 componentes × 10h = 200h; matriz oficial 1.200h como referência)
+
+Competencias esperadas:
+- Integrar desenvolvimento web, banco de dados, testes automatizados e conectividade em projeto aplicado
+- Aplicar critérios de qualidade, segurança, acessibilidade e documentação técnica final
+- Apresentar e defender a solução desenvolvida seguindo os padrões do pré-curso CAMPUS IA (200h)
+
+--- Página 2: Secao 2: Explicacao Didatica, Exemplo Pratico e Aplicacoes Profissionais
+Exemplo de projeto integrador: "Sistema Web de Monitoramento e Chamados de Laboratórios" — frontend HTML/CSS/JS responsivo exibe status de estações e telemetria simulada/MQTT, API Python valida e persiste em PostgreSQL (DDL/CTEs), suíte `pytest` verifica regras de negócio e documentação inclui manual de Service-Desk.
+
+Aplicacoes profissionais:
+Portfólio técnico completo para ingresso profissional ou continuidade em projetos integradores do curso técnico em Informática.
+
+--- Página 3: Secao 3: Atividades de Fixacao, Exercicios Praticos e Recursos Complementares
+Exercicios praticos:
+Exercício 1: Elabore o diagrama de arquitetura completo de um projeto integrador conectando frontend, backend, banco e testes.
+Exercício 2: Monte o checklist final de validação funcional, segurança (LGPD/XSS/SQLi) e acessibilidade antes da entrega.
+
+Materiais complementares e status de videoaula:
+Leitura complementar: Revisão integrada das apostilas dos Módulos I, II e III e consulta contextualizada ao Tutor IA. Videoaula expositiva institucional: pendente de gravação pelo estúdio.
+
+--- Página 4: Secao 4: Questionario de Avaliacao e Gabarito Comentado
+1. No projeto integrador da Prática Profissional Supervisionada III, como as camadas técnicas do curso convergem?
+  A) A solução combina interface Web responsiva, API/lógica estruturada, banco de dados relacional, testes de qualidade, segurança e documentação.
+  B) Cada disciplina entrega apenas textos isolados sem relação com um sistema funcional.
+  C) Elimina-se a etapa de testes para economizar tempo.
+Gabarito: Alternativa A
+
+2. Qual critério determina a aprovação final de cada componente do Pré-Curso Técnico em Informática na plataforma CAMPUS IA?
+  A) Cumprimento das etapas da aula e obtenção de nota igual ou superior a 7,0 na avaliação final validada pelo servidor.
+  B) Apenas clicar no nome do módulo na página inicial.
+  C) Aprovação automática baseada nas 1.200 horas da matriz oficial sem realizar avaliações.
+Gabarito: Alternativa A
+
+3. Sobre a carga horária registrada no certificado preparatório da CAMPUS IA ao concluir os 20 componentes de Informática:
+  A) O certificado registra exatamente 200 horas (20 componentes × 10h), mantendo as 1.200 horas da matriz oficial apenas como referência curricular.
+  B) O certificado emite automaticamente 1.200 horas sem cumprir as regras do pré-curso.
+  C) Os componentes de IA, RH, Turismo e Análises Clínicas são somados no mesmo certificado.
+Gabarito: Alternativa A
+
+Criterio de correcao e justificativa: A Prática Supervisionada III consolida o sistema completo com qualidade e documentação, seguindo a regra independente da CAMPUS IA de 20 componentes × 10h = 200 horas. (Nota minima 7,0 na plataforma CAMPUS IA).
+

@@ -1,0 +1,203 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 6 0 R 9 0 R 12 0 R] /Count 4 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1890 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([JD-305: PRATICA PROFISSIONAL SUPERVISIONADA III - PAGINA 1]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(Secao 1: Ementa, Topicos e Competencias - JD-305: Pratica Profissional) '
+(Supervisionada III) '
+(Projeto Tecnico Integrador Final de Programacao de Jogos Digitais:) '
+(desenvolvimento e empacotamento de um jogo completo \(2D/3D/Mobile/XR\) com) '
+(agentes de IA, HUD acessivel, persistencia, plano de QA e defesa tecnica) '
+(documentada. Referencia oficial na matriz CETAM: 60h \(padronizada em 10h no) '
+(pre-curso CAMPUS IA\).) '
+(Referencia oficial do componente na Matriz Curricular CETAM: 60h) '
+(\(padronizada em 10h no pre-curso CAMPUS IA\).) '
+(Topicos estruturados:) '
+(19.1 Planejamento e consolidacao do Projeto Integrador Final de Jogos) '
+(Digitais \(2D, 3D, Mobile ou XR\)) '
+(19.2 Integracao de agentes inteligentes \(FSM/Behavior Tree/A*\), fisica e HUD) '
+(responsivo/acessivel) '
+(19.3 Persistencia testada \(saves/conquistas/ranking\), audio polido e) '
+(feedback ao jogador \(game feel\)) '
+(19.4 Validacao final de QA, profiling de desempenho em build compilado e) '
+(checklist de empacotamento) '
+(19.5 Defesa tecnica final com demonstracao jogavel, GDD atualizado e) '
+(documentacao de arquitetura) '
+(Competencias esperadas:) '
+(- Consolidar arquitetura completa de jogo digital com IA de NPCs, interface) '
+(acessivel e persistencia) '
+(- Executar validacao final de desempenho, empacotamento multiplataforma e) '
+(checklist de lancamento) '
+(- Elaborar documentacao tecnica final, GDD atualizado e apresentacao do) '
+(projeto integrador) '
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 8 0 R >> >> >>
+endobj
+7 0 obj
+<< /Length 1334 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([JD-305: PRATICA PROFISSIONAL SUPERVISIONADA III - PAGINA 2]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(Secao 2: Explicacao Didatica, Exemplo Pratico e Aplicacoes Profissionais) '
+(Explicacao didatica: A Pratica Profissional Supervisionada III sintetiza) '
+(toda a trilha formativa do Curso Tecnico de Nivel Medio em Programacao de) '
+(Jogos Digitais. O estudante ou equipe entrega um build executavel completo e) '
+(testado fora do editor, demonstrando ciclo fechado de jogo \(Menu ->) '
+(Tutorial/Onboarding -> Gameplay com desafio e IA -> Pausa -> Condicao de) '
+(Fim/Vitoria -> Persistencia e Reinicio\). Antes da apresentacao final,) '
+(executa-se um checklist rigoroso no build empacotado: ausencia de excecoes) '
+(em console, FPS estavel dentro do alvo da plataforma, controles testados e) '
+(documentacao tecnica revisada.) '
+(Aplicacoes profissionais:) '
+(Lancamento de projetos autorais/indie, portfolio tecnico completo para vagas) '
+(de Programador de Jogos Junior/Unity/Web e incubacao de projetos.) '
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 10 0 R /Resources << /Font << /F1 11 0 R >> >> >>
+endobj
+10 0 obj
+<< /Length 1147 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([JD-305: PRATICA PROFISSIONAL SUPERVISIONADA III - PAGINA 3]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(Secao 3: Atividades de Fixacao, Exercicios Praticos e Recursos) '
+(Complementares) '
+(Exercicios praticos:) '
+(Exercicio 1: Preencher o Checklist Pre-Lancamento validando fluxo de cenas,) '
+(salvamento apos fechar/reabrir e resolucoes alvo.) '
+(Exercicio 2: Elaborar roteiro de demonstracao ao vivo de 5 minutos) '
+(destacando arquitetura de codigo, comportamento da IA e metricas de FPS.) '
+(Exercicio 3: Atualizar o GDD final comparando escopo planejado vs. entregue) '
+(e registrando licoes aprendidas de QA.) '
+(Materiais complementares e status de videoaula:) '
+(Videoaula pendente de gravacao pelo estudio institucional \(isAvailable:) '
+(false\). Utilize esta apostila e o Tutor IA para revisar sua entrega final.) '
+ET
+endstream
+endobj
+11 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 13 0 R /Resources << /Font << /F1 14 0 R >> >> >>
+endobj
+13 0 obj
+<< /Length 2364 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([JD-305: PRATICA PROFISSIONAL SUPERVISIONADA III - PAGINA 4]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(Secao 4: Questionario de Avaliacao e Gabarito Comentado) '
+(1. Na Pratica Profissional Supervisionada III, qual conjunto demonstra) '
+(prontidao tecnica ao concluir o Pre-Curso de Programacao de Jogos Digitais?) '
+(A\) Build jogavel e empacotado, agentes de IA integrados, UI) '
+(responsiva/acessivel, persistencia testada, metricas de desempenho estaveis) '
+(e documentacao tecnica final.) '
+(B\) Apenas ideias verbais sem prototipo executavel nem registro de testes.) '
+(C\) Projeto sem controles funcionais e com erros criticos abertos na cena) '
+(inicial.) '
+(Gabarito: Alternativa A) '
+(2. Antes de gerar o build final de entrega na Pratica III, qual verificacao) '
+(de checklist e indispensavel?) '
+(A\) Desativar todas as cenas no gerenciador de build para diminuir o tamanho) '
+(do arquivo.) '
+(B\) Validar cenas incluidas no build, fluxo completo Menu -> Gameplay ->) '
+(Pausa -> Fim/Reinicio, salvamento de dados, ausencia de erros em console e) '
+(desempenho alvo.) '
+(C\) Remover qualquer tratamento de resolucao e controles do usuario.) '
+(Gabarito: Alternativa B) '
+(3. Como a CAMPUS IA trata a aprovacao e certificacao do Curso Tecnico de) '
+(Nivel Medio em Programacao de Jogos Digitais?) '
+(A\) O certificado e emitido automaticamente sem concluir os modulos nem) '
+(responder as avaliacoes.) '
+(B\) A nota de um modulo e compartilhada automaticamente entre outros cursos) '
+(da plataforma.) '
+(C\) A certificacao independente do pre-curso \(190h\) e liberada pelo backend) '
+(somente apos aprovacao com nota minima 7,0 em todos os 19 componentes) '
+(curriculares.) '
+(Gabarito: Alternativa C) '
+(Criterio de correcao e justificativa: A Pratica III consolida) '
+(desenvolvimento completo em engine, IA para NPCs,) '
+(responsividade/acessibilidade, QA e empacotamento, seguindo as regras) '
+(academicas independentes da CAMPUS IA \(nota >= 7,0 nos 19 componentes =) '
+(190h\). \(Nota minima 7,0 na plataforma CAMPUS IA\).) '
+ET
+endstream
+endobj
+14 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 15
+0000000000 65535 f 
+0000000009 0000 n 
+0000000058 0000 n 
+0000000134 0000 n 
+0000000260 0000 n 
+0000002202 0000 n 
+0000002299 0000 n 
+0000002425 0000 n 
+0000003811 0000 n 
+0000003908 0000 n 
+0000004036 0000 n 
+0000005236 0000 n 
+0000005334 0000 n 
+0000005463 0000 n 
+0000007880 0000 n 
+trailer
+<< /Size 15 /Root 1 0 R >>
+startxref
+7978
+%%EOF

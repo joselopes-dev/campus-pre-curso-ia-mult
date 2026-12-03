@@ -1,0 +1,189 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 6 0 R 9 0 R 12 0 R] /Count 4 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1379 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([TI-202: BANCO DE DADOS I - PAGINA 1]) '
+(Tecnico de Nivel Medio em Informatica   Pre-Curso CAMPUS IA \(200H NA CAMPUS) '
+(IA | MATRIZ OFICIAL 1.200H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL   PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Curricular Oficial: 1.200h \(400h/modulo\) | Pre-Curso CAMPUS IA:) '
+(200h \(20 x 10h\)) '
+(Secao 1: Ementa, Topicos e Subtopicos   TI-202: Banco de Dados I) '
+(Conceitos de SGBD, modelagem conceitual \(DER/MER\), modelo relacional,) '
+(normalizacao \(1FN, 2FN, 3FN\), chaves primarias e estrangeiras, e linguagem) '
+(SQL fundamental \(DDL e DML: CREATE, INSERT, SELECT, UPDATE, DELETE\).) '
+(Topicos estruturados:) '
+(1.1 Sistemas Gerenciadores de Banco de Dados \(SGBD\) e modelo relacional) '
+(1.2 Modelagem conceitual \(MER/DER\): entidades, atributos e cardinalidades) '
+(\(1:1, 1:N, N:N\)) '
+(1.3 Normalizacao de dados \(1FN, 2FN e 3FN\) e integridade referencial) '
+(1.4 Linguagem SQL fundamental: DDL \(CREATE/ALTER\) e DML \(INSERT, SELECT,) '
+(UPDATE, DELETE\)) '
+(Competencias esperadas:) '
+(- Elaborar diagramas Entidade-Relacionamento e converte-los em tabelas) '
+(relacionais normalizadas) '
+(- Definir restricoes de integridade \(PK, FK, NOT NULL, UNIQUE\) via SQL DDL) '
+(- Construir consultas e manipulacoes de dados com filtros, ordenacoes e) '
+(juncoes basicas \(JOIN\)) '
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 8 0 R >> >> >>
+endobj
+7 0 obj
+<< /Length 1131 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([TI-202: BANCO DE DADOS I - PAGINA 2]) '
+(Tecnico de Nivel Medio em Informatica   Pre-Curso CAMPUS IA \(200H NA CAMPUS) '
+(IA | MATRIZ OFICIAL 1.200H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL   PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Curricular Oficial: 1.200h \(400h/modulo\) | Pre-Curso CAMPUS IA:) '
+(200h \(20 x 10h\)) '
+(Secao 2: Explicacao Didatica, Exemplo Pratico e Aplicacoes Profissionais) '
+(Exemplo pratico SQL \(DDL + DML\):) '
+(```sql) '
+(CREATE TABLE clientes \() '
+(id SERIAL PRIMARY KEY,) '
+(nome VARCHAR\(120\) NOT NULL,) '
+(email VARCHAR\(160\) UNIQUE NOT NULL) '
+(\);) '
+(CREATE TABLE chamados \() '
+(id SERIAL PRIMARY KEY,) '
+(cliente_id INT NOT NULL REFERENCES clientes\(id\),) '
+(titulo VARCHAR\(140\) NOT NULL) '
+(\);) '
+(INSERT INTO clientes \(nome, email\) VALUES \('Ana Souza', 'ana@exemplo.br'\);) '
+(SELECT c.nome, ch.titulo FROM chamados ch JOIN clientes c ON c.id =) '
+(ch.cliente_id;) '
+(```) '
+(Aplicacoes profissionais:) '
+(Projeto e criacao de bases de dados para sistemas academicos, comerciais,) '
+(controle de chamados e aplicacoes web.) '
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 10 0 R /Resources << /Font << /F1 11 0 R >> >> >>
+endobj
+10 0 obj
+<< /Length 946 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([TI-202: BANCO DE DADOS I - PAGINA 3]) '
+(Tecnico de Nivel Medio em Informatica   Pre-Curso CAMPUS IA \(200H NA CAMPUS) '
+(IA | MATRIZ OFICIAL 1.200H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL   PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Curricular Oficial: 1.200h \(400h/modulo\) | Pre-Curso CAMPUS IA:) '
+(200h \(20 x 10h\)) '
+(Secao 3: Atividades de Fixacao, Exercicios Praticos e Recursos) '
+(Complementares) '
+(Exercicios praticos:) '
+(Exercicio 1: Modele um DER para uma biblioteca escolar com tabelas `livros`,) '
+(`alunos` e `emprestimos`.) '
+(Exercicio 2: Escreva comandos SQL para criar as tabelas acima definindo) '
+(chaves primarias e estrangeiras.) '
+(Materiais complementares e status de videoaula:) '
+(Leitura complementar: Elmasri & Navathe \(Sistemas de Banco de Dados\) e) '
+(documentacao PostgreSQL. Videoaula expositiva institucional: pendente de) '
+(gravacao pelo estudio.) '
+ET
+endstream
+endobj
+11 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 13 0 R /Resources << /Font << /F1 14 0 R >> >> >>
+endobj
+13 0 obj
+<< /Length 1676 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([TI-202: BANCO DE DADOS I - PAGINA 4]) '
+(Tecnico de Nivel Medio em Informatica   Pre-Curso CAMPUS IA \(200H NA CAMPUS) '
+(IA | MATRIZ OFICIAL 1.200H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL   PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Curricular Oficial: 1.200h \(400h/modulo\) | Pre-Curso CAMPUS IA:) '
+(200h \(20 x 10h\)) '
+(Secao 4: Questionario de Avaliacao e Gabarito Comentado) '
+(1. Qual e o objetivo da Terceira Forma Normal \(3FN\) na modelagem relacional?) '
+(A\) Duplicar colunas repetidas em todas as tabelas para evitar chaves) '
+(estrangeiras.) '
+(B\) Eliminar dependencias transitivas entre atributos nao chave, reduzindo) '
+(redundancias e anomalias de atualizacao.) '
+(C\) Permitir valores nulos em todas as chaves primarias.) '
+(Gabarito: Alternativa B) '
+(2. Em SQL, qual comando pertence a categoria DDL \(Data Definition Language\)) '
+(para criar uma tabela no banco de dados?) '
+(A\) CREATE TABLE alunos \(...\);) '
+(B\) SELECT * FROM alunos;) '
+(C\) UPDATE alunos SET nome = ...;) '
+(Gabarito: Alternativa A) '
+(3. Qual e a funcao de uma Chave Estrangeira \(FOREIGN KEY\) entre as tabelas) '
+(`matriculas` e `alunos`?) '
+(A\) Garantir integridade referencial, impedindo que uma matricula aponte para) '
+(um aluno inexistente.) '
+(B\) Apagar automaticamente o banco inteiro apos cada consulta.) '
+(C\) Criptografar senhas no navegador.) '
+(Gabarito: Alternativa A) '
+(Criterio de correcao e justificativa: A 3FN remove dependencias transitivas,) '
+(CREATE TABLE define estrutura via DDL e a FOREIGN KEY impoe integridade) '
+(referencial entre entidades. \(Nota minima 7,0 na plataforma CAMPUS IA\).) '
+ET
+endstream
+endobj
+14 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 15
+0000000000 65535 f 
+0000000009 0000 n 
+0000000058 0000 n 
+0000000134 0000 n 
+0000000260 0000 n 
+0000001691 0000 n 
+0000001788 0000 n 
+0000001914 0000 n 
+0000003097 0000 n 
+0000003194 0000 n 
+0000003322 0000 n 
+0000004320 0000 n 
+0000004418 0000 n 
+0000004547 0000 n 
+0000006276 0000 n 
+trailer
+<< /Size 15 /Root 1 0 R >>
+startxref
+6374
+%%EOF

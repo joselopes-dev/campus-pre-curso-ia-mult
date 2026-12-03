@@ -1,0 +1,124 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 6 0 R 9 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 931 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([SLIDES TI-206: PRATICA PROFISSIONAL SUPERVISIONADA II - PAGINA 1]) '
+(Tecnico de Nivel Medio em Informatica   Pre-Curso CAMPUS IA \(200H NA CAMPUS) '
+(IA | MATRIZ OFICIAL 1.200H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL   PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Curricular Oficial: 1.200h \(400h/modulo\) | Pre-Curso CAMPUS IA:) '
+(200h \(20 x 10h\)) '
+(LAMINA 1   APRESENTACAO E TOPICOS \(TI-206\)) '
+(Pratica Profissional Supervisionada II) '
+(Modulo: Modulo II | Carga Horaria Pre-Curso: 10h) '
+(1.1 Integracao pratica: scripts Python + Banco de Dados Relacional +) '
+(Infraestrutura de Rede) '
+(1.2 Gestao segura de credenciais em variaveis de ambiente \(.env\) e acesso) '
+(controlado) '
+(1.3 Testes de conectividade, validacao de consultas SQL e tratamento de) '
+(falhas de rede) '
+(1.4 Documentacao de topologia, esquema de banco e relatorio tecnico do) '
+(Modulo II) '
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 8 0 R >> >> >>
+endobj
+7 0 obj
+<< /Length 1066 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([SLIDES TI-206: PRATICA PROFISSIONAL SUPERVISIONADA II - PAGINA 2]) '
+(Tecnico de Nivel Medio em Informatica   Pre-Curso CAMPUS IA \(200H NA CAMPUS) '
+(IA | MATRIZ OFICIAL 1.200H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL   PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Curricular Oficial: 1.200h \(400h/modulo\) | Pre-Curso CAMPUS IA:) '
+(200h \(20 x 10h\)) '
+(LAMINA 2   EXEMPLO PRATICO E APLICACAO) '
+(Exemplo de integracao Python + SQL com parametrizacao segura:) '
+(```python) '
+(import os, sqlite3) '
+(db_path = os.environ.get\("APP_DB_PATH", "lab_redes.db"\)) '
+(with sqlite3.connect\(db_path\) as conn:) '
+(cur = conn.cursor\(\)) '
+(cur.execute\("SELECT hostname, ip FROM dispositivos WHERE ativo = ?", \(1,\)\)) '
+(for host, ip in cur.fetchall\(\):) '
+(print\(f"{host} -> {ip}"\)) '
+(```) '
+(Uso de placeholders \(`?` ou `$1`\) previne SQL Injection.) '
+(Mercado e Pratica: Construcao de ferramentas internas de inventario de rede,) '
+(monitoramento automatizado de hosts e backends corporativos conectados.) '
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 10 0 R /Resources << /Font << /F1 11 0 R >> >> >>
+endobj
+10 0 obj
+<< /Length 812 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([SLIDES TI-206: PRATICA PROFISSIONAL SUPERVISIONADA II - PAGINA 3]) '
+(Tecnico de Nivel Medio em Informatica   Pre-Curso CAMPUS IA \(200H NA CAMPUS) '
+(IA | MATRIZ OFICIAL 1.200H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL   PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Curricular Oficial: 1.200h \(400h/modulo\) | Pre-Curso CAMPUS IA:) '
+(200h \(20 x 10h\)) '
+(LAMINA 3   EXERCICIOS E CRITERIOS DE APROVACAO) '
+(Exercicio 1: Implemente um script Python que leia uma lista de IPs do banco) '
+(SQLite/PostgreSQL e registre status de verificacao.) '
+(Exercicio 2: Documente a topologia logica de rede e o modelo relacional) '
+(utilizado no laboratorio.) '
+(Avaliacao CAMPUS IA: Teste de Fixacao \(nota >= 7,0\) e Avaliacao Final de 10) '
+(questoes \(nota >= 7,0\).) '
+ET
+endstream
+endobj
+11 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000009 0000 n 
+0000000058 0000 n 
+0000000127 0000 n 
+0000000253 0000 n 
+0000001235 0000 n 
+0000001332 0000 n 
+0000001458 0000 n 
+0000002576 0000 n 
+0000002673 0000 n 
+0000002801 0000 n 
+0000003665 0000 n 
+trailer
+<< /Size 12 /Root 1 0 R >>
+startxref
+3763
+%%EOF

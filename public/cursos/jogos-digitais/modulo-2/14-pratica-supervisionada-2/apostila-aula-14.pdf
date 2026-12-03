@@ -1,0 +1,197 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 6 0 R 9 0 R 12 0 R] /Count 4 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1838 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([JD-207: PRATICA PROFISSIONAL SUPERVISIONADA II - PAGINA 1]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(Secao 1: Ementa, Topicos e Competencias - JD-207: Pratica Profissional) '
+(Supervisionada II) '
+(Projeto integrador do Modulo II: construcao de jogo web/modular orientado a) '
+(objetos com estruturas de dados eficientes, HUD acessivel, persistencia de) '
+(placar/save em banco de dados e relatorio de QA e profiling. Referencia) '
+(oficial na matriz CETAM: 60h \(padronizada em 10h no pre-curso CAMPUS IA\).) '
+(Referencia oficial do componente na Matriz Curricular CETAM: 60h) '
+(\(padronizada em 10h no pre-curso CAMPUS IA\).) '
+(Topicos estruturados:) '
+(14.1 Arquitetura modular orientada a objetos integrando gameplay, UI) '
+(responsiva e dados) '
+(14.2 Aplicacao pratica de estruturas de dados \(pilhas de menus, mapas de) '
+(itens, filas de eventos\)) '
+(14.3 Persistencia validada de saves e placar com seguranca de dados e) '
+(tratamento de erros) '
+(14.4 Bateria de testes funcionais, unitarios e medicoes de profiling \(FPS e) '
+(uso de memoria\)) '
+(14.5 Relatorio tecnico da Pratica II documentando arquitetura, modelo de) '
+(dados e ganhos de otimizacao) '
+(Competencias esperadas:) '
+(- Desenvolver um jogo completo orientado a objetos com persistencia de dados) '
+(e interface acessivel) '
+(- Executar ciclo formal de testes, medicao de desempenho \(FPS/memoria\) e) '
+(correcao de defeitos) '
+(- Apresentar relatorio tecnico documentando arquitetura, modelo de dados e) '
+(metricas de otimizacao) '
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 8 0 R >> >> >>
+endobj
+7 0 obj
+<< /Length 1320 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([JD-207: PRATICA PROFISSIONAL SUPERVISIONADA II - PAGINA 2]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(Secao 2: Explicacao Didatica, Exemplo Pratico e Aplicacoes Profissionais) '
+(Explicacao didatica: Na Pratica Profissional Supervisionada II, o prototipo) '
+(evolui para uma aplicacao estruturada com padroes de engenharia de software.) '
+(O projeto deve demonstrar separacao clara entre entidades orientadas a) '
+(objetos \(usando interfaces e eventos\), escolha consciente de estruturas de) '
+(dados, interface responsiva com recursos de acessibilidade, gravacao/leitura) '
+(confiavel de progresso ou ranking e evidencias objetivas de QA. Exemplo) '
+(pratico: comparar no relatorio tecnico o frame time e o numero de alocacoes) '
+(por segundo antes e depois de substituir a criacao dinamica de objetos por) '
+(Object Pooling.) '
+(Aplicacoes profissionais:) '
+(Desenvolvimento full-stack de jogos Web/desktop, entrega de marcos de) '
+(producao \(Milestones\) e documentacao de qualidade tecnica.) '
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 10 0 R /Resources << /Font << /F1 11 0 R >> >> >>
+endobj
+10 0 obj
+<< /Length 1124 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([JD-207: PRATICA PROFISSIONAL SUPERVISIONADA II - PAGINA 3]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(Secao 3: Atividades de Fixacao, Exercicios Praticos e Recursos) '
+(Complementares) '
+(Exercicios praticos:) '
+(Exercicio 1: Documentar o diagrama simplificado de classes/componentes e o) '
+(fluxo de eventos entre Gameplay, Audio e HUD.) '
+(Exercicio 2: Executar roteiro com 8 casos de teste cobrindo gameplay, pausa,) '
+(salvamento, entrada invalida e acessibilidade.) '
+(Exercicio 3: Registrar comparativo de metricas \(FPS medio, frame time maximo) '
+(e memoria\) antes e apos uma otimizacao medida.) '
+(Materiais complementares e status de videoaula:) '
+(Videoaula pendente de gravacao pelo estudio institucional \(isAvailable:) '
+(false\). Siga o checklist de entrega da Pratica II na apostila.) '
+ET
+endstream
+endobj
+11 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 13 0 R /Resources << /Font << /F1 14 0 R >> >> >>
+endobj
+13 0 obj
+<< /Length 2136 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([JD-207: PRATICA PROFISSIONAL SUPERVISIONADA II - PAGINA 4]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(Secao 4: Questionario de Avaliacao e Gabarito Comentado) '
+(1. Na Pratica Profissional Supervisionada II, o que caracteriza uma entrega) '
+(tecnicamente madura integrando os componentes do Modulo II?) '
+(A\) Prototipo sem salvamento de pontuacao nem testes de desempenho.) '
+(B\) Jogo orientado a objetos com estruturas de dados eficientes, HUD) '
+(acessivel, persistencia de dados validada e relatorio de QA/profiling.) '
+(C\) Codigo inteiramente contido em um unico arquivo sem separacao de) '
+(responsabilidades.) '
+(Gabarito: Alternativa B) '
+(2. Antes de considerar otimizada uma cena com queda de FPS no projeto da) '
+(Pratica II, qual procedimento tecnico deve ser executado?) '
+(A\) Medir com profiler onde esta o gargalo real \(CPU script, fisica, alocacao) '
+(de memoria ou GPU draw calls\) antes e depois da otimizacao.) '
+(B\) Reduzir aleatoriamente a resolucao sem verificar se o gargalo esta na) '
+(logica de script em CPU.) '
+(C\) Remover o banco de dados mesmo que a consulta so ocorra ao fim da fase.) '
+(Gabarito: Alternativa A) '
+(3. Como validar a persistencia de progresso/ranking no projeto integrador) '
+(II?) '
+(A\) Mantendo a pontuacao apenas em memoria RAM temporaria perdida ao fechar a) '
+(aba.) '
+(B\) Permitindo que qualquer usuario sobrescreva o recorde de outro sem) '
+(identificacao.) '
+(C\) Testando cenarios de gravacao, leitura apos recarregamento e tratamento) '
+(de entradas invalidas ou falhas de conexao.) '
+(Gabarito: Alternativa C) '
+(Criterio de correcao e justificativa: A Pratica II une POO, estruturas de) '
+(dados, programacao web/modular, persistencia, UI/UX acessivel e QA guiado) '
+(por metricas reais de profiling. \(Nota minima 7,0 na plataforma CAMPUS IA\).) '
+ET
+endstream
+endobj
+14 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 15
+0000000000 65535 f 
+0000000009 0000 n 
+0000000058 0000 n 
+0000000134 0000 n 
+0000000260 0000 n 
+0000002150 0000 n 
+0000002247 0000 n 
+0000002373 0000 n 
+0000003745 0000 n 
+0000003842 0000 n 
+0000003970 0000 n 
+0000005147 0000 n 
+0000005245 0000 n 
+0000005374 0000 n 
+0000007563 0000 n 
+trailer
+<< /Size 15 /Root 1 0 R >>
+startxref
+7661
+%%EOF

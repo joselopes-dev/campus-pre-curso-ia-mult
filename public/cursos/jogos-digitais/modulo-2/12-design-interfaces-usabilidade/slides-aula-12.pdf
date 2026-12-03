@@ -1,0 +1,127 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 6 0 R 9 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1137 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([SLIDES JD-205: DESIGN DE INTERFACES E USABILIDADE - PAGINA 1]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(LAMINA 1 - APRESENTACAO E TOPICOS \(JD-205\)) '
+(Design de Interfaces e Usabilidade) '
+(Modulo: Modulo II | Carga Horaria Pre-Curso: 10h \(Ref. CETAM: 60h\)) '
+(12.1 Heuristicas de usabilidade e arquitetura da informacao aplicadas a) '
+(menus, configuracoes e onboarding) '
+(12.2 Interfaces diegeticas, espaciais, meta e nao diegeticas: quando usar) '
+(cada abordagem no HUD) '
+(12.3 Game Feel \(Juice\) equilibrado: feedback visual, sonoro e tatil sem) '
+(poluir a leitura da acao) '
+(12.4 Acessibilidade em jogos: contraste, tamanho de fonte, legendas, modo) '
+(daltonico e remapeamento de controles) '
+(12.5 Design responsivo para multiplas resolucoes e proporcoes \(16:9,) '
+(ultrawide, portrait mobile\)) '
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 8 0 R >> >> >>
+endobj
+7 0 obj
+<< /Length 1293 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([SLIDES JD-205: DESIGN DE INTERFACES E USABILIDADE - PAGINA 2]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(LAMINA 2 - EXEMPLO PRATICO E APLICACAO) '
+(Explicacao didatica: Uma interface excelente e aquela que comunica o estado) '
+(critico \(vida, municao, objetivo, cooldown\) em fracoes de segundo sem) '
+(desviar os olhos do centro da acao. Enquanto a interface nao diegetica fica) '
+(na camada da tela \(como minimapa no canto\), a interface diegetica integra a) '
+(informacao ao proprio mundo \(como um visor luminoso nas costas da armadura) '
+(do personagem\). Para acessibilidade real, nunca comunique perigo ou raridade) '
+(apenas pela cor: combine cor + icone/forma + som/texto, permita ajustar) '
+(tamanho de legendas e remapeamento de teclas, garantindo inclusao a mais) '
+(jogadores.) '
+(Mercado e Pratica: Design de UI/UX para jogos, prototipagem de menus e HUDs,) '
+(consultoria de acessibilidade \(Game Accessibility Guidelines\) e testes de) '
+(usabilidade.) '
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 10 0 R /Resources << /Font << /F1 11 0 R >> >> >>
+endobj
+10 0 obj
+<< /Length 988 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([SLIDES JD-205: DESIGN DE INTERFACES E USABILIDADE - PAGINA 3]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(LAMINA 3 - EXERCICIOS E CRITERIOS DE APROVACAO) '
+(Exercicio 1: Classificar 5 elementos de UI de jogos conhecidos entre) '
+(diegetico, nao diegetico, espacial e meta.) '
+(Exercicio 2: Auditar um HUD hipotetico identificando excesso de carga) '
+(cognitiva e propor layout enxuto com hierarquia visual clara.) '
+(Exercicio 3: Especificar checklist de 6 requisitos praticos de) '
+(acessibilidade \(visual, auditiva e motora\) para um jogo 2D de acao.) '
+(Avaliacao CAMPUS IA: Teste de Fixacao \(nota >= 7,0\) e Avaliacao Final de 10) '
+(questoes \(nota >= 7,0\).) '
+ET
+endstream
+endobj
+11 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000009 0000 n 
+0000000058 0000 n 
+0000000127 0000 n 
+0000000253 0000 n 
+0000001442 0000 n 
+0000001539 0000 n 
+0000001665 0000 n 
+0000003010 0000 n 
+0000003107 0000 n 
+0000003235 0000 n 
+0000004275 0000 n 
+trailer
+<< /Size 12 /Root 1 0 R >>
+startxref
+4373
+%%EOF

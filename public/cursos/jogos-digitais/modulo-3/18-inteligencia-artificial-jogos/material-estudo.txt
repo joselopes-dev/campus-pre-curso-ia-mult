@@ -1,0 +1,58 @@
+# JD-304 — INTELIGÊNCIA ARTIFICIAL APLICADA A JOGOS
+# Curso Técnico de Nível Médio em Programação de Jogos Digitais — Pré-Curso CAMPUS IA (190 HORAS NA CAMPUS IA)
+# MÓDULO: Módulo III | CARGA HORÁRIA CAMPUS IA: 10 HORAS
+# Referência Documental: Matriz Curricular CETAM (1.000h totais na matriz oficial; 40h neste componente como referência documental).
+
+--- Página 1: Secao 1: Ementa, Topicos e Competencias — JD-304: Inteligência Artificial Aplicada a Jogos
+Máquinas de Estados Finitos (FSM) e Behavior Trees para NPCs, comportamentos de direcionamento (Steering Behaviors), navegação em grafos/NavMesh com algoritmo A* (A-Star), percepção sensorial e geração procedural básica. Referência oficial na matriz CETAM: 40h (padronizada em 10h no pré-curso CAMPUS IA).
+
+Referencia oficial do componente na Matriz Curricular CETAM: 40h (padronizada em 10h no pre-curso CAMPUS IA).
+
+Topicos estruturados:
+18.1 Maquinas de Estados Finitos (FSM) para NPCs: Patrulha, Alerta, Perseguicao, Ataque e Recuo
+18.2 Behavior Trees (Arvores de Comportamento): nos Sequence, Selector, Leaf e Decorators
+18.3 Steering Behaviors (Craig Reynolds): Seek, Flee, Arrive, Wander e desvio de obstaculos
+18.4 Navegacao e Pathfinding: grafos em grade, NavMesh e algoritmo heuristico A* (f(n) = g(n) + h(n))
+18.5 Percepcão sensorial (campo de visao, audicao), balanceamento de desafio justo e geracao procedural basica
+
+Competencias esperadas:
+- Implementar agentes autônomos com Máquinas de Estados Finitos (FSM) e Behavior Trees
+- Aplicar algoritmos de pathfinding (A* / NavMesh) e Steering Behaviors (seek, flee, patrol)
+- Ajustar dificuldade adaptativa e comportamentos de NPCs equilibrando desafio e previsibilidade
+
+--- Página 2: Secao 2: Explicacao Didatica, Exemplo Pratico e Aplicacoes Profissionais
+Explicacao didatica: Na Inteligencia Artificial aplicada a jogos, o objetivo nao e criar um oponente invencivel, mas sim agentes criveis, legiveis e divertidos de enfrentar. Maquinas de Estados Finitos (FSM) funcionam muito bem para inimigos simples (Patrulha -> se ver jogador vai para Perseguir -> se entrar no alcance vai para Atacar). Quando o comportamento fica complexo, Behavior Trees oferecem composicao modular via nos Selector (tenta filhos ate um ter sucesso) e Sequence (executa passos em ordem enquanto tiverem sucesso). Para contornar paredes e corredores, o algoritmo A* calcula f(n) = g(n) + h(n) combinando o custo real desde a origem com a distancia heuristica ate o alvo sobre um grafo ou NavMesh.
+
+Aplicacoes profissionais:
+Programacao de IA de combate, NPCs aliados, simuladores de trafego/multidao, balanceamento adaptativo e geracao procedural de fases.
+
+--- Página 3: Secao 3: Atividades de Fixacao, Exercicios Praticos e Recursos Complementares
+Exercicios praticos:
+Exercicio 1: Desenhar uma FSM de guarda com 4 estados e condicoes explicitas de transicao (visao, som, perda de alvo, baixa vida).
+Exercicio 2: Calcular f(n) = g(n) + h(n) (distancia Manhattan) em uma pequena grade 4x4 com obstaculo para escolher o proximo passo do A*.
+Exercicio 3: Estruturar uma Behavior Tree simples com Selector raiz decidindo entre "Fugir se vida < 20%", "Atacar se proximo" ou "Patrulhar".
+
+Materiais complementares e status de videoaula:
+Videoaula pendente de gravacao pelo estudio institucional (isAvailable: false). Revise o passo a passo do A* e Behavior Trees nos slides.
+
+--- Página 4: Secao 4: Questionario de Avaliacao e Gabarito Comentado
+1. Como o algoritmo A* (A-Star) encontra caminhos eficientes em grafos ou malhas de navegação (NavMesh) para NPCs?
+  A) Movendo o personagem em linha reta ignorando completamente paredes e obstáculos.
+  B) Combinando o custo real percorrido desde a origem g(n) com uma estimativa heurística até o destino h(n) por meio de f(n) = g(n) + h(n).
+  C) Testando combinações puramente aleatórias até que o tempo da fase acabe.
+Gabarito: Alternativa B
+
+2. Qual vantagem Behavior Trees (Árvores de Comportamento) oferecem em relação a Máquinas de Estados Finitos (FSM) muito grandes?
+  A) Maior modularidade e legibilidade hierárquica (nós Sequence, Selector e Decorators), evitando explosão combinatória de transições entre estados.
+  B) Impedem que o NPC tome decisões condicionais baseadas em sensores.
+  C) Exigem que todos os estados estejam conectados diretamente a todos os outros estados.
+Gabarito: Alternativa A
+
+3. Na IA aplicada a jogos, qual é o objetivo principal de um bom comportamento de adversário ou aliado?
+  A) Ler diretamente a posição futura do controle do jogador com precisão impossível para vencer em 1 segundo.
+  B) Consumir 100% da CPU calculando milhares de passos por frame sem orçamento de tempo.
+  C) Criar a ilusão de inteligência, legibilidade tática e diversão justa ao jogador, em vez de trapaça perfeita instantânea.
+Gabarito: Alternativa C
+
+Criterio de correcao e justificativa: O algoritmo A* equilibra custo real e heurística admissível; Behavior Trees escalam comportamentos de forma modular; e IA de jogos prioriza desafio justo, legibilidade e orçamento de processamento. (Nota minima 7,0 na plataforma CAMPUS IA).
+

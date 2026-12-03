@@ -1,0 +1,200 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 6 0 R 9 0 R 12 0 R] /Count 4 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1878 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([JD-205: DESIGN DE INTERFACES E USABILIDADE - PAGINA 1]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(Secao 1: Ementa, Topicos e Competencias - JD-205: Design de Interfaces e) '
+(Usabilidade) '
+(Principios de UI/UX e heuristicas de usabilidade aplicadas a jogos,) '
+(interfaces diegeticas vs. nao diegeticas, projeto de HUD claro, feedback) '
+(sensorial \(game feel/juice\), acessibilidade visual/motora e navegacao) '
+(multi-resolucao. Referencia oficial na matriz CETAM: 60h \(padronizada em 10h) '
+(no pre-curso CAMPUS IA\).) '
+(Referencia oficial do componente na Matriz Curricular CETAM: 60h) '
+(\(padronizada em 10h no pre-curso CAMPUS IA\).) '
+(Topicos estruturados:) '
+(12.1 Heuristicas de usabilidade e arquitetura da informacao aplicadas a) '
+(menus, configuracoes e onboarding) '
+(12.2 Interfaces diegeticas, espaciais, meta e nao diegeticas: quando usar) '
+(cada abordagem no HUD) '
+(12.3 Game Feel \(Juice\) equilibrado: feedback visual, sonoro e tatil sem) '
+(poluir a leitura da acao) '
+(12.4 Acessibilidade em jogos: contraste, tamanho de fonte, legendas, modo) '
+(daltonico e remapeamento de controles) '
+(12.5 Design responsivo para multiplas resolucoes e proporcoes \(16:9,) '
+(ultrawide, portrait mobile\)) '
+(Competencias esperadas:) '
+(- Projetar HUDs, menus e fluxos de onboarding intuitivos com baixa carga) '
+(cognitiva) '
+(- Incorporar recursos de acessibilidade em jogos \(legendas, alto contraste,) '
+(remapeamento de controles\)) '
+(- Avaliar usabilidade com testes de observacao de jogadores e ajustes) '
+(iterativos de feedback) '
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 8 0 R >> >> >>
+endobj
+7 0 obj
+<< /Length 1327 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([JD-205: DESIGN DE INTERFACES E USABILIDADE - PAGINA 2]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(Secao 2: Explicacao Didatica, Exemplo Pratico e Aplicacoes Profissionais) '
+(Explicacao didatica: Uma interface excelente e aquela que comunica o estado) '
+(critico \(vida, municao, objetivo, cooldown\) em fracoes de segundo sem) '
+(desviar os olhos do centro da acao. Enquanto a interface nao diegetica fica) '
+(na camada da tela \(como minimapa no canto\), a interface diegetica integra a) '
+(informacao ao proprio mundo \(como um visor luminoso nas costas da armadura) '
+(do personagem\). Para acessibilidade real, nunca comunique perigo ou raridade) '
+(apenas pela cor: combine cor + icone/forma + som/texto, permita ajustar) '
+(tamanho de legendas e remapeamento de teclas, garantindo inclusao a mais) '
+(jogadores.) '
+(Aplicacoes profissionais:) '
+(Design de UI/UX para jogos, prototipagem de menus e HUDs, consultoria de) '
+(acessibilidade \(Game Accessibility Guidelines\) e testes de usabilidade.) '
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 10 0 R /Resources << /Font << /F1 11 0 R >> >> >>
+endobj
+10 0 obj
+<< /Length 1127 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([JD-205: DESIGN DE INTERFACES E USABILIDADE - PAGINA 3]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(Secao 3: Atividades de Fixacao, Exercicios Praticos e Recursos) '
+(Complementares) '
+(Exercicios praticos:) '
+(Exercicio 1: Classificar 5 elementos de UI de jogos conhecidos entre) '
+(diegetico, nao diegetico, espacial e meta.) '
+(Exercicio 2: Auditar um HUD hipotetico identificando excesso de carga) '
+(cognitiva e propor layout enxuto com hierarquia visual clara.) '
+(Exercicio 3: Especificar checklist de 6 requisitos praticos de) '
+(acessibilidade \(visual, auditiva e motora\) para um jogo 2D de acao.) '
+(Materiais complementares e status de videoaula:) '
+(Videoaula pendente de gravacao pelo estudio institucional \(isAvailable:) '
+(false\). Consulte os modelos de HUD e acessibilidade nos slides.) '
+ET
+endstream
+endobj
+11 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 13 0 R /Resources << /Font << /F1 14 0 R >> >> >>
+endobj
+13 0 obj
+<< /Length 2145 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([JD-205: DESIGN DE INTERFACES E USABILIDADE - PAGINA 4]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(Secao 4: Questionario de Avaliacao e Gabarito Comentado) '
+(1. Qual e a diferenca entre uma interface diegetica e uma interface nao) '
+(diegetica em um jogo digital?) '
+(A\) Interfaces diegeticas nao exibem nenhuma informacao util ao jogador.) '
+(B\) A interface diegetica existe dentro do mundo do jogo e e visivel aos) '
+(personagens \(ex.: visor do capacete\), enquanto a nao diegetica fica) '
+(sobreposta na tela apenas para o jogador.) '
+(C\) Interfaces nao diegeticas sao proibidas em jogos 2D.) '
+(Gabarito: Alternativa B) '
+(2. Quais recursos tornam o design de interface e feedback de um jogo) '
+(verdadeiramente acessivel a mais jogadores?) '
+(A\) Alto contraste configuravel, legendas legiveis para audio/dialogos,) '
+(indicadores visuais alem da cor \(para daltonismo\) e remapeamento de) '
+(controles.) '
+(B\) Remover opcoes de volume e obrigar o uso de fontes minusculas sem) '
+(contraste.) '
+(C\) Comunicar alertas criticos exclusivamente por diferenciacao sutil entre) '
+(verde e vermelho.) '
+(Gabarito: Alternativa A) '
+(3. Por que o excesso de elementos simultaneos no HUD prejudica a usabilidade) '
+(durante partidas intensas?) '
+(A\) Reduz a necessidade de testes de usabilidade com usuarios reais.) '
+(B\) Garante que jogadores iniciantes memorizem todas as mecanicas no primeiro) '
+(segundo.) '
+(C\) Aumenta a carga cognitiva, obstrui o campo de visao util e dificulta a) '
+(tomada rapida de decisao.) '
+(Gabarito: Alternativa C) '
+(Criterio de correcao e justificativa: Interfaces diegeticas integram) '
+(informacao a narrativa espacial; acessibilidade exige redundancia) '
+(visual/textual e personalizacao; e HUDs enxutos preservam atencao e clareza.) '
+(\(Nota minima 7,0 na plataforma CAMPUS IA\).) '
+ET
+endstream
+endobj
+14 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 15
+0000000000 65535 f 
+0000000009 0000 n 
+0000000058 0000 n 
+0000000134 0000 n 
+0000000260 0000 n 
+0000002190 0000 n 
+0000002287 0000 n 
+0000002413 0000 n 
+0000003792 0000 n 
+0000003889 0000 n 
+0000004017 0000 n 
+0000005197 0000 n 
+0000005295 0000 n 
+0000005424 0000 n 
+0000007622 0000 n 
+trailer
+<< /Size 15 /Root 1 0 R >>
+startxref
+7720
+%%EOF

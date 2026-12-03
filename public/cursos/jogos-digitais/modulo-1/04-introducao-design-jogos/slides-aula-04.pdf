@@ -1,0 +1,127 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 6 0 R 9 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1104 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([SLIDES JD-104: INTRODUCAO AO DESIGN DE JOGOS - PAGINA 1]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(LAMINA 1 - APRESENTACAO E TOPICOS \(JD-104\)) '
+(Introducao ao Design de Jogos) '
+(Modulo: Modulo I | Carga Horaria Pre-Curso: 10h \(Ref. CETAM: 40h\)) '
+(4.1 Concepcao de jogo: high concept, pilares de design, publico-alvo e) '
+(definicao de escopo viavel) '
+(4.2 Game Design Document \(GDD\) enxuto e vivo: visao geral, mecanicas,) '
+(progressao e referencias) '
+(4.3 Core Loop, economia interna \(fontes e sumidouros de recursos\) e curva de) '
+(aprendizado/Flow) '
+(4.4 Principios de Level Design: introducao segura, variacao de desafio,) '
+(ritmo e marcos visuais \(landmarks\)) '
+(4.5 Prototipagem rapida em papel/digital e conducao estruturada de sessoes) '
+(de playtesting) '
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 8 0 R >> >> >>
+endobj
+7 0 obj
+<< /Length 1397 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([SLIDES JD-104: INTRODUCAO AO DESIGN DE JOGOS - PAGINA 2]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(LAMINA 2 - EXEMPLO PRATICO E APLICACAO) '
+(Explicacao didatica: Projetar um jogo antes de programar evita retrabalho e) '
+(aumento descontrolado de escopo \(scope creep\). O Core Loop define o ciclo) '
+(minimo repetitivo: por exemplo, explorar sala -> enfrentar obstaculo ->) '
+(coletar recurso -> aprimorar habilidade. Pelo canal de Flow, se a) '
+(dificuldade sobe rapido demais sem ensinar a mecanica, surge frustracao; se) '
+(nao ha desafio, surge tedio. Exemplo pratico: no Level Design da primeira) '
+(fase, apresentamos um salto curto sobre chao seguro \(ensina sem punir\),) '
+(depois sobre um fosso pequeno \(aplica com risco controlado\) e por fim) '
+(combinando salto com plataforma movel \(sintese\). Antes do codigo final, um) '
+(prototipo em cartolina valida se as regras sao divertidas e compreensiveis.) '
+(Mercado e Pratica: Atuacao como Game Designer, Level Designer, Product) '
+(Designer de jogos e lideranca de prototipagem em equipes multidisciplinares.) '
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 10 0 R /Resources << /Font << /F1 11 0 R >> >> >>
+endobj
+10 0 obj
+<< /Length 1001 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([SLIDES JD-104: INTRODUCAO AO DESIGN DE JOGOS - PAGINA 3]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(LAMINA 3 - EXERCICIOS E CRITERIOS DE APROVACAO) '
+(Exercicio 1: Redigir um One-Page GDD para um jogo 2D original contendo) '
+(titulo, genero, pilares, core loop e condicao de vitoria.) '
+(Exercicio 2: Desenhar a curva de 3 fases aplicando introducao segura,) '
+(desenvolvimento e desafio final para uma mecanica de gancho.) '
+(Exercicio 3: Elaborar roteiro de playtest com 5 perguntas observacionais) '
+(neutras para aplicar a novos jogadores sem induzir respostas.) '
+(Avaliacao CAMPUS IA: Teste de Fixacao \(nota >= 7,0\) e Avaliacao Final de 10) '
+(questoes \(nota >= 7,0\).) '
+ET
+endstream
+endobj
+11 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000009 0000 n 
+0000000058 0000 n 
+0000000127 0000 n 
+0000000253 0000 n 
+0000001409 0000 n 
+0000001506 0000 n 
+0000001632 0000 n 
+0000003081 0000 n 
+0000003178 0000 n 
+0000003306 0000 n 
+0000004360 0000 n 
+trailer
+<< /Size 12 /Root 1 0 R >>
+startxref
+4458
+%%EOF

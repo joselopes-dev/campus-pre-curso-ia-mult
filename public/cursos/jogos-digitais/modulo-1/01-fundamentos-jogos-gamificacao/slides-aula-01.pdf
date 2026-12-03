@@ -1,0 +1,129 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 6 0 R 9 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1165 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([SLIDES JD-101: FUNDAMENTOS DE JOGOS DIGITAIS E GAMIFICACAO - PAGINA 1]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(LAMINA 1 - APRESENTACAO E TOPICOS \(JD-101\)) '
+(Fundamentos de Jogos Digitais e Gamificacao) '
+(Modulo: Modulo I | Carga Horaria Pre-Curso: 10h \(Ref. CETAM: 40h\)) '
+(1.1 Evolucao historica dos jogos digitais, plataformas \(PC, consoles, web,) '
+(mobile e XR\) e cadeia produtiva) '
+(1.2 Taxonomia de generos \(plataforma, RPG, puzzle, estrategia, acao,) '
+(simulacao\) e perfis de jogadores) '
+(1.3 Framework MDA: relacao entre Mecanicas \(regras\), Dinamicas \(execucao\) e) '
+(Estetica \(emocao\)) '
+(1.4 Gamificacao aplicada a educacao, treinamento corporativo e produtos) '
+(digitais com motivacao intrinseca) '
+(1.5 Etica na economia de jogos: combate a padroes manipulativos \(dark) '
+(patterns\) e protecao de menores) '
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 8 0 R >> >> >>
+endobj
+7 0 obj
+<< /Length 1406 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([SLIDES JD-101: FUNDAMENTOS DE JOGOS DIGITAIS E GAMIFICACAO - PAGINA 2]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(LAMINA 2 - EXEMPLO PRATICO E APLICACAO) '
+(Explicacao didatica: Um jogo digital combina regras formais com) '
+(interatividade em tempo real para produzir uma experiencia significativa.) '
+(Pelo modelo MDA, o programador implementa Mecanicas \(ex.: barra de energia,) '
+(pontuacao por combo, tempo limite\), que ao interagirem com o jogador geram) '
+(Dinamicas \(ex.: corrida contra o relogio ou cooperacao\), despertando) '
+(Esteticas como desafio, descoberta ou fantasia. Na gamificacao, aplicamos) '
+(esses elementos fora do entretenimento sem reduzir a atividade a pontuacoes) '
+(vazias. Exemplo pratico: em um aplicativo de estudos da CAMPUS IA, oferecer) '
+(trilhas de maestria, feedback imediato apos cada exercicio e desbloqueio) '
+(progressivo de desafios gera autonomia e competencia.) '
+(Mercado e Pratica: Atuacao em estudios independentes \(indie\), empresas de) '
+(serious games, edtechs, simuladores industriais e projetos de gamificacao) '
+(corporativa.) '
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 10 0 R /Resources << /Font << /F1 11 0 R >> >> >>
+endobj
+10 0 obj
+<< /Length 1045 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([SLIDES JD-101: FUNDAMENTOS DE JOGOS DIGITAIS E GAMIFICACAO - PAGINA 3]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(LAMINA 3 - EXERCICIOS E CRITERIOS DE APROVACAO) '
+(Exercicio 1: Analisar um jogo conhecido decompondo 4 Mecanicas, 3 Dinamicas) '
+(observadas e 2 Esteticas predominantes pelo modelo MDA.) '
+(Exercicio 2: Projetar um sistema gamificado para treino de logica de) '
+(programacao definindo metas claras, feedback e recompensas nao) '
+(manipulativas.) '
+(Exercicio 3: Mapear os papeis da equipe de desenvolvimento \(Game Designer,) '
+(Programador, Artista 2D/3D, Audio e QA\) em um cronograma enxuto.) '
+(Avaliacao CAMPUS IA: Teste de Fixacao \(nota >= 7,0\) e Avaliacao Final de 10) '
+(questoes \(nota >= 7,0\).) '
+ET
+endstream
+endobj
+11 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000009 0000 n 
+0000000058 0000 n 
+0000000127 0000 n 
+0000000253 0000 n 
+0000001470 0000 n 
+0000001567 0000 n 
+0000001693 0000 n 
+0000003151 0000 n 
+0000003248 0000 n 
+0000003376 0000 n 
+0000004474 0000 n 
+trailer
+<< /Size 12 /Root 1 0 R >>
+startxref
+4572
+%%EOF

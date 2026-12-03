@@ -1,0 +1,127 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 6 0 R 9 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1145 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([SLIDES JD-304: INTELIGENCIA ARTIFICIAL APLICADA A JOGOS - PAGINA 1]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(LAMINA 1 - APRESENTACAO E TOPICOS \(JD-304\)) '
+(Inteligencia Artificial Aplicada a Jogos) '
+(Modulo: Modulo III | Carga Horaria Pre-Curso: 10h \(Ref. CETAM: 40h\)) '
+(18.1 Maquinas de Estados Finitos \(FSM\) para NPCs: Patrulha, Alerta,) '
+(Perseguicao, Ataque e Recuo) '
+(18.2 Behavior Trees \(Arvores de Comportamento\): nos Sequence, Selector, Leaf) '
+(e Decorators) '
+(18.3 Steering Behaviors \(Craig Reynolds\): Seek, Flee, Arrive, Wander e) '
+(desvio de obstaculos) '
+(18.4 Navegacao e Pathfinding: grafos em grade, NavMesh e algoritmo) '
+(heuristico A* \(f\(n\) = g\(n\) + h\(n\)\)) '
+(18.5 Percepcao sensorial \(campo de visao, audicao\), balanceamento de desafio) '
+(justo e geracao procedural basica) '
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 8 0 R >> >> >>
+endobj
+7 0 obj
+<< /Length 1404 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([SLIDES JD-304: INTELIGENCIA ARTIFICIAL APLICADA A JOGOS - PAGINA 2]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(LAMINA 2 - EXEMPLO PRATICO E APLICACAO) '
+(Explicacao didatica: Na Inteligencia Artificial aplicada a jogos, o objetivo) '
+(nao e criar um oponente invencivel, mas sim agentes criveis, legiveis e) '
+(divertidos de enfrentar. Maquinas de Estados Finitos \(FSM\) funcionam muito) '
+(bem para inimigos simples \(Patrulha -> se ver jogador vai para Perseguir ->) '
+(se entrar no alcance vai para Atacar\). Quando o comportamento fica complexo,) '
+(Behavior Trees oferecem composicao modular via nos Selector \(tenta filhos) '
+(ate um ter sucesso\) e Sequence \(executa passos em ordem enquanto tiverem) '
+(sucesso\). Para contornar paredes e corredores, o algoritmo A* calcula f\(n\) =) '
+(g\(n\) + h\(n\) combinando o custo real desde a origem com a distancia) '
+(heuristica ate o alvo sobre um grafo ou NavMesh.) '
+(Mercado e Pratica: Programacao de IA de combate, NPCs aliados, simuladores) '
+(de trafego/multidao, balanceamento adaptativo e geracao procedural de fases.) '
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 10 0 R /Resources << /Font << /F1 11 0 R >> >> >>
+endobj
+10 0 obj
+<< /Length 1040 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([SLIDES JD-304: INTELIGENCIA ARTIFICIAL APLICADA A JOGOS - PAGINA 3]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(LAMINA 3 - EXERCICIOS E CRITERIOS DE APROVACAO) '
+(Exercicio 1: Desenhar uma FSM de guarda com 4 estados e condicoes explicitas) '
+(de transicao \(visao, som, perda de alvo, baixa vida\).) '
+(Exercicio 2: Calcular f\(n\) = g\(n\) + h\(n\) \(distancia Manhattan\) em uma) '
+(pequena grade 4x4 com obstaculo para escolher o proximo passo do A*.) '
+(Exercicio 3: Estruturar uma Behavior Tree simples com Selector raiz) '
+(decidindo entre "Fugir se vida < 20%", "Atacar se proximo" ou "Patrulhar".) '
+(Avaliacao CAMPUS IA: Teste de Fixacao \(nota >= 7,0\) e Avaliacao Final de 10) '
+(questoes \(nota >= 7,0\).) '
+ET
+endstream
+endobj
+11 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000009 0000 n 
+0000000058 0000 n 
+0000000127 0000 n 
+0000000253 0000 n 
+0000001450 0000 n 
+0000001547 0000 n 
+0000001673 0000 n 
+0000003129 0000 n 
+0000003226 0000 n 
+0000003354 0000 n 
+0000004447 0000 n 
+trailer
+<< /Size 12 /Root 1 0 R >>
+startxref
+4545
+%%EOF

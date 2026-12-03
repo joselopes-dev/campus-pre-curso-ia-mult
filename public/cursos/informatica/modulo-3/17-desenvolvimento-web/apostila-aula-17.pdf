@@ -1,0 +1,191 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 6 0 R 9 0 R 12 0 R] /Count 4 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1406 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([TI-304: DESENVOLVIMENTO WEB - PAGINA 1]) '
+(Tecnico de Nivel Medio em Informatica   Pre-Curso CAMPUS IA \(200H NA CAMPUS) '
+(IA | MATRIZ OFICIAL 1.200H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL   PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Curricular Oficial: 1.200h \(400h/modulo\) | Pre-Curso CAMPUS IA:) '
+(200h \(20 x 10h\)) '
+(Secao 1: Ementa, Topicos e Subtopicos   TI-304: Desenvolvimento Web) '
+(Fundamentos da Web \(HTTP, cliente-servidor\), HTML5 semantico e acessivel,) '
+(CSS3 responsivo \(Flexbox/Grid\), JavaScript moderno \(DOM, Fetch API\), APIs) '
+(REST em JSON, validacao e boas praticas de seguranca web.) '
+(Topicos estruturados:) '
+(1.1 Arquitetura Web \(HTTP/HTTPS, cliente-servidor, codigos de status) '
+(2xx/4xx/5xx\)) '
+(1.2 HTML5 semantico e acessivel \(WAI-ARIA, formularios, contrastes\)) '
+(1.3 CSS3 moderno e responsivo: Flexbox, CSS Grid e Media Queries) '
+(\(mobile-first\)) '
+(1.4 JavaScript moderno \(ES6+\), manipulacao segura do DOM, Fetch API/JSON e) '
+(prevencao a XSS/CSRF) '
+(Competencias esperadas:) '
+(- Construir paginas responsivas e acessiveis utilizando HTML5 semantico e) '
+(CSS3 moderno) '
+(- Implementar interatividade no frontend com JavaScript, manipulacao do DOM) '
+(e consumo de APIs REST) '
+(- Aplicar medidas essenciais de seguranca web no tratamento de entradas e) '
+(comunicacao cliente-servidor) '
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 8 0 R >> >> >>
+endobj
+7 0 obj
+<< /Length 1159 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([TI-304: DESENVOLVIMENTO WEB - PAGINA 2]) '
+(Tecnico de Nivel Medio em Informatica   Pre-Curso CAMPUS IA \(200H NA CAMPUS) '
+(IA | MATRIZ OFICIAL 1.200H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL   PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Curricular Oficial: 1.200h \(400h/modulo\) | Pre-Curso CAMPUS IA:) '
+(200h \(20 x 10h\)) '
+(Secao 2: Explicacao Didatica, Exemplo Pratico e Aplicacoes Profissionais) '
+(Exemplo pratico de consumo seguro de API REST com Fetch API:) '
+(```javascript) '
+(async function carregarAtivos\(\) {) '
+(const resp = await fetch\("/api/v1/ativos"\);) '
+(if \(!resp.ok\) throw new Error\("Falha ao consultar API"\);) '
+(const itens = await resp.json\(\);) '
+(const lista = document.getElementById\("lista-ativos"\);) '
+(itens.forEach\(\(item\) => {) '
+(const li = document.createElement\("li"\);) '
+(li.textContent = `${item.codigo} - ${item.nome}`; // evita XSS) '
+(lista.appendChild\(li\);) '
+(}\);) '
+(}) '
+(```) '
+(Aplicacoes profissionais:) '
+(Desenvolvimento de portais web responsivos, paineis administrativos, consumo) '
+(de APIs REST e criacao de interfaces acessiveis.) '
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 10 0 R /Resources << /Font << /F1 11 0 R >> >> >>
+endobj
+10 0 obj
+<< /Length 984 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([TI-304: DESENVOLVIMENTO WEB - PAGINA 3]) '
+(Tecnico de Nivel Medio em Informatica   Pre-Curso CAMPUS IA \(200H NA CAMPUS) '
+(IA | MATRIZ OFICIAL 1.200H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL   PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Curricular Oficial: 1.200h \(400h/modulo\) | Pre-Curso CAMPUS IA:) '
+(200h \(20 x 10h\)) '
+(Secao 3: Atividades de Fixacao, Exercicios Praticos e Recursos) '
+(Complementares) '
+(Exercicios praticos:) '
+(Exercicio 1: Crie uma pagina HTML5 semantica com grid de 2 colunas em) '
+(desktop e 1 coluna em smartphone usando CSS Grid.) '
+(Exercicio 2: Explique por que `textContent` e mais seguro que `innerHTML` ao) '
+(renderizar dados fornecidos por usuarios.) '
+(Materiais complementares e status de videoaula:) '
+(Leitura complementar: MDN Web Docs \(HTML, CSS, JavaScript, HTTP\) e WCAG 2.1) '
+(\(Acessibilidade Web\). Videoaula expositiva institucional: pendente de) '
+(gravacao pelo estudio.) '
+ET
+endstream
+endobj
+11 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 13 0 R /Resources << /Font << /F1 14 0 R >> >> >>
+endobj
+13 0 obj
+<< /Length 1851 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([TI-304: DESENVOLVIMENTO WEB - PAGINA 4]) '
+(Tecnico de Nivel Medio em Informatica   Pre-Curso CAMPUS IA \(200H NA CAMPUS) '
+(IA | MATRIZ OFICIAL 1.200H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL   PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Curricular Oficial: 1.200h \(400h/modulo\) | Pre-Curso CAMPUS IA:) '
+(200h \(20 x 10h\)) '
+(Secao 4: Questionario de Avaliacao e Gabarito Comentado) '
+(1. Qual beneficio traz o uso de tags semanticas HTML5 \(`<header>`, `<nav>`,) '
+(`<main>`, `<article>`, `<footer>`\) no desenvolvimento web?) '
+(A\) Melhora a acessibilidade para leitores de tela, a organizacao do codigo e) '
+(a indexacao por mecanismos de busca \(SEO\).) '
+(B\) Substitui completamente a necessidade de CSS ou JavaScript.) '
+(C\) Impede que a pagina abra em dispositivos moveis.) '
+(Gabarito: Alternativa A) '
+(2. Em uma API RESTful sobre HTTP, quais metodos correspondem tipicamente a) '
+(leitura de recursos e a criacao de um novo registro?) '
+(A\) GET para leitura e POST para criacao.) '
+(B\) DELETE para leitura e HEAD para exclusao.) '
+(C\) POST para leitura e GET para apagar tabelas.) '
+(Gabarito: Alternativa A) '
+(3. Qual pratica de seguranca web previne vulnerabilidades de XSS \(Cross-Site) '
+(Scripting\) no frontend?) '
+(A\) Concatenar strings digitadas pelo usuario diretamente dentro de) '
+(`innerHTML` sem sanitizacao.) '
+(B\) Usar vinculacao segura de texto \(`textContent` / bindings seguros do) '
+(framework\) e validar/escapar entradas no servidor e cliente.) '
+(C\) Salvar senhas em texto claro na URL.) '
+(Gabarito: Alternativa B) '
+(Criterio de correcao e justificativa: HTML5 semantico fortalece) '
+(acessibilidade e SEO, REST usa verbos HTTP padronizados \(GET/POST\) e) '
+(bindings seguros previnem ataques XSS. \(Nota minima 7,0 na plataforma CAMPUS) '
+(IA\).) '
+ET
+endstream
+endobj
+14 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 15
+0000000000 65535 f 
+0000000009 0000 n 
+0000000058 0000 n 
+0000000134 0000 n 
+0000000260 0000 n 
+0000001718 0000 n 
+0000001815 0000 n 
+0000001941 0000 n 
+0000003152 0000 n 
+0000003249 0000 n 
+0000003377 0000 n 
+0000004413 0000 n 
+0000004511 0000 n 
+0000004640 0000 n 
+0000006544 0000 n 
+trailer
+<< /Size 15 /Root 1 0 R >>
+startxref
+6642
+%%EOF

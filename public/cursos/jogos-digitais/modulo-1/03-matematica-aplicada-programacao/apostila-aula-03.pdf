@@ -1,0 +1,197 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 6 0 R 9 0 R 12 0 R] /Count 4 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1854 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([JD-103: MATEMATICA APLICADA A PROGRAMACAO - PAGINA 1]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(Secao 1: Ementa, Topicos e Competencias - JD-103: Matematica Aplicada a) '
+(Programacao) '
+(Sistemas de coordenadas 2D/3D, algebra vetorial \(soma, normalizacao, produto) '
+(escalar e vetorial\), trigonometria para rotacao e mira, matrizes de) '
+(transformacao e probabilidade para balanceamento. Referencia oficial na) '
+(matriz CETAM: 40h \(padronizada em 10h no pre-curso CAMPUS IA\).) '
+(Referencia oficial do componente na Matriz Curricular CETAM: 40h) '
+(\(padronizada em 10h no pre-curso CAMPUS IA\).) '
+(Topicos estruturados:) '
+(3.1 Sistemas de coordenadas cartesianas 2D e 3D \(eixos X, Y, Z\) e espaco de) '
+(tela vs. espaco de mundo) '
+(3.2 Vetores: soma, subtracao \(vetor direcao entre dois pontos\), magnitude,) '
+(normalizacao e interpolacao linear \(Lerp\)) '
+(3.3 Produto escalar \(Dot Product\) para campo de visao e produto vetorial) '
+(\(Cross Product\) para normais 3D) '
+(3.4 Trigonometria em jogos: seno, cosseno, atan2 para rotacao de mira e) '
+(movimento circular) '
+(3.5 Matrizes de transformacao \(Escala, Rotacao, Translacao - SRT\) e) '
+(probabilidade aplicada a loot e criticos) '
+(Competencias esperadas:) '
+(- Calcular deslocamentos, direcoes e velocidades utilizando vetores) '
+(normalizados e deltaTime) '
+(- Aplicar trigonometria e produto escalar na deteccao de campo de visao e) '
+(trajetorias) '
+(- Modelar matrizes de transformacao \(translacao, rotacao, escala\) e curvas) '
+(de probabilidade) '
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 8 0 R >> >> >>
+endobj
+7 0 obj
+<< /Length 1377 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([JD-103: MATEMATICA APLICADA A PROGRAMACAO - PAGINA 2]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(Secao 2: Explicacao Didatica, Exemplo Pratico e Aplicacoes Profissionais) '
+(Explicacao didatica: A matematica vetorial controla deslocamento, camera,) '
+(fisica e mira. Para mover um inimigo em direcao ao jogador, calculamos dir =) '
+(jogador.pos - inimigo.pos. Se usarmos dir diretamente, quanto mais longe o) '
+(inimigo estiver, mais rapido ele correra. Portanto, calculamos a magnitude) '
+(mag = sqrt\(dir.x^2 + dir.y^2\) e dividimos: dirNorm = dir / mag. Em seguida,) '
+(aplicamos pos += dirNorm * velocidade * deltaTime. Ja no calculo de angulo) '
+(de disparo com mouse, atan2\(dy, dx\) converte diretamente o vetor em radianos) '
+(sem divisao por zero quando dx == 0. Para balancear drops de itens,) '
+(utilizamos tabelas de peso probabilistico com soma normalizada.) '
+(Aplicacoes profissionais:) '
+(Programacao de fisica customizada, movimentacao suave de cameras, mira) '
+(balistica, shaders basicos e balanceamento matematico de sistemas de RPG.) '
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 10 0 R /Resources << /Font << /F1 11 0 R >> >> >>
+endobj
+10 0 obj
+<< /Length 1174 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([JD-103: MATEMATICA APLICADA A PROGRAMACAO - PAGINA 3]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(Secao 3: Atividades de Fixacao, Exercicios Praticos e Recursos) '
+(Complementares) '
+(Exercicios praticos:) '
+(Exercicio 1: Dado jogador em \(10, 8\) e inimigo em \(4, 0\), calcular o vetor) '
+(direcao normalizado e a distancia euclidiana exata.) '
+(Exercicio 2: Usar produto escalar entre vetor frente \(0, 1\) e vetor) '
+(normalizado ate o alvo para decidir se o alvo esta no cone frontal \(dot >) '
+(0.7\).) '
+(Exercicio 3: Construir uma tabela de drop de bau com 4 raridades somando) '
+(exatamente 100% e simular sorteio uniforme entre 0 e 1.) '
+(Materiais complementares e status de videoaula:) '
+(Videoaula pendente de gravacao pelo estudio institucional \(isAvailable:) '
+(false\). Utilize os slides visuais e exercicios vetoriais desta apostila.) '
+ET
+endstream
+endobj
+11 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 13 0 R /Resources << /Font << /F1 14 0 R >> >> >>
+endobj
+13 0 obj
+<< /Length 2161 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([JD-103: MATEMATICA APLICADA A PROGRAMACAO - PAGINA 4]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(Secao 4: Questionario de Avaliacao e Gabarito Comentado) '
+(1. Ao mover um personagem na diagonal usando direcao \(1, 1\) sem) '
+(normalizacao, a velocidade resultante fica aproximadamente 41,4% maior do) '
+(que nos eixos cardeais. Como corrigir matematicamente esse problema?) '
+(A\) Normalizando o vetor direcao \(dividindo-o pela sua magnitude sqrt2\) antes) '
+(de multiplica-lo pela velocidade escalar e pelo deltaTime.) '
+(B\) Multiplicando o vetor por zero sempre que duas teclas forem pressionadas) '
+(simultaneamente.) '
+(C\) Substituindo a subtracao de vetores por numeros inteiros aleatorios.) '
+(Gabarito: Alternativa A) '
+(2. Qual operacao vetorial permite determinar rapidamente se um inimigo esta) '
+(a frente ou atras do campo de visao do jogador?) '
+(A\) Fatorial da posicao X somado a area do retangulo da tela.) '
+(B\) Produto escalar \(Dot Product\) entre o vetor normalizado de visao do) '
+(personagem e o vetor direcao ate o alvo.) '
+(C\) Conversao da textura de sprite para escala de cinza.) '
+(Gabarito: Alternativa B) '
+(3. Em transformacoes geometricas 2D/3D aplicadas a objetos de cena, qual) '
+(ordem padrao evita distorcoes inesperadas na posicao final em torno da) '
+(origem?) '
+(A\) Aplicar apenas Translacao e descartar matrizes homogeneas.) '
+(B\) Aplicar Escala, depois Rotacao e por ultimo Translacao \(SRT\).) '
+(C\) Executar a divisao por zero na matriz identidade.) '
+(Gabarito: Alternativa B) '
+(Criterio de correcao e justificativa: A normalizacao garante magnitude) '
+(unitaria \(1\) evitando movimento diagonal acelerado; o Produto Escalar mede) '
+(alinhamento angular entre vetores; e a composicao SRT preserva pivos locais) '
+(durante escala e rotacao. \(Nota minima 7,0 na plataforma CAMPUS IA\).) '
+ET
+endstream
+endobj
+14 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 15
+0000000000 65535 f 
+0000000009 0000 n 
+0000000058 0000 n 
+0000000134 0000 n 
+0000000260 0000 n 
+0000002166 0000 n 
+0000002263 0000 n 
+0000002389 0000 n 
+0000003818 0000 n 
+0000003915 0000 n 
+0000004043 0000 n 
+0000005270 0000 n 
+0000005368 0000 n 
+0000005497 0000 n 
+0000007711 0000 n 
+trailer
+<< /Size 15 /Root 1 0 R >>
+startxref
+7809
+%%EOF

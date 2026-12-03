@@ -1,0 +1,54 @@
+# TI-203 — EQUIPAMENTOS, PADRÕES E SEGURANÇA DE REDES DE COMPUTADORES
+# Técnico de Nível Médio em Informática — Pré-Curso CAMPUS IA (200 HORAS NA CAMPUS IA)
+# MÓDULO: Módulo II | CARGA HORÁRIA CAMPUS IA: 10 HORAS
+# REFERÊNCIA CURRICULAR OFICIAL: Matriz de 1.200 horas totais (400h por módulo), preservada apenas como referência curricular.
+
+--- Página 1: Secao 1: Ementa, Topicos e Subtopicos — TI-203: Equipamentos, Padrões e Segurança de Redes de Computadores
+Meios físicos (UTP Cat5e/Cat6, fibra óptica, Wi-Fi), padrão TIA/EIA-568, switches, roteadores, access points, firewalls, VLANs, criptografia sem fio (WPA3), controle de acesso e políticas de segurança em redes.
+
+Topicos estruturados:
+1.1 Meios guiados e não guiados: cabos UTP Cat5e/Cat6, fibra óptica (monomodo/multimodo) e Wi-Fi
+1.2 Cabeamento estruturado (TIA/EIA-568A/568B), patch panels e racks de telecomunicações
+1.3 Ativos de rede: switches L2/L3, roteadores, access points e firewalls
+1.4 Segurança em redes locais: VLANs, controle de acesso MAC/802.1X, WPA2/WPA3 e backups de configuração
+
+Competencias esperadas:
+- Identificar funções de switches, roteadores, patch panels e padrões de cabeamento estruturado
+- Aplicar boas práticas de segmentação de rede, segurança física/lógica e proteção contra ameaças comuns
+- Diagnosticar enlaces físicos e parâmetros essenciais de conectividade segura em redes locais
+
+--- Página 2: Secao 2: Explicacao Didatica, Exemplo Pratico e Aplicacoes Profissionais
+Exemplo prático de segmentação e segurança: em uma escola técnica, separa-se a rede em VLAN 10 (Administração/Secretaria), VLAN 20 (Laboratórios de Informática) e VLAN 30 (Wi-Fi Visitantes com WPA3 e isolamento de clientes). Regras no firewall bloqueiam o acesso da VLAN 30 aos servidores internos da VLAN 10.
+
+Aplicacoes profissionais:
+Instalação e certificação básica de pontos de rede, organização de racks, configuração segura de roteadores/APs e mitigação de acessos não autorizados.
+
+--- Página 3: Secao 3: Atividades de Fixacao, Exercicios Praticos e Recursos Complementares
+Exercicios praticos:
+Exercício 1: Compare a pinagem dos padrões T568A e T568B e indique quando usar cabo direto.
+Exercício 2: Proponha uma segmentação em 3 VLANs para uma empresa de pequeno porte justificando as regras de firewall.
+
+Materiais complementares e status de videoaula:
+Leitura complementar: Kurose & Ross (Redes de Computadores e a Internet) e normas ABNT NBR 14565. Videoaula expositiva institucional: pendente de gravação pelo estúdio.
+
+--- Página 4: Secao 4: Questionario de Avaliacao e Gabarito Comentado
+1. Qual equipamento atua tipicamente na Camada 2 (Enlace) encaminhando quadros Ethernet com base em endereços MAC?
+  A) Switch gerenciável/L2.
+  B) Repetidor passivo analógico sem memória.
+  C) Modem discado.
+Gabarito: Alternativa A
+
+2. Em redes locais cabeadas com par trançado UTP (Cat5e/Cat6), qual é a função dos padrões TIA/EIA-568A e 568B?
+  A) Definir a sequência padronizada de pinagem dos condutores para assegurar integridade elétrica e evitar diafonia.
+  B) Estabelecer a senha padrão de roteadores Wi-Fi.
+  C) Substituir endereços IP públicos.
+Gabarito: Alternativa A
+
+3. Qual combinação fortalece efetivamente a segurança de uma rede sem fio corporativa?
+  A) Rede aberta sem senha com SSID oculto apenas.
+  B) Criptografia WPA2/WPA3-Enterprise ou WPA3-Personal forte, segmentação em VLANs para visitantes e firewall ativo.
+  C) Uso do protocolo obsoleto WEP com senha de 4 dígitos.
+Gabarito: Alternativa B
+
+Criterio de correcao e justificativa: Switches encaminham quadros por MAC na Camada 2, TIA/EIA-568 padroniza a crimpagem UTP e redes seguras combinam WPA2/WPA3, segmentação por VLAN e firewall. (Nota minima 7,0 na plataforma CAMPUS IA).
+

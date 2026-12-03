@@ -1,0 +1,67 @@
+# TI-304 — DESENVOLVIMENTO WEB
+# Técnico de Nível Médio em Informática — Pré-Curso CAMPUS IA (200 HORAS NA CAMPUS IA)
+# MÓDULO: Módulo III | CARGA HORÁRIA CAMPUS IA: 10 HORAS
+# REFERÊNCIA CURRICULAR OFICIAL: Matriz de 1.200 horas totais (400h por módulo), preservada apenas como referência curricular.
+
+--- Página 1: Secao 1: Ementa, Topicos e Subtopicos — TI-304: Desenvolvimento Web
+Fundamentos da Web (HTTP, cliente-servidor), HTML5 semântico e acessível, CSS3 responsivo (Flexbox/Grid), JavaScript moderno (DOM, Fetch API), APIs REST em JSON, validação e boas práticas de segurança web.
+
+Topicos estruturados:
+1.1 Arquitetura Web (HTTP/HTTPS, cliente-servidor, códigos de status 2xx/4xx/5xx)
+1.2 HTML5 semântico e acessível (WAI-ARIA, formulários, contrastes)
+1.3 CSS3 moderno e responsivo: Flexbox, CSS Grid e Media Queries (mobile-first)
+1.4 JavaScript moderno (ES6+), manipulação segura do DOM, Fetch API/JSON e prevenção a XSS/CSRF
+
+Competencias esperadas:
+- Construir páginas responsivas e acessíveis utilizando HTML5 semântico e CSS3 moderno
+- Implementar interatividade no frontend com JavaScript, manipulação do DOM e consumo de APIs REST
+- Aplicar medidas essenciais de segurança web no tratamento de entradas e comunicação cliente-servidor
+
+--- Página 2: Secao 2: Explicacao Didatica, Exemplo Pratico e Aplicacoes Profissionais
+Exemplo prático de consumo seguro de API REST com Fetch API:
+```javascript
+async function carregarAtivos() {
+  const resp = await fetch("/api/v1/ativos");
+  if (!resp.ok) throw new Error("Falha ao consultar API");
+  const itens = await resp.json();
+  const lista = document.getElementById("lista-ativos");
+  itens.forEach((item) => {
+    const li = document.createElement("li");
+    li.textContent = `${item.codigo} - ${item.nome}`; // evita XSS
+    lista.appendChild(li);
+  });
+}
+```
+
+Aplicacoes profissionais:
+Desenvolvimento de portais web responsivos, painéis administrativos, consumo de APIs REST e criação de interfaces acessíveis.
+
+--- Página 3: Secao 3: Atividades de Fixacao, Exercicios Praticos e Recursos Complementares
+Exercicios praticos:
+Exercício 1: Crie uma página HTML5 semântica com grid de 2 colunas em desktop e 1 coluna em smartphone usando CSS Grid.
+Exercício 2: Explique por que `textContent` é mais seguro que `innerHTML` ao renderizar dados fornecidos por usuários.
+
+Materiais complementares e status de videoaula:
+Leitura complementar: MDN Web Docs (HTML, CSS, JavaScript, HTTP) e WCAG 2.1 (Acessibilidade Web). Videoaula expositiva institucional: pendente de gravação pelo estúdio.
+
+--- Página 4: Secao 4: Questionario de Avaliacao e Gabarito Comentado
+1. Qual benefício traz o uso de tags semânticas HTML5 (`<header>`, `<nav>`, `<main>`, `<article>`, `<footer>`) no desenvolvimento web?
+  A) Melhora a acessibilidade para leitores de tela, a organização do código e a indexação por mecanismos de busca (SEO).
+  B) Substitui completamente a necessidade de CSS ou JavaScript.
+  C) Impede que a página abra em dispositivos móveis.
+Gabarito: Alternativa A
+
+2. Em uma API RESTful sobre HTTP, quais métodos correspondem tipicamente à leitura de recursos e à criação de um novo registro?
+  A) GET para leitura e POST para criação.
+  B) DELETE para leitura e HEAD para exclusão.
+  C) POST para leitura e GET para apagar tabelas.
+Gabarito: Alternativa A
+
+3. Qual prática de segurança web previne vulnerabilidades de XSS (Cross-Site Scripting) no frontend?
+  A) Concatenar strings digitadas pelo usuário diretamente dentro de `innerHTML` sem sanitização.
+  B) Usar vinculação segura de texto (`textContent` / bindings seguros do framework) e validar/escapar entradas no servidor e cliente.
+  C) Salvar senhas em texto claro na URL.
+Gabarito: Alternativa B
+
+Criterio de correcao e justificativa: HTML5 semântico fortalece acessibilidade e SEO, REST usa verbos HTTP padronizados (GET/POST) e bindings seguros previnem ataques XSS. (Nota minima 7,0 na plataforma CAMPUS IA).
+

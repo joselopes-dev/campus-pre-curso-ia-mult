@@ -1,0 +1,117 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 6 0 R 9 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 950 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([SLIDES TI-204: PROTOCOLOS DE REDES DE COMPUTADORES - PAGINA 1]) '
+(Tecnico de Nivel Medio em Informatica   Pre-Curso CAMPUS IA \(200H NA CAMPUS) '
+(IA | MATRIZ OFICIAL 1.200H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL   PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Curricular Oficial: 1.200h \(400h/modulo\) | Pre-Curso CAMPUS IA:) '
+(200h \(20 x 10h\)) '
+(LAMINA 1   APRESENTACAO E TOPICOS \(TI-204\)) '
+(Protocolos de Redes de Computadores) '
+(Modulo: Modulo II | Carga Horaria Pre-Curso: 10h) '
+(1.1 Comparacao entre o Modelo OSI \(7 camadas\) e a Arquitetura TCP/IP \(4/5) '
+(camadas\)) '
+(1.2 Encapsulamento de dados: quadros, pacotes, segmentos e portas logicas) '
+(bem conhecidas) '
+(1.3 Enderecamento IPv4, mascaras de sub-rede, notacao CIDR \(/24, /25, /26\) e) '
+(introducao ao IPv6) '
+(1.4 Protocolos TCP, UDP, ARP, ICMP e ferramentas de diagnostico \(ping,) '
+(traceroute, ip addr, ss\)) '
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 8 0 R >> >> >>
+endobj
+7 0 obj
+<< /Length 885 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([SLIDES TI-204: PROTOCOLOS DE REDES DE COMPUTADORES - PAGINA 2]) '
+(Tecnico de Nivel Medio em Informatica   Pre-Curso CAMPUS IA \(200H NA CAMPUS) '
+(IA | MATRIZ OFICIAL 1.200H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL   PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Curricular Oficial: 1.200h \(400h/modulo\) | Pre-Curso CAMPUS IA:) '
+(200h \(20 x 10h\)) '
+(LAMINA 2   EXEMPLO PRATICO E APLICACAO) '
+(Exemplo pratico de sub-rede CIDR: dada a rede `192.168.50.0/26`, a mascara e) '
+(`255.255.255.192`. O tamanho do bloco e 256 - 192 = 64 enderecos por) '
+(sub-rede. A primeira sub-rede vai de `.0` \(rede\) ate `.63` \(broadcast\), com) '
+(62 IPs validos para hosts \(`.1` a `.62`\).) '
+(Mercado e Pratica: Planejamento de enderecamento IP em redes corporativas,) '
+(leitura de trafego e solucao sistematica de falhas de conectividade.) '
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 10 0 R /Resources << /Font << /F1 11 0 R >> >> >>
+endobj
+10 0 obj
+<< /Length 812 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([SLIDES TI-204: PROTOCOLOS DE REDES DE COMPUTADORES - PAGINA 3]) '
+(Tecnico de Nivel Medio em Informatica   Pre-Curso CAMPUS IA \(200H NA CAMPUS) '
+(IA | MATRIZ OFICIAL 1.200H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL   PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Curricular Oficial: 1.200h \(400h/modulo\) | Pre-Curso CAMPUS IA:) '
+(200h \(20 x 10h\)) '
+(LAMINA 3   EXERCICIOS E CRITERIOS DE APROVACAO) '
+(Exercicio 1: Divida a rede `10.20.0.0/24` em 4 sub-redes iguais \(/26\)) '
+(listando rede, primeiro host, ultimo host e broadcast.) '
+(Exercicio 2: Associe as portas padrao 22, 53, 80, 443 e 5432 aos respectivos) '
+(protocolos e aplicacoes.) '
+(Avaliacao CAMPUS IA: Teste de Fixacao \(nota >= 7,0\) e Avaliacao Final de 10) '
+(questoes \(nota >= 7,0\).) '
+ET
+endstream
+endobj
+11 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000009 0000 n 
+0000000058 0000 n 
+0000000127 0000 n 
+0000000253 0000 n 
+0000001254 0000 n 
+0000001351 0000 n 
+0000001477 0000 n 
+0000002413 0000 n 
+0000002510 0000 n 
+0000002638 0000 n 
+0000003502 0000 n 
+trailer
+<< /Size 12 /Root 1 0 R >>
+startxref
+3600
+%%EOF

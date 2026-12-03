@@ -1,0 +1,58 @@
+# JD-103 — MATEMÁTICA APLICADA À PROGRAMAÇÃO
+# Curso Técnico de Nível Médio em Programação de Jogos Digitais — Pré-Curso CAMPUS IA (190 HORAS NA CAMPUS IA)
+# MÓDULO: Módulo I | CARGA HORÁRIA CAMPUS IA: 10 HORAS
+# Referência Documental: Matriz Curricular CETAM (1.000h totais na matriz oficial; 40h neste componente como referência documental).
+
+--- Página 1: Secao 1: Ementa, Topicos e Competencias — JD-103: Matemática Aplicada à Programação
+Sistemas de coordenadas 2D/3D, álgebra vetorial (soma, normalização, produto escalar e vetorial), trigonometria para rotação e mira, matrizes de transformação e probabilidade para balanceamento. Referência oficial na matriz CETAM: 40h (padronizada em 10h no pré-curso CAMPUS IA).
+
+Referencia oficial do componente na Matriz Curricular CETAM: 40h (padronizada em 10h no pre-curso CAMPUS IA).
+
+Topicos estruturados:
+3.1 Sistemas de coordenadas cartesianas 2D e 3D (eixos X, Y, Z) e espaco de tela vs. espaco de mundo
+3.2 Vetores: soma, subtracao (vetor direcao entre dois pontos), magnitude, normalizacao e interpolacao linear (Lerp)
+3.3 Produto escalar (Dot Product) para campo de visao e produto vetorial (Cross Product) para normais 3D
+3.4 Trigonometria em jogos: seno, cosseno, atan2 para rotacao de mira e movimento circular
+3.5 Matrizes de transformacao (Escala, Rotacao, Translacao — SRT) e probabilidade aplicada a loot e criticos
+
+Competencias esperadas:
+- Calcular deslocamentos, direções e velocidades utilizando vetores normalizados e deltaTime
+- Aplicar trigonometria e produto escalar na detecção de campo de visão e trajetórias
+- Modelar matrizes de transformação (translação, rotação, escala) e curvas de probabilidade
+
+--- Página 2: Secao 2: Explicacao Didatica, Exemplo Pratico e Aplicacoes Profissionais
+Explicacao didatica: A matematica vetorial controla deslocamento, camera, fisica e mira. Para mover um inimigo em direcao ao jogador, calculamos dir = jogador.pos - inimigo.pos. Se usarmos dir diretamente, quanto mais longe o inimigo estiver, mais rapido ele correra. Portanto, calculamos a magnitude mag = sqrt(dir.x^2 + dir.y^2) e dividimos: dirNorm = dir / mag. Em seguida, aplicamos pos += dirNorm * velocidade * deltaTime. Ja no calculo de angulo de disparo com mouse, atan2(dy, dx) converte diretamente o vetor em radianos sem divisao por zero quando dx == 0. Para balancear drops de itens, utilizamos tabelas de peso probabilistico com soma normalizada.
+
+Aplicacoes profissionais:
+Programacao de fisica customizada, movimentacao suave de cameras, mira balistica, shaders basicos e balanceamento matematico de sistemas de RPG.
+
+--- Página 3: Secao 3: Atividades de Fixacao, Exercicios Praticos e Recursos Complementares
+Exercicios praticos:
+Exercicio 1: Dado jogador em (10, 8) e inimigo em (4, 0), calcular o vetor direcao normalizado e a distancia euclidiana exata.
+Exercicio 2: Usar produto escalar entre vetor frente (0, 1) e vetor normalizado ate o alvo para decidir se o alvo esta no cone frontal (dot > 0.7).
+Exercicio 3: Construir uma tabela de drop de bau com 4 raridades somando exatamente 100% e simular sorteio uniforme entre 0 e 1.
+
+Materiais complementares e status de videoaula:
+Videoaula pendente de gravacao pelo estudio institucional (isAvailable: false). Utilize os slides visuais e exercicios vetoriais desta apostila.
+
+--- Página 4: Secao 4: Questionario de Avaliacao e Gabarito Comentado
+1. Ao mover um personagem na diagonal usando direção (1, 1) sem normalização, a velocidade resultante fica aproximadamente 41,4% maior do que nos eixos cardeais. Como corrigir matematicamente esse problema?
+  A) Normalizando o vetor direção (dividindo-o pela sua magnitude √2) antes de multiplicá-lo pela velocidade escalar e pelo deltaTime.
+  B) Multiplicando o vetor por zero sempre que duas teclas forem pressionadas simultaneamente.
+  C) Substituindo a subtração de vetores por números inteiros aleatórios.
+Gabarito: Alternativa A
+
+2. Qual operação vetorial permite determinar rapidamente se um inimigo está à frente ou atrás do campo de visão do jogador?
+  A) Fatorial da posição X somado à área do retângulo da tela.
+  B) Produto escalar (Dot Product) entre o vetor normalizado de visão do personagem e o vetor direção até o alvo.
+  C) Conversão da textura de sprite para escala de cinza.
+Gabarito: Alternativa B
+
+3. Em transformações geométricas 2D/3D aplicadas a objetos de cena, qual ordem padrão evita distorções inesperadas na posição final em torno da origem?
+  A) Aplicar apenas Translação e descartar matrizes homogêneas.
+  B) Aplicar Escala, depois Rotação e por último Translação (SRT).
+  C) Executar a divisão por zero na matriz identidade.
+Gabarito: Alternativa B
+
+Criterio de correcao e justificativa: A normalização garante magnitude unitária (1) evitando movimento diagonal acelerado; o Produto Escalar mede alinhamento angular entre vetores; e a composição SRT preserva pivôs locais durante escala e rotação. (Nota minima 7,0 na plataforma CAMPUS IA).
+

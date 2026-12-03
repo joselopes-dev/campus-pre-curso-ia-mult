@@ -1,0 +1,126 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 6 0 R 9 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1107 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([SLIDES JD-207: PRATICA PROFISSIONAL SUPERVISIONADA II - PAGINA 1]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(LAMINA 1 - APRESENTACAO E TOPICOS \(JD-207\)) '
+(Pratica Profissional Supervisionada II) '
+(Modulo: Modulo II | Carga Horaria Pre-Curso: 10h \(Ref. CETAM: 60h\)) '
+(14.1 Arquitetura modular orientada a objetos integrando gameplay, UI) '
+(responsiva e dados) '
+(14.2 Aplicacao pratica de estruturas de dados \(pilhas de menus, mapas de) '
+(itens, filas de eventos\)) '
+(14.3 Persistencia validada de saves e placar com seguranca de dados e) '
+(tratamento de erros) '
+(14.4 Bateria de testes funcionais, unitarios e medicoes de profiling \(FPS e) '
+(uso de memoria\)) '
+(14.5 Relatorio tecnico da Pratica II documentando arquitetura, modelo de) '
+(dados e ganhos de otimizacao) '
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 8 0 R >> >> >>
+endobj
+7 0 obj
+<< /Length 1282 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([SLIDES JD-207: PRATICA PROFISSIONAL SUPERVISIONADA II - PAGINA 2]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(LAMINA 2 - EXEMPLO PRATICO E APLICACAO) '
+(Explicacao didatica: Na Pratica Profissional Supervisionada II, o prototipo) '
+(evolui para uma aplicacao estruturada com padroes de engenharia de software.) '
+(O projeto deve demonstrar separacao clara entre entidades orientadas a) '
+(objetos \(usando interfaces e eventos\), escolha consciente de estruturas de) '
+(dados, interface responsiva com recursos de acessibilidade, gravacao/leitura) '
+(confiavel de progresso ou ranking e evidencias objetivas de QA. Exemplo) '
+(pratico: comparar no relatorio tecnico o frame time e o numero de alocacoes) '
+(por segundo antes e depois de substituir a criacao dinamica de objetos por) '
+(Object Pooling.) '
+(Mercado e Pratica: Desenvolvimento full-stack de jogos Web/desktop, entrega) '
+(de marcos de producao \(Milestones\) e documentacao de qualidade tecnica.) '
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 10 0 R /Resources << /Font << /F1 11 0 R >> >> >>
+endobj
+10 0 obj
+<< /Length 986 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([SLIDES JD-207: PRATICA PROFISSIONAL SUPERVISIONADA II - PAGINA 3]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(LAMINA 3 - EXERCICIOS E CRITERIOS DE APROVACAO) '
+(Exercicio 1: Documentar o diagrama simplificado de classes/componentes e o) '
+(fluxo de eventos entre Gameplay, Audio e HUD.) '
+(Exercicio 2: Executar roteiro com 8 casos de teste cobrindo gameplay, pausa,) '
+(salvamento, entrada invalida e acessibilidade.) '
+(Exercicio 3: Registrar comparativo de metricas \(FPS medio, frame time maximo) '
+(e memoria\) antes e apos uma otimizacao medida.) '
+(Avaliacao CAMPUS IA: Teste de Fixacao \(nota >= 7,0\) e Avaliacao Final de 10) '
+(questoes \(nota >= 7,0\).) '
+ET
+endstream
+endobj
+11 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000009 0000 n 
+0000000058 0000 n 
+0000000127 0000 n 
+0000000253 0000 n 
+0000001412 0000 n 
+0000001509 0000 n 
+0000001635 0000 n 
+0000002969 0000 n 
+0000003066 0000 n 
+0000003194 0000 n 
+0000004232 0000 n 
+trailer
+<< /Size 12 /Root 1 0 R >>
+startxref
+4330
+%%EOF

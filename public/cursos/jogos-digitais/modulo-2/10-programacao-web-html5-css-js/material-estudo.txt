@@ -1,0 +1,58 @@
+# JD-203 — PROGRAMAÇÃO PARA WEB (HTML5, CSS, JAVASCRIPT)
+# Curso Técnico de Nível Médio em Programação de Jogos Digitais — Pré-Curso CAMPUS IA (190 HORAS NA CAMPUS IA)
+# MÓDULO: Módulo II | CARGA HORÁRIA CAMPUS IA: 10 HORAS
+# Referência Documental: Matriz Curricular CETAM (1.000h totais na matriz oficial; 60h neste componente como referência documental).
+
+--- Página 1: Secao 1: Ementa, Topicos e Competencias — JD-203: Programação para Web (HTML5, CSS, JavaScript)
+Desenvolvimento de jogos e interfaces interativas no navegador com HTML5 Canvas 2D, requestAnimationFrame, estilização responsiva em CSS3, eventos DOM, Web Audio API e consumo assíncrono de APIs em JavaScript. Referência oficial na matriz CETAM: 60h (padronizada em 10h no pré-curso CAMPUS IA).
+
+Referencia oficial do componente na Matriz Curricular CETAM: 60h (padronizada em 10h no pre-curso CAMPUS IA).
+
+Topicos estruturados:
+10.1 HTML5 semantico e elemento <canvas> 2D: contexto grafico, desenhos vetoriais e transformacoes de tela
+10.2 CSS3 responsivo (Flexbox, Grid, unidades relativas) para menus e overlays HUD sobre o Canvas
+10.3 JavaScript moderno (ES Modules, classes, manipulacao DOM, eventos de teclado/ponteiro e Web Audio API)
+10.4 Loop de jogo Web com requestAnimationFrame, controle de visibilidade de aba e calculo preciso de deltaTime
+10.5 Persistencia local (localStorage com cuidado), Fetch API assincrona e integracao segura com placar no servidor
+
+Competencias esperadas:
+- Construir jogos 2D responsivos no navegador utilizando HTML5 Canvas e requestAnimationFrame
+- Criar menus, HUDs e telas responsivas com HTML5 semântico e CSS3 moderno (Flexbox/Grid)
+- Integrar áudio, armazenamento local e requisições Fetch/JSON para placares online
+
+--- Página 2: Secao 2: Explicacao Didatica, Exemplo Pratico e Aplicacoes Profissionais
+Explicacao didatica: A Web permite distribuir jogos instantaneamente sem instalacao previa. O elemento <canvas> oferece desenho rapido quadro a quadro via ctx.clearRect, ctx.drawImage e transformacoes (save/restore), enquanto HTML5 + CSS3 constroem menus e HUDs acessiveis e responsivos sobre a viewport. Nunca use laços infinitos bloqueantes ou setInterval impreciso: utilize window.requestAnimationFrame(loop), que recebe o timestamp em milissegundos sincronizado ao monitor. Exemplo pratico: calcular const dt = Math.min((now - lastTime) / 1000, 0.05) evita saltos gigantes de fisica se o jogador trocar de aba e voltar depois de alguns segundos.
+
+Aplicacoes profissionais:
+Desenvolvimento de jogos HTML5 multiplataforma, advergames, jogos educativos em navegador, prototipos interativos e interfaces Web.
+
+--- Página 3: Secao 3: Atividades de Fixacao, Exercicios Praticos e Recursos Complementares
+Exercicios praticos:
+Exercicio 1: Criar pagina HTML5 com Canvas 800x450 responsivo e HUD em CSS Flexbox exibindo vida e pontuacao no topo.
+Exercicio 2: Escrever funcao loop(timestamp) com requestAnimationFrame limitando deltaTime maximo a 0.05s ao alternar abas.
+Exercicio 3: Implementar envio assincrono de pontuacao via fetch() com async/await e tratamento de erro amigavel caso o servidor esteja offline.
+
+Materiais complementares e status de videoaula:
+Videoaula pendente de gravacao pelo estudio institucional (isAvailable: false). Utilize os exemplos comentados de Canvas e Fetch na apostila.
+
+--- Página 4: Secao 4: Questionario de Avaliacao e Gabarito Comentado
+1. Ao desenvolver um jogo 2D em HTML5 Canvas com JavaScript, qual API do navegador deve conduzir o loop de atualização visual sincronizado com a taxa de atualização do monitor?
+  A) Um laço while(true) bloqueante na thread principal do navegador.
+  B) requestAnimationFrame(), utilizando o timestamp fornecido para calcular o deltaTime entre quadros.
+  C) setInterval com intervalo de 1 milissegundo sem verificação de foco de aba.
+Gabarito: Alternativa B
+
+2. No contexto de HUDs e telas responsivas construídas com HTML5 e CSS3 sobre um jogo Web, qual abordagem assegura adaptação adequada a telas desktop e mobile?
+  A) Utilizar layouts flexíveis (Flexbox/CSS Grid), unidades relativas, media queries e área segura para controles touch.
+  B) Fixar todas as dimensões em pixels absolutos para monitor 1920×1080 apenas.
+  C) Usar tabelas HTML aninhadas exclusivamente para posicionar botões de ataque.
+Gabarito: Alternativa A
+
+3. Por que requisições de placar online (ranking) via fetch() em JavaScript devem utilizar tratamento assíncrono (async/await + try/catch) e validação no servidor?
+  A) Porque o protocolo HTTP exige que a tela congele por 10 segundos a cada pacote.
+  B) Para armazenar senhas administrativas em variáveis globais do navegador.
+  C) Para não travar a interface do jogo durante a chamada de rede e impedir que jogadores enviem pontuações adulteradas diretamente pelo console.
+Gabarito: Alternativa C
+
+Criterio de correcao e justificativa: requestAnimationFrame sincroniza renderização com o VSync sem bloquear a UI; CSS moderno garante responsividade multi-tela; e chamadas assíncronas seguras com validação no backend protegem placares. (Nota minima 7,0 na plataforma CAMPUS IA).
+

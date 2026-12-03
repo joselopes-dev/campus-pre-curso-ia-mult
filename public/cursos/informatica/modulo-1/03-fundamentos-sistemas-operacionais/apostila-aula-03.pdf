@@ -1,0 +1,183 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 6 0 R 9 0 R 12 0 R] /Count 4 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1400 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([TI-103: FUNDAMENTOS DE SISTEMAS OPERACIONAIS - PAGINA 1]) '
+(Tecnico de Nivel Medio em Informatica   Pre-Curso CAMPUS IA \(200H NA CAMPUS) '
+(IA | MATRIZ OFICIAL 1.200H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL   PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Curricular Oficial: 1.200h \(400h/modulo\) | Pre-Curso CAMPUS IA:) '
+(200h \(20 x 10h\)) '
+(Secao 1: Ementa, Topicos e Subtopicos   TI-103: Fundamentos de Sistemas) '
+(Operacionais) '
+(Funcoes do kernel, gerenciamento de processos e threads, escalonamento de) '
+(CPU, memoria virtual, sistemas de arquivos \(NTFS, ext4\), permissoes,) '
+(administracao Windows/Linux via CLI e virtualizacao.) '
+(Topicos estruturados:) '
+(1.1 Papel do Kernel, chamadas de sistema e gerenciamento de) '
+(processos/threads) '
+(1.2 Gerencia de memoria principal, paginacao e memoria virtual) '
+(1.3 Sistemas de arquivos \(NTFS, ext4, FAT32\), permissoes e controle de) '
+(usuarios) '
+(1.4 Administracao via linha de comando \(Linux Bash e Windows PowerShell\) e) '
+(maquinas virtuais) '
+(Competencias esperadas:) '
+(- Explicar o papel do sistema operacional na gerencia de CPU, memoria,) '
+(dispositivos e arquivos) '
+(- Operar comandos essenciais de terminal Linux e Windows PowerShell para) '
+(inspecao e permissoes) '
+(- Configurar maquinas virtuais e analisar consumo de processos e recursos do) '
+(sistema) '
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 8 0 R >> >> >>
+endobj
+7 0 obj
+<< /Length 1015 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([TI-103: FUNDAMENTOS DE SISTEMAS OPERACIONAIS - PAGINA 2]) '
+(Tecnico de Nivel Medio em Informatica   Pre-Curso CAMPUS IA \(200H NA CAMPUS) '
+(IA | MATRIZ OFICIAL 1.200H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL   PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Curricular Oficial: 1.200h \(400h/modulo\) | Pre-Curso CAMPUS IA:) '
+(200h \(20 x 10h\)) '
+(Secao 2: Explicacao Didatica, Exemplo Pratico e Aplicacoes Profissionais) '
+(Exemplo pratico em Linux CLI: `mkdir -p ~/projeto-ti && touch) '
+(~/projeto-ti/backup.sh && chmod 740 ~/projeto-ti/backup.sh && ls -l) '
+(~/projeto-ti`. O codigo octal 740 concede rwx \(7\) ao proprietario, r-- \(4\)) '
+(ao grupo e --- \(0\) aos demais usuarios. Para inspecionar processos e) '
+(memoria: `ps aux | head -n 10` e `free -h`.) '
+(Aplicacoes profissionais:) '
+(Administracao de estacoes Windows/Linux, automacao de rotinas operacionais,) '
+(auditoria de permissoes e criacao de ambientes isolados em maquinas) '
+(virtuais.) '
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 10 0 R /Resources << /Font << /F1 11 0 R >> >> >>
+endobj
+10 0 obj
+<< /Length 1027 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([TI-103: FUNDAMENTOS DE SISTEMAS OPERACIONAIS - PAGINA 3]) '
+(Tecnico de Nivel Medio em Informatica   Pre-Curso CAMPUS IA \(200H NA CAMPUS) '
+(IA | MATRIZ OFICIAL 1.200H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL   PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Curricular Oficial: 1.200h \(400h/modulo\) | Pre-Curso CAMPUS IA:) '
+(200h \(20 x 10h\)) '
+(Secao 3: Atividades de Fixacao, Exercicios Praticos e Recursos) '
+(Complementares) '
+(Exercicios praticos:) '
+(Exercicio 1: Crie em ambiente de laboratorio uma arvore de diretorios com) '
+(permissoes restritas somente ao dono \(chmod 700\).) '
+(Exercicio 2: Compare o consumo de RAM e CPU de dois processos utilizando) '
+(Gerenciador de Tarefas ou top/htop.) '
+(Materiais complementares e status de videoaula:) '
+(Leitura complementar: Tanenbaum \(Sistemas Operacionais Modernos\) e guias) '
+(oficiais Ubuntu/Debian CLI e Microsoft Learn PowerShell. Videoaula) '
+(expositiva institucional: pendente de gravacao pelo estudio.) '
+ET
+endstream
+endobj
+11 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 13 0 R /Resources << /Font << /F1 14 0 R >> >> >>
+endobj
+13 0 obj
+<< /Length 1793 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([TI-103: FUNDAMENTOS DE SISTEMAS OPERACIONAIS - PAGINA 4]) '
+(Tecnico de Nivel Medio em Informatica   Pre-Curso CAMPUS IA \(200H NA CAMPUS) '
+(IA | MATRIZ OFICIAL 1.200H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL   PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Curricular Oficial: 1.200h \(400h/modulo\) | Pre-Curso CAMPUS IA:) '
+(200h \(20 x 10h\)) '
+(Secao 4: Questionario de Avaliacao e Gabarito Comentado) '
+(1. Qual e a funcao da memoria virtual gerenciada pelo sistema operacional?) '
+(A\) Substituir fisicamente os modulos de RAM por cabos de rede.) '
+(B\) Estender o espaco de enderecamento utilizando paginacao em disco e isolar) '
+(o espaco de memoria entre processos.) '
+(C\) Apagar arquivos temporarios sempre que o usuario abre o terminal.) '
+(Gabarito: Alternativa B) '
+(2. Em sistemas Linux, qual comando altera as permissoes de acesso de um) '
+(arquivo ou script para leitura, escrita e execucao pelo dono e leitura para) '
+(o grupo \(740\)?) '
+(A\) chmod 740 script.sh) '
+(B\) mkdir 740 script.sh) '
+(C\) ping 740 script.sh) '
+(Gabarito: Alternativa A) '
+(3. Qual diferenca fundamental existe entre o sistema de arquivos NTFS) '
+(\(Windows\) e o ext4 \(Linux\) em relacao a sistemas basicos antigos como FAT32?) '
+(A\) Ambos suportam journaling, controle granular de permissoes e arquivos) '
+(superiores a 4 GB.) '
+(B\) Nenhum deles permite criacao de diretorios.) '
+(C\) FAT32 e mais seguro que NTFS e ext4 contra quedas de energia.) '
+(Gabarito: Alternativa A) '
+(Criterio de correcao e justificativa: A memoria virtual isola processos e) '
+(usa paginacao; chmod define permissoes octais no Linux; NTFS e ext4 oferecem) '
+(journaling, permissoes e suporte a arquivos grandes. \(Nota minima 7,0 na) '
+(plataforma CAMPUS IA\).) '
+ET
+endstream
+endobj
+14 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 15
+0000000000 65535 f 
+0000000009 0000 n 
+0000000058 0000 n 
+0000000134 0000 n 
+0000000260 0000 n 
+0000001712 0000 n 
+0000001809 0000 n 
+0000001935 0000 n 
+0000003002 0000 n 
+0000003099 0000 n 
+0000003227 0000 n 
+0000004307 0000 n 
+0000004405 0000 n 
+0000004534 0000 n 
+0000006380 0000 n 
+trailer
+<< /Size 15 /Root 1 0 R >>
+startxref
+6478
+%%EOF

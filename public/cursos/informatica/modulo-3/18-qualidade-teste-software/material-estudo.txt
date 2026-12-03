@@ -1,0 +1,65 @@
+# TI-305 — QUALIDADE E TESTE DE SOFTWARE
+# Técnico de Nível Médio em Informática — Pré-Curso CAMPUS IA (200 HORAS NA CAMPUS IA)
+# MÓDULO: Módulo III | CARGA HORÁRIA CAMPUS IA: 10 HORAS
+# REFERÊNCIA CURRICULAR OFICIAL: Matriz de 1.200 horas totais (400h por módulo), preservada apenas como referência curricular.
+
+--- Página 1: Secao 1: Ementa, Topicos e Subtopicos — TI-305: Qualidade e Teste de Software
+Conceitos de qualidade de software, pirâmide de testes, testes unitários, de integração e de sistema, técnicas de caixa-preta e caixa-branca, casos de teste, reporte de bugs e automação com Python/pytest.
+
+Topicos estruturados:
+1.1 Fundamentos de qualidade de software (ISO/IEC 25010): funcionalidade, confiabilidade, usabilidade e segurança
+1.2 Pirâmide de testes: unitários, integração e ponta a ponta (E2E)
+1.3 Técnicas de caixa-preta (particionamento de equivalência, valor-limite) e caixa-branca (cobertura)
+1.4 Automação de testes com Python/pytest e ciclo de relato de defeitos (bug reports)
+
+Competencias esperadas:
+- Elaborar planos e casos de teste funcionais (particionamento de equivalência e valores-limite)
+- Implementar testes unitários automatizados e validar comportamentos esperados e casos de erro
+- Registrar defeitos (bugs) com passos de reprodução, evidências, severidade e prioridade
+
+--- Página 2: Secao 2: Explicacao Didatica, Exemplo Pratico e Aplicacoes Profissionais
+Exemplo prático com `pytest`:
+```python
+def calcular_aprovacao(nota: float) -> bool:
+    if not 0.0 <= nota <= 10.0:
+        raise ValueError("Nota fora da faixa")
+    return nota >= 7.0
+
+def test_valores_limite():
+    assert calcular_aprovacao(6.9) is False
+    assert calcular_aprovacao(7.0) is True
+    assert calcular_aprovacao(10.0) is True
+```
+
+Aplicacoes profissionais:
+Garantia de qualidade (QA) em equipes de software, prevenção de regressões em entregas contínuas e validação de requisitos.
+
+--- Página 3: Secao 3: Atividades de Fixacao, Exercicios Praticos e Recursos Complementares
+Exercicios praticos:
+Exercício 1: Derive 6 casos de teste (válidos e inválidos) usando valor-limite para um campo de idade entre 18 e 65 anos.
+Exercício 2: Redija um bug report completo contendo ambiente, passos de reprodução, resultado obtido e esperado.
+
+Materiais complementares e status de videoaula:
+Leitura complementar: Documentação `pytest` e Syllabus CTFL (ISTQB). Videoaula expositiva institucional: pendente de gravação pelo estúdio.
+
+--- Página 4: Secao 4: Questionario de Avaliacao e Gabarito Comentado
+1. Na técnica de teste funcional (caixa-preta) conhecida como "Análise de Valor-Limite", se um campo aceita notas de 0.0 a 10.0, quais valores são prioritários testar?
+  A) Apenas o número 5.0.
+  B) As fronteiras exatas e adjacentes: -0.1, 0.0, 0.1, 9.9, 10.0 e 10.1.
+  C) Somente strings vazias.
+Gabarito: Alternativa B
+
+2. Por que os testes unitários ocupam a base da Pirâmide de Testes de Software?
+  A) Porque são rápidos, isolados, baratos de manter e detectam regressões lógicas precocemente em funções e classes.
+  B) Porque substituem totalmente a análise de requisitos do cliente.
+  C) Porque só podem ser executados manualmente uma vez por ano.
+Gabarito: Alternativa A
+
+3. O que deve conter obrigatoriamente um bom relato de defeito (bug report)?
+  A) Apenas a frase "o sistema deu erro".
+  B) Título claro, ambiente, passos exatos para reproduzir, resultado obtido, resultado esperado e evidência (print/log).
+  C) Somente a opinião sobre quem programou a tela.
+Gabarito: Alternativa B
+
+Criterio de correcao e justificativa: Testes de valor-limite verificam bordas críticas, testes unitários dão feedback rápido na base da pirâmide e relatórios completos de bug aceleram a correção. (Nota minima 7,0 na plataforma CAMPUS IA).
+

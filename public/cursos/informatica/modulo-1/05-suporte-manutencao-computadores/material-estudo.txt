@@ -1,0 +1,54 @@
+# TI-105 — SUPORTE E MANUTENÇÃO DE COMPUTADORES
+# Técnico de Nível Médio em Informática — Pré-Curso CAMPUS IA (200 HORAS NA CAMPUS IA)
+# MÓDULO: Módulo I | CARGA HORÁRIA CAMPUS IA: 10 HORAS
+# REFERÊNCIA CURRICULAR OFICIAL: Matriz de 1.200 horas totais (400h por módulo), preservada apenas como referência curricular.
+
+--- Página 1: Secao 1: Ementa, Topicos e Subtopicos — TI-105: Suporte e Manutenção de Computadores
+Componentes internos (placa-mãe, CPU, RAM, SSD/NVMe, fontes ATX), proteção contra ESD, montagem e desmontagem, BIOS/UEFI, diagnóstico de falhas (POST/bips), manutenção preventiva e corretiva.
+
+Topicos estruturados:
+1.1 Componentes internos: placa-mãe, chipset, CPU, memória RAM, SSD/HDD e fontes ATX
+1.2 Segurança elétrica e proteção contra descarga eletrostática (ESD)
+1.3 Configuração de BIOS/UEFI, sequência de boot e diagnóstico POST (códigos de bip)
+1.4 Manutenção preventiva, corretiva, instalação de SO, drivers e rotinas de backup
+
+Competencias esperadas:
+- Diagnosticar falhas de hardware e software aplicando testes sistemáticos e leitura de códigos POST
+- Realizar montagem, limpeza técnica, troca de pasta térmica e upgrades com proteção antiestática (ESD)
+- Executar instalação de sistemas operacionais, drivers, backup e rotinas de manutenção preventiva
+
+--- Página 2: Secao 2: Explicacao Didatica, Exemplo Pratico e Aplicacoes Profissionais
+Exemplo de roteiro diagnóstico (POST sem vídeo): (1) Desconectar cabo de força e descarregar energia residual; (2) Vestir pulseira ESD; (3) Inspecionar fonte ATX e LEDs de diagnóstico na placa-mãe; (4) Remover e limpar contatos dos pentes de memória RAM com limpa-contatos apropriado; (5) Testar um módulo por vez em slots distintos.
+
+Aplicacoes profissionais:
+Bancadas de assistência técnica, suporte presencial corporativo, upgrades de parque tecnológico e elaboração de laudos de manutenção.
+
+--- Página 3: Secao 3: Atividades de Fixacao, Exercicios Praticos e Recursos Complementares
+Exercicios praticos:
+Exercício 1: Liste o passo a passo seguro de troca de pasta térmica e verificação térmica após montagem.
+Exercício 2: Monte uma lista de verificação pré-formatação contemplando backup de pastas do usuário e drivers de rede.
+
+Materiais complementares e status de videoaula:
+Leitura complementar: Manuais de placas-mãe ATX/UEFI e guias de ferramentas de diagnóstico S.M.A.R.T. (smartctl/CrystalDiskInfo). Videoaula expositiva institucional: pendente de gravação pelo estúdio.
+
+--- Página 4: Secao 4: Questionario de Avaliacao e Gabarito Comentado
+1. Antes de manusear módulos de memória RAM ou placa-mãe dentro de um gabinete, qual procedimento previne danos por descarga eletrostática (ESD)?
+  A) Desligar da tomada, descarregar capacitores e utilizar pulseira antiestática aterrada ou tapete ESD.
+  B) Manter o computador ligado na tomada para identificar faíscas.
+  C) Trabalhar sobre tapete sintético usando luvas de lã.
+Gabarito: Alternativa A
+
+2. Ao ligar o computador, o POST (Power-On Self-Test) emite bips contínuos sem vídeo no monitor. Qual é o procedimento inicial de diagnóstico?
+  A) Formatar imediatamente o SSD sem abrir o gabinete.
+  B) Consultar a tabela de códigos de bip do fabricante da BIOS/UEFI e verificar encaixe/limpeza dos módulos de RAM e vídeo.
+  C) Trocar o cabo de rede RJ-45.
+Gabarito: Alternativa B
+
+3. Qual é a diferença prática entre manutenção preventiva e manutenção corretiva em estações de trabalho?
+  A) Preventiva antecipa falhas (limpeza interna, troca de pasta térmica, verificação S.M.A.R.T.); corretiva restaura o equipamento após defeito ocorrido.
+  B) Corretiva ocorre antes da compra e preventiva apenas após perda total.
+  C) Não existe diferença entre as duas.
+Gabarito: Alternativa A
+
+Criterio de correcao e justificativa: Proteção contra ESD evita queima silenciosa de circuitos, códigos POST orientam falhas de inicialização e a manutenção preventiva reduz paradas não planejadas. (Nota minima 7,0 na plataforma CAMPUS IA).
+

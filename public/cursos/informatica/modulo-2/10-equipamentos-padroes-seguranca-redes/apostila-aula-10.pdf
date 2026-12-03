@@ -1,0 +1,187 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 6 0 R 9 0 R 12 0 R] /Count 4 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1537 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([TI-203: EQUIPAMENTOS, PADROES E SEGURANCA DE REDES DE COMPUTADORES - PAGINA) '
+(1]) '
+(Tecnico de Nivel Medio em Informatica   Pre-Curso CAMPUS IA \(200H NA CAMPUS) '
+(IA | MATRIZ OFICIAL 1.200H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL   PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Curricular Oficial: 1.200h \(400h/modulo\) | Pre-Curso CAMPUS IA:) '
+(200h \(20 x 10h\)) '
+(Secao 1: Ementa, Topicos e Subtopicos   TI-203: Equipamentos, Padroes e) '
+(Seguranca de Redes de Computadores) '
+(Meios fisicos \(UTP Cat5e/Cat6, fibra optica, Wi-Fi\), padrao TIA/EIA-568,) '
+(switches, roteadores, access points, firewalls, VLANs, criptografia sem fio) '
+(\(WPA3\), controle de acesso e politicas de seguranca em redes.) '
+(Topicos estruturados:) '
+(1.1 Meios guiados e nao guiados: cabos UTP Cat5e/Cat6, fibra optica) '
+(\(monomodo/multimodo\) e Wi-Fi) '
+(1.2 Cabeamento estruturado \(TIA/EIA-568A/568B\), patch panels e racks de) '
+(telecomunicacoes) '
+(1.3 Ativos de rede: switches L2/L3, roteadores, access points e firewalls) '
+(1.4 Seguranca em redes locais: VLANs, controle de acesso MAC/802.1X,) '
+(WPA2/WPA3 e backups de configuracao) '
+(Competencias esperadas:) '
+(- Identificar funcoes de switches, roteadores, patch panels e padroes de) '
+(cabeamento estruturado) '
+(- Aplicar boas praticas de segmentacao de rede, seguranca fisica/logica e) '
+(protecao contra ameacas comuns) '
+(- Diagnosticar enlaces fisicos e parametros essenciais de conectividade) '
+(segura em redes locais) '
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 8 0 R >> >> >>
+endobj
+7 0 obj
+<< /Length 1031 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([TI-203: EQUIPAMENTOS, PADROES E SEGURANCA DE REDES DE COMPUTADORES - PAGINA) '
+(2]) '
+(Tecnico de Nivel Medio em Informatica   Pre-Curso CAMPUS IA \(200H NA CAMPUS) '
+(IA | MATRIZ OFICIAL 1.200H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL   PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Curricular Oficial: 1.200h \(400h/modulo\) | Pre-Curso CAMPUS IA:) '
+(200h \(20 x 10h\)) '
+(Secao 2: Explicacao Didatica, Exemplo Pratico e Aplicacoes Profissionais) '
+(Exemplo pratico de segmentacao e seguranca: em uma escola tecnica, separa-se) '
+(a rede em VLAN 10 \(Administracao/Secretaria\), VLAN 20 \(Laboratorios de) '
+(Informatica\) e VLAN 30 \(Wi-Fi Visitantes com WPA3 e isolamento de clientes\).) '
+(Regras no firewall bloqueiam o acesso da VLAN 30 aos servidores internos da) '
+(VLAN 10.) '
+(Aplicacoes profissionais:) '
+(Instalacao e certificacao basica de pontos de rede, organizacao de racks,) '
+(configuracao segura de roteadores/APs e mitigacao de acessos nao) '
+(autorizados.) '
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 10 0 R /Resources << /Font << /F1 11 0 R >> >> >>
+endobj
+10 0 obj
+<< /Length 997 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([TI-203: EQUIPAMENTOS, PADROES E SEGURANCA DE REDES DE COMPUTADORES - PAGINA) '
+(3]) '
+(Tecnico de Nivel Medio em Informatica   Pre-Curso CAMPUS IA \(200H NA CAMPUS) '
+(IA | MATRIZ OFICIAL 1.200H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL   PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Curricular Oficial: 1.200h \(400h/modulo\) | Pre-Curso CAMPUS IA:) '
+(200h \(20 x 10h\)) '
+(Secao 3: Atividades de Fixacao, Exercicios Praticos e Recursos) '
+(Complementares) '
+(Exercicios praticos:) '
+(Exercicio 1: Compare a pinagem dos padroes T568A e T568B e indique quando) '
+(usar cabo direto.) '
+(Exercicio 2: Proponha uma segmentacao em 3 VLANs para uma empresa de pequeno) '
+(porte justificando as regras de firewall.) '
+(Materiais complementares e status de videoaula:) '
+(Leitura complementar: Kurose & Ross \(Redes de Computadores e a Internet\) e) '
+(normas ABNT NBR 14565. Videoaula expositiva institucional: pendente de) '
+(gravacao pelo estudio.) '
+ET
+endstream
+endobj
+11 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 13 0 R /Resources << /Font << /F1 14 0 R >> >> >>
+endobj
+13 0 obj
+<< /Length 1732 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([TI-203: EQUIPAMENTOS, PADROES E SEGURANCA DE REDES DE COMPUTADORES - PAGINA) '
+(4]) '
+(Tecnico de Nivel Medio em Informatica   Pre-Curso CAMPUS IA \(200H NA CAMPUS) '
+(IA | MATRIZ OFICIAL 1.200H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL   PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Curricular Oficial: 1.200h \(400h/modulo\) | Pre-Curso CAMPUS IA:) '
+(200h \(20 x 10h\)) '
+(Secao 4: Questionario de Avaliacao e Gabarito Comentado) '
+(1. Qual equipamento atua tipicamente na Camada 2 \(Enlace\) encaminhando) '
+(quadros Ethernet com base em enderecos MAC?) '
+(A\) Switch gerenciavel/L2.) '
+(B\) Repetidor passivo analogico sem memoria.) '
+(C\) Modem discado.) '
+(Gabarito: Alternativa A) '
+(2. Em redes locais cabeadas com par trancado UTP \(Cat5e/Cat6\), qual e a) '
+(funcao dos padroes TIA/EIA-568A e 568B?) '
+(A\) Definir a sequencia padronizada de pinagem dos condutores para assegurar) '
+(integridade eletrica e evitar diafonia.) '
+(B\) Estabelecer a senha padrao de roteadores Wi-Fi.) '
+(C\) Substituir enderecos IP publicos.) '
+(Gabarito: Alternativa A) '
+(3. Qual combinacao fortalece efetivamente a seguranca de uma rede sem fio) '
+(corporativa?) '
+(A\) Rede aberta sem senha com SSID oculto apenas.) '
+(B\) Criptografia WPA2/WPA3-Enterprise ou WPA3-Personal forte, segmentacao em) '
+(VLANs para visitantes e firewall ativo.) '
+(C\) Uso do protocolo obsoleto WEP com senha de 4 digitos.) '
+(Gabarito: Alternativa B) '
+(Criterio de correcao e justificativa: Switches encaminham quadros por MAC na) '
+(Camada 2, TIA/EIA-568 padroniza a crimpagem UTP e redes seguras combinam) '
+(WPA2/WPA3, segmentacao por VLAN e firewall. \(Nota minima 7,0 na plataforma) '
+(CAMPUS IA\).) '
+ET
+endstream
+endobj
+14 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 15
+0000000000 65535 f 
+0000000009 0000 n 
+0000000058 0000 n 
+0000000134 0000 n 
+0000000260 0000 n 
+0000001849 0000 n 
+0000001946 0000 n 
+0000002072 0000 n 
+0000003155 0000 n 
+0000003252 0000 n 
+0000003380 0000 n 
+0000004429 0000 n 
+0000004527 0000 n 
+0000004656 0000 n 
+0000006441 0000 n 
+trailer
+<< /Size 15 /Root 1 0 R >>
+startxref
+6539
+%%EOF

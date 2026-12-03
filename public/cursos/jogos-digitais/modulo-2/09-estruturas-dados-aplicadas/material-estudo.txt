@@ -1,0 +1,58 @@
+# JD-202 — ESTRUTURAS DE DADOS APLICADAS
+# Curso Técnico de Nível Médio em Programação de Jogos Digitais — Pré-Curso CAMPUS IA (190 HORAS NA CAMPUS IA)
+# MÓDULO: Módulo II | CARGA HORÁRIA CAMPUS IA: 10 HORAS
+# Referência Documental: Matriz Curricular CETAM (1.000h totais na matriz oficial; 40h neste componente como referência documental).
+
+--- Página 1: Secao 1: Ementa, Topicos e Competencias — JD-202: Estruturas de Dados Aplicadas
+Pilhas (undo/pilha de telas), filas (eventos/turnos), listas ligadas, tabelas hash (inventários e lookup O(1)), árvores e grafos (mapas de navegação e busca de caminhos) com análise de complexidade Big-O. Referência oficial na matriz CETAM: 40h (padronizada em 10h no pré-curso CAMPUS IA).
+
+Referencia oficial do componente na Matriz Curricular CETAM: 40h (padronizada em 10h no pre-curso CAMPUS IA).
+
+Topicos estruturados:
+9.1 Complexidade assintotica basica (Big-O: O(1), O(log n), O(n), O(n^2)) e impacto no orcamento de 16,6 ms/frame
+9.2 Pilhas (LIFO) aplicadas a historico de menus, pilha de acoes Undo/Redo e estados de cena
+9.3 Filas (FIFO) e Filas de Prioridade para filas de comandos, turnos e eventos assincronos
+9.4 Tabelas Hash (Map / Dictionary) para lookup O(1) de itens, definicoes de monstros e localizacao de textos
+9.5 Arvores (arvores de habilidades/dialogos) e Grafos (conexoes de salas, waypoints e busca em largura/profundidade)
+
+Competencias esperadas:
+- Selecionar estruturas de dados adequadas (pilhas, filas, mapas hash, grafos) para sistemas de jogo
+- Modelar inventários, sistemas de diálogo e navegação espacial com grafos e árvores
+- Avaliar custo computacional (tempo e memória) para preservar frame rate estável (60 FPS)
+
+--- Página 2: Secao 2: Explicacao Didatica, Exemplo Pratico e Aplicacoes Profissionais
+Explicacao didatica: Escolher a estrutura de dados errada pode derrubar o frame rate conforme a fase cresce. Se um inventario ou catalogo possui 5.000 itens e procuramos um ID em uma lista simples a cada frame, fazemos milhares de comparacoes O(n); usando uma Tabela Hash (Dictionary/Map), a consulta cai para tempo constante O(1). Exemplo pratico: para gerenciar telas sobrepostas (Gameplay -> Pausa -> Configuracoes -> Graficos), uma Pilha (Stack) garante que pressionar Esc sempre fecha apenas a tela do topo e retorna exatamente a anterior. Ja um grafo ponderado conecta salas de uma masmorra com custos de travessia para planejar rotas.
+
+Aplicacoes profissionais:
+Arquitetura de inventarios, sistemas de dialogo ramificado, filas de rede multiplayer, particao espacial basica e navegacao em mapas.
+
+--- Página 3: Secao 3: Atividades de Fixacao, Exercicios Praticos e Recursos Complementares
+Exercicios praticos:
+Exercicio 1: Implementar em pseudocodigo ou JS/C# uma Pilha de telas com metodos push(tela), pop() e peek().
+Exercicio 2: Modelar um catalogo de 5 itens em Map/Dictionary indexado por codigo e recuperar preco e dano em O(1).
+Exercicio 3: Representar um mapa com 6 salas conectadas via lista de adjacencia de grafo e listar os vizinhos alcancaveis em 1 passo.
+
+Materiais complementares e status de videoaula:
+Videoaula pendente de gravacao pelo estudio institucional (isAvailable: false). Revise a tabela comparativa Big-O na apostila.
+
+--- Página 4: Secao 4: Questionario de Avaliacao e Gabarito Comentado
+1. Em um jogo com sistema de navegação de menus em camadas (Jogo → Pausa → Opções → Áudio), qual estrutura de dados gerencia naturalmente o botão "Voltar"?
+  A) Pilha (Stack — LIFO), empilhando cada tela aberta e desempilhando ao retornar à tela anterior.
+  B) Grafo completo não direcionado sem ordem de histórico.
+  C) Vetor desordenado percorrido com ordenação bolha a cada clique.
+Gabarito: Alternativa A
+
+2. Para consultar instantaneamente (complexidade média O(1)) os atributos de um item pelo seu ID único em um inventário com milhares de registros, qual estrutura é mais eficiente?
+  A) Busca linear repetida em lista simplesmente ligada a cada quadro de renderização.
+  B) Tabela Hash (Dictionary / HashMap / Map), indexada pelo identificador do item.
+  C) Armazenar o inventário em um arquivo de texto plano e reabri-lo a cada frame.
+Gabarito: Alternativa B
+
+3. Como mapas conectados por salas, portais ou waypoints para movimentação de NPCs são normalmente modelados computacionalmente?
+  A) Exclusivamente por pilhas de inteiros sem relação espacial.
+  B) Por uma única string concatenada sem separadores.
+  C) Por meio de Grafos (vértices representando locais/células e arestas representando conexões e custos de travessia).
+Gabarito: Alternativa C
+
+Criterio de correcao e justificativa: Pilhas (LIFO) modelam histórico de telas e ações de desfazer; tabelas hash entregam lookup O(1) para catálogos e inventários; e grafos estruturam mapas e busca de caminhos. (Nota minima 7,0 na plataforma CAMPUS IA).
+

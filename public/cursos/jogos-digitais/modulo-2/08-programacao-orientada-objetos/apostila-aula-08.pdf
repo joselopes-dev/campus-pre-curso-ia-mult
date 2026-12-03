@@ -1,0 +1,200 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 6 0 R 9 0 R 12 0 R] /Count 4 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1798 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([JD-201: PROGRAMACAO ORIENTADA A OBJETOS - PAGINA 1]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(Secao 1: Ementa, Topicos e Competencias - JD-201: Programacao Orientada a) '
+(Objetos) '
+(Classes, objetos, encapsulamento, heranca, polimorfismo, interfaces e) '
+(composicao aplicadas a entidades de jogos \(Personagens, Armas, Inimigos,) '
+(Itens\), alem de padroes Observer, State e Object Pool. Referencia oficial na) '
+(matriz CETAM: 60h \(padronizada em 10h no pre-curso CAMPUS IA\).) '
+(Referencia oficial do componente na Matriz Curricular CETAM: 60h) '
+(\(padronizada em 10h no pre-curso CAMPUS IA\).) '
+(Topicos estruturados:) '
+(8.1 Classes, objetos, construtores, encapsulamento e invariantes de estado) '
+(\(vida, energia, inventario\)) '
+(8.2 Heranca, polimorfismo, classes abstratas e interfaces \(ex.: IDamageable,) '
+(IInteractable\)) '
+(8.3 Composicao sobre heranca: arquitetura baseada em componentes) '
+(reutilizaveis) '
+(8.4 Padroes de projeto em jogos: Observer \(eventos\), State \(estados de) '
+(personagem\) e Factory) '
+(8.5 Principios SOLID aplicados para reduzir acoplamento entre logica de) '
+(gameplay e interface) '
+(Competencias esperadas:) '
+(- Modelar entidades de jogo com encapsulamento, interfaces e preferencia por) '
+(composicao sobre heranca profunda) '
+(- Aplicar padroes de projeto recorrentes em jogos como State, Observer e) '
+(Factory) '
+(- Escrever codigo modular, reutilizavel e desacoplado entre logica de) '
+(dominio e renderizacao) '
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 8 0 R >> >> >>
+endobj
+7 0 obj
+<< /Length 1367 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([JD-201: PROGRAMACAO ORIENTADA A OBJETOS - PAGINA 2]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(Secao 2: Explicacao Didatica, Exemplo Pratico e Aplicacoes Profissionais) '
+(Explicacao didatica: Em jogos com dezenas de inimigos, itens e obstaculos) '
+(destrutiveis, herancas profundas rapidamente criam classes rigidas e) '
+(dificeis de manter. Ao usar interfaces como IDamageable) '
+(\(ReceberDano\(quantidade\)\) e composicao \(acoplar um componente BarraDeVida a) '
+(caixas, chefes ou portas\), um mesmo projetil aplica dano a qualquer entidade) '
+(sem saber sua classe concreta. Exemplo pratico com Observer: quando o) '
+(componente Saude perde pontos de vida, ele dispara o evento) '
+(OnHealthChanged\(atual, maximo\); o HUD atualiza a barra e o sistema de audio) '
+(toca o som de impacto sem que o personagem precise importar classes de UI.) '
+(Aplicacoes profissionais:) '
+(Engenharia de software em motores modernos \(Unity C#, Godot C#/GDScript,) '
+(Unreal C++\), desenvolvimento de sistemas escalaveis de RPG, combate e) '
+(inventario.) '
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 10 0 R /Resources << /Font << /F1 11 0 R >> >> >>
+endobj
+10 0 obj
+<< /Length 1119 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([JD-201: PROGRAMACAO ORIENTADA A OBJETOS - PAGINA 3]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(Secao 3: Atividades de Fixacao, Exercicios Praticos e Recursos) '
+(Complementares) '
+(Exercicios praticos:) '
+(Exercicio 1: Modelar uma interface IInteractable com metodo) '
+(Interagir\(Jogador\) e criar 3 implementacoes: Bau, Porta e NPC.) '
+(Exercicio 2: Refatorar uma classe monolitica "Jogador" separando) '
+(responsabilidades em Movimento, Saude e Inventario.) '
+(Exercicio 3: Implementar o padrao State para alternar um personagem entre os) '
+(estados Idle, Correndo e Pulando sem if/else gigante.) '
+(Materiais complementares e status de videoaula:) '
+(Videoaula pendente de gravacao pelo estudio institucional \(isAvailable:) '
+(false\). Consulte os diagramas de classes e padroes nos slides.) '
+ET
+endstream
+endobj
+11 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 13 0 R /Resources << /Font << /F1 14 0 R >> >> >>
+endobj
+13 0 obj
+<< /Length 2285 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([JD-201: PROGRAMACAO ORIENTADA A OBJETOS - PAGINA 4]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(Secao 4: Questionario de Avaliacao e Gabarito Comentado) '
+(1. Na Programacao Orientada a Objetos aplicada a motores de jogos, por que) '
+(frequentemente se prefere Composicao \(componentes de Vida, Movimento,) '
+(Inventario\) a Heranca profunda?) '
+(A\) Porque a composicao proibe o uso de interfaces e encapsulamento.) '
+(B\) Porque evita hierarquias rigidas e frageis, permitindo combinar) '
+(comportamentos flexiveis em diferentes entidades de jogo.) '
+(C\) Porque heranca multipla irrestrita nao gera conflitos de manutencao em) '
+(projetos grandes.) '
+(Gabarito: Alternativa B) '
+(2. Qual padrao de projeto e ideal para que a barra de vida no HUD e o) '
+(sistema de conquistas reajam automaticamente quando o jogador sofre dano,) '
+(sem acoplamento direto?) '
+(A\) Padrao Observer \(ou sistema de Eventos/Signals\), no qual os ouvintes se) '
+(inscrevem nas notificacoes de alteracao de vida.) '
+(B\) Colocar chamadas diretas de desenho de UI dentro da funcao de calculo) '
+(fisico de gravidade.) '
+(C\) Copiar e colar o codigo do HUD dentro de todas as classes de inimigos.) '
+(Gabarito: Alternativa A) '
+(3. Qual e o beneficio de aplicar o principio do Encapsulamento em atributos) '
+(como "hp" ou "moedas" de um personagem?) '
+(A\) Permitir que qualquer script altere variaveis internas aleatoriamente sem) '
+(validacao.) '
+(B\) Substituir todas as classes por variaveis globais publicas.) '
+(C\) Proteger o estado interno contra valores invalidos \(como HP negativo nao) '
+(tratado\) por meio de metodos controlados como ReceberDano\(\).) '
+(Gabarito: Alternativa C) '
+(Criterio de correcao e justificativa: A composicao desacopla funcionalidades) '
+(em componentes reutilizaveis; o padrao Observer evita dependencias rigidas) '
+(entre logica e interface; e o encapsulamento preserva a integridade do) '
+(estado. \(Nota minima 7,0 na plataforma CAMPUS IA\).) '
+ET
+endstream
+endobj
+14 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 15
+0000000000 65535 f 
+0000000009 0000 n 
+0000000058 0000 n 
+0000000134 0000 n 
+0000000260 0000 n 
+0000002110 0000 n 
+0000002207 0000 n 
+0000002333 0000 n 
+0000003752 0000 n 
+0000003849 0000 n 
+0000003977 0000 n 
+0000005149 0000 n 
+0000005247 0000 n 
+0000005376 0000 n 
+0000007714 0000 n 
+trailer
+<< /Size 15 /Root 1 0 R >>
+startxref
+7812
+%%EOF

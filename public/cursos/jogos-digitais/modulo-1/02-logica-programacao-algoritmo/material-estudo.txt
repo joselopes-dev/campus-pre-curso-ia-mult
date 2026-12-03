@@ -1,0 +1,58 @@
+# JD-102 — LÓGICA DE PROGRAMAÇÃO E ALGORITMO
+# Curso Técnico de Nível Médio em Programação de Jogos Digitais — Pré-Curso CAMPUS IA (190 HORAS NA CAMPUS IA)
+# MÓDULO: Módulo I | CARGA HORÁRIA CAMPUS IA: 10 HORAS
+# Referência Documental: Matriz Curricular CETAM (1.000h totais na matriz oficial; 60h neste componente como referência documental).
+
+--- Página 1: Secao 1: Ementa, Topicos e Competencias — JD-102: Lógica de Programação e Algoritmo
+Pensamento computacional, variáveis e tipos de estado, operadores booleanos para regras de jogo, desvios condicionais, laços de repetição, funções, matrizes de mapa e depuração passo a passo. Referência oficial na matriz CETAM: 60h (padronizada em 10h no pré-curso CAMPUS IA).
+
+Referencia oficial do componente na Matriz Curricular CETAM: 60h (padronizada em 10h no pre-curso CAMPUS IA).
+
+Topicos estruturados:
+2.1 Pensamento computacional, decomposicao de problemas e representacao por fluxogramas e pseudocodigo
+2.2 Variaveis, constantes, tipos primitivos (int, float, bool, string) e estado de entidades
+2.3 Operadores aritmeticos, relacionais e logicos (&&, ||, !) aplicados a regras de jogo
+2.4 Estruturas condicionais simples/encadeadas e lacos de repeticao (for, while) em turnos e ondas
+2.5 Vetores, matrizes bidimensionais (grids/tilemaps), funcoes modulares e teste de mesa
+
+Competencias esperadas:
+- Traduzir regras de jogo em algoritmos determinísticos com fluxogramas e pseudocódigo
+- Implementar condicionais, laços, funções e matrizes bidimensionais (grids/mapas)
+- Realizar testes de mesa e rastreamento de estado para depuração lógica
+
+--- Página 2: Secao 2: Explicacao Didatica, Exemplo Pratico e Aplicacoes Profissionais
+Explicacao didatica: Todo comportamento de um jogo nasce de logica deterministica traduzida em instrucoes. Condicionais validam se o personagem possui mana suficiente e esta fora de recarga (cooldown == 0 && mana >= custo), enquanto lacos percorrem listas de inimigos ou celulas de um tabuleiro. Exemplo pratico em pseudocodigo para mapa em grade 4x4: declarar matriz mapa[4][4] onde 0 representa chao livre e 1 representa parede; antes de mover o jogador para (proxX, proxY), verificar se proxX >= 0 && proxX < 4 && proxY >= 0 && proxY < 4 && mapa[proxY][proxX] == 0. O teste de mesa garante que nenhuma borda gere erro de indice fora do limite.
+
+Aplicacoes profissionais:
+Base obrigatoria para programacao de gameplay, prototipagem rapida em engines, scripts de eventos e automacao de ferramentas internas.
+
+--- Página 3: Secao 3: Atividades de Fixacao, Exercicios Praticos e Recursos Complementares
+Exercicios praticos:
+Exercicio 1: Escrever o pseudocodigo de um sistema de combate por turnos com calculo de dano critico e bloqueio condicional.
+Exercicio 2: Implementar funcao que percorre uma matriz 8x8 de tabuleiro e conta quantas pecas ou obstaculos existem em cada linha.
+Exercicio 3: Executar teste de mesa completo de um laco while de contagem regressiva de partida identificando condicao de parada.
+
+Materiais complementares e status de videoaula:
+Videoaula pendente de gravacao pelo estudio institucional (isAvailable: false). Estude os exemplos comentados nesta apostila e consulte o Tutor IA para simular testes de mesa.
+
+--- Página 4: Secao 4: Questionario de Avaliacao e Gabarito Comentado
+1. Em um algoritmo de jogo de plataforma, a condição "podePular = estaNoChao && !estaAtordoado" utiliza operadores lógicos para decidir o salto. Quando "podePular" será verdadeiro?
+  A) Sempre que o jogador estiver atordoado no ar.
+  B) Somente quando "estaNoChao" for verdadeiro E "estaAtordoado" for falso.
+  C) Quando pelo menos uma das duas condições for falsa, independentemente do chão.
+Gabarito: Alternativa B
+
+2. Para representar um mapa quadriculado de fase (tilemap) com 10 linhas e 15 colunas e verificar colisões em cada célula, qual estrutura básica de lógica é mais indicada?
+  A) Uma matriz bidimensional combinada com laços de repetição aninhados para percorrer linhas e colunas.
+  B) Apenas uma única variável booleana global sem indexação de posição.
+  C) Cento e cinquenta variáveis individuais nomeadas manualmente sem uso de vetores.
+Gabarito: Alternativa A
+
+3. Por que o teste de mesa e a modularização em funções são essenciais ao programar regras de jogos?
+  A) Aumentam propositalmente o acoplamento para impedir a depuração.
+  B) Eliminam a necessidade de definir tipos de dados ou condições de parada em laços.
+  C) Permitem rastrear mudanças de estado passo a passo, isolar erros lógicos e reutilizar comportamentos sem duplicar código.
+Gabarito: Alternativa C
+
+Criterio de correcao e justificativa: Operadores booleanos combinados controlam regras de estado, matrizes 2D com laços aninhados modelam mapas em grade e funções modulares com teste de mesa facilitam depuração e manutenção. (Nota minima 7,0 na plataforma CAMPUS IA).
+

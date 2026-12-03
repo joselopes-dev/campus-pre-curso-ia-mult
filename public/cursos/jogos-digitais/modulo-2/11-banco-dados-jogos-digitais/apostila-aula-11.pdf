@@ -1,0 +1,201 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 6 0 R 9 0 R 12 0 R] /Count 4 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1903 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([JD-204: BANCO DE DADOS PARA JOGOS DIGITAIS - PAGINA 1]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(Secao 1: Ementa, Topicos e Competencias - JD-204: Banco de Dados para Jogos) '
+(Digitais) '
+(Modelagem relacional e serializacao JSON para persistencia de progresso) '
+(\(save games\), perfis de jogadores, inventarios, rankings \(leaderboards\),) '
+(telemetria de partidas, transacoes ACID e conformidade com a LGPD.) '
+(Referencia oficial na matriz CETAM: 40h \(padronizada em 10h no pre-curso) '
+(CAMPUS IA\).) '
+(Referencia oficial do componente na Matriz Curricular CETAM: 40h) '
+(\(padronizada em 10h no pre-curso CAMPUS IA\).) '
+(Topicos estruturados:) '
+(11.1 Modelagem relacional para jogos: jogadores, perfis, progressao por) '
+(fase, inventarios e rankings) '
+(11.2 Persistencia de saves \(relacional normalizada vs. snapshots JSONB\) e) '
+(versionamento de save games) '
+(11.3 Consultas SQL seguras \(SELECT, INSERT, UPDATE, JOIN, ORDER BY\) com) '
+(parametros preparados contra SQL Injection) '
+(11.4 Transacoes ACID para economia virtual \(compra/troca atomica de itens) '
+(sem duplicacao\) e integridade de placares) '
+(11.5 Seguranca e LGPD em jogos: minimizacao de dados, hashing de credenciais) '
+(e anonimizacao de telemetria) '
+(Competencias esperadas:) '
+(- Modelar tabelas relacionais normalizadas para contas, progresso,) '
+(inventarios e rankings) '
+(- Escrever consultas SQL seguras com parametros preparados e transacoes) '
+(atomicas para economia de jogo) '
+(- Aplicar boas praticas de privacidade \(LGPD\) e integridade contra) '
+(manipulacao de placares) '
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 8 0 R >> >> >>
+endobj
+7 0 obj
+<< /Length 1335 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([JD-204: BANCO DE DADOS PARA JOGOS DIGITAIS - PAGINA 2]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(Secao 2: Explicacao Didatica, Exemplo Pratico e Aplicacoes Profissionais) '
+(Explicacao didatica: Jogos modernos mantem contas, conquistas, inventarios e) '
+(rankings sincronizados em servidor. Se um jogador compra uma espada por 100) '
+(moedas, debitar as moedas e adicionar o item devem ocorrer dentro de uma) '
+(unica transacao SQL \(BEGIN ... COMMIT / ROLLBACK\); se ocorrer falha no meio,) '
+(nada fica inconsistente ou duplicado. Alem disso, nunca confie na pontuacao) '
+(enviada cegamente pelo cliente sem validacao de limites ou logs no backend,) '
+(nem concatene strings do usuario diretamente no SQL. Pela LGPD, rankings) '
+(publicos devem exibir apenas apelidos \(nicknames\) e pontuacao - nunca) '
+(e-mail, IP ou dados pessoais sensiveis.) '
+(Aplicacoes profissionais:) '
+(Backend para jogos online/casuais, servicos de leaderboard, sistemas de) '
+(telemetria de balanceamento e persistencia em nuvem.) '
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 10 0 R /Resources << /Font << /F1 11 0 R >> >> >>
+endobj
+10 0 obj
+<< /Length 1121 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([JD-204: BANCO DE DADOS PARA JOGOS DIGITAIS - PAGINA 3]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(Secao 3: Atividades de Fixacao, Exercicios Praticos e Recursos) '
+(Complementares) '
+(Exercicios praticos:) '
+(Exercicio 1: Modelar 3 tabelas SQL \(players, saves, leaderboard_scores\) com) '
+(chaves primarias, estrangeiras e indice para Top 10.) '
+(Exercicio 2: Escrever transacao SQL comentada simulando compra de item) '
+(verificando saldo suficiente antes do UPDATE.) '
+(Exercicio 3: Listar 4 cuidados obrigatorios da LGPD ao registrar telemetria) '
+(de partidas e contas de menores ou adultos.) '
+(Materiais complementares e status de videoaula:) '
+(Videoaula pendente de gravacao pelo estudio institucional \(isAvailable:) '
+(false\). Revise o esquema SQL e exemplos de transacoes na apostila.) '
+ET
+endstream
+endobj
+11 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 13 0 R /Resources << /Font << /F1 14 0 R >> >> >>
+endobj
+13 0 obj
+<< /Length 2258 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([JD-204: BANCO DE DADOS PARA JOGOS DIGITAIS - PAGINA 4]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(Secao 4: Questionario de Avaliacao e Gabarito Comentado) '
+(1. Ao registrar trocas de itens entre jogadores ou compra de melhorias com) '
+(moedas virtuais em um banco de dados relacional, por que utilizar transacoes) '
+(ACID?) '
+(A\) Para garantir atomicidade \(ou debita a moeda e entrega o item juntos, ou) '
+(desfaz tudo em caso de falha\), evitando duplicacao ou perda de itens.) '
+(B\) Para permitir que dois jogadores comprem o mesmo item unico) '
+(simultaneamente sem bloqueio.) '
+(C\) Para remover chaves estrangeiras e acelerar a corrupcao silenciosa do) '
+(inventario.) '
+(Gabarito: Alternativa A) '
+(2. Qual pratica de seguranca em consultas SQL e obrigatoria em APIs de jogos) '
+(para evitar ataques de SQL Injection ao buscar perfis ou salvar pontuacoes?) '
+(A\) Concatenar diretamente o apelido digitado pelo jogador dentro da string) '
+(SQL.) '
+(B\) Utilizar consultas parametrizadas \(prepared statements\) e validacao) '
+(estrita dos tipos de entrada no servidor.) '
+(C\) Conceder permissoes de superusuario do banco diretamente ao aplicativo) '
+(cliente.) '
+(Gabarito: Alternativa B) '
+(3. Em conformidade com a LGPD, como devem ser tratados os dados pessoais) '
+(coletados em contas de jogadores e telemetria de partidas?) '
+(A\) Expor e-mail e endereco IP de todos os participantes na tabela publica de) '
+(ranking.) '
+(B\) Armazenar senhas em texto puro para facilitar suporte tecnico.) '
+(C\) Coletar apenas o estritamente necessario \(minimizacao\), proteger) '
+(credenciais com hash seguro e anonimizar eventos de telemetria.) '
+(Gabarito: Alternativa C) '
+(Criterio de correcao e justificativa: Transacoes ACID protegem economias e) '
+(inventarios de jogo; queries parametrizadas bloqueiam SQL Injection; e) '
+(minimizacao, hashing e anonimizacao cumprem a LGPD. \(Nota minima 7,0 na) '
+(plataforma CAMPUS IA\).) '
+ET
+endstream
+endobj
+14 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 15
+0000000000 65535 f 
+0000000009 0000 n 
+0000000058 0000 n 
+0000000134 0000 n 
+0000000260 0000 n 
+0000002215 0000 n 
+0000002312 0000 n 
+0000002438 0000 n 
+0000003825 0000 n 
+0000003922 0000 n 
+0000004050 0000 n 
+0000005224 0000 n 
+0000005322 0000 n 
+0000005451 0000 n 
+0000007762 0000 n 
+trailer
+<< /Size 15 /Root 1 0 R >>
+startxref
+7860
+%%EOF

@@ -1,0 +1,203 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 6 0 R 9 0 R 12 0 R] /Count 4 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1946 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([JD-302: DESENVOLVIMENTO DE JOGOS 3D E REALIDADE VIRTUAL - PAGINA 1]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(Secao 1: Ementa, Topicos e Competencias - JD-302: Desenvolvimento de Jogos) '
+(3D e Realidade Virtual) '
+(Espaco tridimensional, quaternions e transformacoes 3D, malhas, materiais) '
+(PBR, iluminacao e shaders, cameras e Fisica 3D, alem de fundamentos de) '
+(Realidade Virtual \(XR Interaction Toolkit, conforto de locomocao e 90 FPS\).) '
+(Referencia oficial na matriz CETAM: 80h \(padronizada em 10h no pre-curso) '
+(CAMPUS IA\).) '
+(Referencia oficial do componente na Matriz Curricular CETAM: 80h) '
+(\(padronizada em 10h no pre-curso CAMPUS IA\).) '
+(Topicos estruturados:) '
+(16.1 Espaco 3D, sistemas de coordenadas \(X, Y, Z\), angulos de Euler vs.) '
+(Quaternions e prevencao de Gimbal Lock) '
+(16.2 Geometria 3D \(malhas, UV mapping\), materiais PBR \(Albedo, Metallic,) '
+(Roughness, Normal Map\) e shaders) '
+(16.3 Iluminacao 3D \(Directional, Point, Spot\), Lightmaps \(Baked Lighting\) e) '
+(pos-processamento otimizado) '
+(16.4 Fisica 3D \(Rigidbody, CharacterController, Raycast 3D\) e cameras em) '
+(primeira/terceira pessoa \(Cinemachine\)) '
+(16.5 Fundamentos de Realidade Virtual \(XR\): estereoscopia, XR Interaction) '
+(Toolkit, 90 FPS e conforto do usuario) '
+(Competencias esperadas:) '
+(- Manipular coordenadas 3D, quaternions, colisoes 3D e cameras em) '
+(terceira/primeira pessoa) '
+(- Configurar materiais PBR, iluminacao otimizada \(baked/realtime\) e) '
+(pos-processamento basico) '
+(- Aplicar diretrizes de interacao XR/VR e prevencao de motion sickness) '
+(mantendo latencia baixa) '
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 8 0 R >> >> >>
+endobj
+7 0 obj
+<< /Length 1448 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([JD-302: DESENVOLVIMENTO DE JOGOS 3D E REALIDADE VIRTUAL - PAGINA 2]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(Secao 2: Explicacao Didatica, Exemplo Pratico e Aplicacoes Profissionais) '
+(Explicacao didatica: Ao passar para 3D, alem do eixo Z de profundidade,) '
+(lidamos com rotacoes complexas e custo elevado de renderizacao. Usar angulos) '
+(de Euler sequenciais pode causar Gimbal Lock \(perda de um eixo de giro\); por) '
+(isso engines usam Quaternions internamente e oferecem Quaternion.Slerp para) '
+(girar cameras e personagens suavemente. Na iluminacao, luzes dinamicas) '
+(projetando sombras custam muito em GPU: marcar paredes estaticas como Static) '
+(e gerar Lightmaps pre-calculados mantem visual rico com alta performance. Em) '
+(Realidade Virtual \(XR\), queda de FPS abaixo da taxa do visor ou aceleracao) '
+(brusca da camera provoca enjoo \(motion sickness\); priorize locomocao por) '
+(teleporte, vinheta de conforto e baixa latencia.) '
+(Aplicacoes profissionais:) '
+(Desenvolvimento de jogos 3D para PC/console, simuladores virtuais de) '
+(treinamento tecnico, tours interativos em VR e experiencias XR.) '
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 10 0 R /Resources << /Font << /F1 11 0 R >> >> >>
+endobj
+10 0 obj
+<< /Length 1143 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([JD-302: DESENVOLVIMENTO DE JOGOS 3D E REALIDADE VIRTUAL - PAGINA 3]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(Secao 3: Atividades de Fixacao, Exercicios Praticos e Recursos) '
+(Complementares) '
+(Exercicios praticos:) '
+(Exercicio 1: Explicar o fenomeno de Gimbal Lock e como) '
+(Quaternion.LookRotation + Slerp resolvem a orientacao suave de um alvo 3D.) '
+(Exercicio 2: Diferenciar quando usar luz Realtime vs. Baked Lightmap em uma) '
+(cena interna com 15 luminarias.) '
+(Exercicio 3: Listar 4 boas praticas obrigatorias de ergonomia e desempenho) '
+(para evitar desconforto em aplicacoes de Realidade Virtual.) '
+(Materiais complementares e status de videoaula:) '
+(Videoaula pendente de gravacao pelo estudio institucional \(isAvailable:) '
+(false\). Consulte os quadros comparativos de PBR, luz e XR na apostila.) '
+ET
+endstream
+endobj
+11 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 13 0 R /Resources << /Font << /F1 14 0 R >> >> >>
+endobj
+13 0 obj
+<< /Length 2295 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([JD-302: DESENVOLVIMENTO DE JOGOS 3D E REALIDADE VIRTUAL - PAGINA 4]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(Secao 4: Questionario de Avaliacao e Gabarito Comentado) '
+(1. Por que motores 3D como Unity representam rotacoes internamente com) '
+(Quaternions em vez de depender apenas de angulos de Euler durante) '
+(interpolacoes?) '
+(A\) Porque angulos de Euler so funcionam em telas monocromaticas.) '
+(B\) Para evitar o problema de Gimbal Lock \(perda de um grau de liberdade\) e) '
+(realizar interpolacoes suaves \(Slerp\) entre orientacoes 3D.) '
+(C\) Porque quaternions eliminam a necessidade de matrizes de projecao da) '
+(camera.) '
+(Gabarito: Alternativa B) '
+(2. No desenvolvimento de aplicacoes em Realidade Virtual \(VR/XR\), quais) '
+(fatores sao criticos para prevenir desconforto visual e enjoo \(motion) '
+(sickness\)?) '
+(A\) Manter taxa de quadros elevada e estavel, baixa latencia de rastreamento) '
+(da cabeca, horizonte estavel e opcoes de locomocao como teleporte ou) '
+(vinheta.) '
+(B\) Rodar o jogo a 15 FPS com movimentos bruscos e involuntarios da camera do) '
+(jogador.) '
+(C\) Desligar a renderizacao estereoscopica em um dos olhos.) '
+(Gabarito: Alternativa A) '
+(3. Qual estrategia de iluminacao melhora drasticamente o desempenho em cenas) '
+(3D estaticas para dispositivos com GPU limitada ou headsets VR?) '
+(A\) Adicionar cem luzes pontuais dinamicas projetando sombras em alta) '
+(resolucao a cada quadro.) '
+(B\) Remover todos os materiais PBR e duplicar todas as malhas na mesma) '
+(posicao.) '
+(C\) Utilizar Baked Lighting \(mapas de luz pre-calculados / lightmaps\) para) '
+(geometria estatica em vez de dezenas de luzes dinamicas.) '
+(Gabarito: Alternativa C) '
+(Criterio de correcao e justificativa: Quaternions evitam Gimbal Lock;) '
+(conforto em VR exige alto FPS estavel e locomocao cuidadosa; e lightmaps) '
+(\(Baked Lighting\) reduzem drasticamente o custo de GPU em cenas 3D. \(Nota) '
+(minima 7,0 na plataforma CAMPUS IA\).) '
+ET
+endstream
+endobj
+14 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 15
+0000000000 65535 f 
+0000000009 0000 n 
+0000000058 0000 n 
+0000000134 0000 n 
+0000000260 0000 n 
+0000002258 0000 n 
+0000002355 0000 n 
+0000002481 0000 n 
+0000003981 0000 n 
+0000004078 0000 n 
+0000004206 0000 n 
+0000005402 0000 n 
+0000005500 0000 n 
+0000005629 0000 n 
+0000007977 0000 n 
+trailer
+<< /Size 15 /Root 1 0 R >>
+startxref
+8075
+%%EOF

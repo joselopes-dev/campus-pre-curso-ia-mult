@@ -1,0 +1,126 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 6 0 R 9 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1163 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([SLIDES JD-206: TESTES E OTIMIZACAO DE JOGOS DIGITAIS - PAGINA 1]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(LAMINA 1 - APRESENTACAO E TOPICOS \(JD-206\)) '
+(Testes e Otimizacao de Jogos Digitais) '
+(Modulo: Modulo II | Carga Horaria Pre-Curso: 10h \(Ref. CETAM: 40h\)) '
+(13.1 Fundamentos de Game QA: planos de teste funcional, exploratorio, de) '
+(regressao e compatibilidade) '
+(13.2 Escrita de relatorios de bugs reproduziveis e testes unitarios) '
+(automatizados para regras de jogo) '
+(13.3 Orcamento de quadro \(16,6 ms para 60 FPS\) e uso de Profiler para) '
+(localizar gargalos em CPU, GPU e memoria) '
+(13.4 Otimizacao de memoria e CPU: Object Pooling, evitacao de alocacoes em) '
+(Update e particionamento espacial) '
+(13.5 Otimizacao de renderizacao: batching, Texture Atlases, compressao de) '
+(texturas e reducao de draw calls) '
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 8 0 R >> >> >>
+endobj
+7 0 obj
+<< /Length 1288 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([SLIDES JD-206: TESTES E OTIMIZACAO DE JOGOS DIGITAIS - PAGINA 2]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(LAMINA 2 - EXEMPLO PRATICO E APLICACAO) '
+(Explicacao didatica: "Otimizacao prematura sem medicao gera complexidade) '
+(desnecessaria" - primeiro medimos com o Profiler onde estao os milissegundos) '
+(perdidos em cada quadro. Em 60 FPS, todo o trabalho de fisica, logica, audio) '
+(e renderizacao precisa caber em 16,6 ms. Um vilao classico em linguagens) '
+(gerenciadas \(C#, JavaScript\) sao travamentos \(spikes\) de Garbage Collection) '
+(causados ao criar e destruir centenas de tiros/particulas por segundo. A) '
+(solucao e Object Pooling: pre-alocamos um pool de 100 projeteis no inicio da) '
+(fase e apenas ativamos/reciclamos instancias disponiveis em O\(1\), mantendo o) '
+(frame time estavel.) '
+(Mercado e Pratica: Engenharia de QA para jogos, otimizacao de performance) '
+(multiplataforma, automacao de testes e certificacao tecnica de builds.) '
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 10 0 R /Resources << /Font << /F1 11 0 R >> >> >>
+endobj
+10 0 obj
+<< /Length 981 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([SLIDES JD-206: TESTES E OTIMIZACAO DE JOGOS DIGITAIS - PAGINA 3]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(LAMINA 3 - EXERCICIOS E CRITERIOS DE APROVACAO) '
+(Exercicio 1: Redigir um relatorio completo de bug \(titulo, severidade,) '
+(ambiente, passos de reproducao, esperado vs. obtido\).) '
+(Exercicio 2: Escrever casos de teste unitario para validar que) '
+(ReceberDano\(50\) nunca deixa HP menor que 0 e ativa isDead.) '
+(Exercicio 3: Descrever o funcionamento passo a passo de um Object Pool de) '
+(tamanho fixo para particulas de explosao.) '
+(Avaliacao CAMPUS IA: Teste de Fixacao \(nota >= 7,0\) e Avaliacao Final de 10) '
+(questoes \(nota >= 7,0\).) '
+ET
+endstream
+endobj
+11 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000009 0000 n 
+0000000058 0000 n 
+0000000127 0000 n 
+0000000253 0000 n 
+0000001468 0000 n 
+0000001565 0000 n 
+0000001691 0000 n 
+0000003031 0000 n 
+0000003128 0000 n 
+0000003256 0000 n 
+0000004289 0000 n 
+trailer
+<< /Size 12 /Root 1 0 R >>
+startxref
+4387
+%%EOF

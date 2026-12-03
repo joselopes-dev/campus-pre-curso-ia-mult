@@ -1,0 +1,127 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 6 0 R 9 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1091 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([SLIDES JD-107: PRATICA PROFISSIONAL SUPERVISIONADA I - PAGINA 1]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(LAMINA 1 - APRESENTACAO E TOPICOS \(JD-107\)) '
+(Pratica Profissional Supervisionada I) '
+(Modulo: Modulo I | Carga Horaria Pre-Curso: 10h \(Ref. CETAM: 60h\)) '
+(7.1 Integracao dos fundamentos do Modulo I em um projeto jogavel 2D de) '
+(escopo controlado) '
+(7.2 Organizacao de repositorio Git \(.gitignore, pastas src/, assets/, docs/\)) '
+(e README instrucional) '
+(7.3 Construcao de prototipo funcional com loop, entrada responsiva,) '
+(movimento vetorial, colisoes e placar) '
+(7.4 Conducao de sessao de playtest supervisionado e registro de melhorias) '
+(aplicadas) '
+(7.5 Apresentacao tecnica do prototipo demonstrando GDD enxuto e codigo) '
+(comentado) '
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 8 0 R >> >> >>
+endobj
+7 0 obj
+<< /Length 1348 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([SLIDES JD-107: PRATICA PROFISSIONAL SUPERVISIONADA I - PAGINA 2]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(LAMINA 2 - EXEMPLO PRATICO E APLICACAO) '
+(Explicacao didatica: A Pratica Profissional Supervisionada I marca a) '
+(transicao da teoria para a primeira entrega integrada do tecnico em jogos. O) '
+(foco nao e quantidade excessiva de fases, mas solidez tecnica e jogabilidade) '
+(clara: um prototipo completo com tela inicial, gameplay fluido independente) '
+(de FPS, feedback visual/sonoro nas colisoes, pontuacao e reinicio limpo apos) '
+(vitoria ou derrota. Exemplo pratico de estrutura de projeto: pasta /docs) '
+(contendo gdd-resumido.md e registro de playtest; pasta /assets separando) '
+(sprites, tilesets e audio; pasta /src dividindo gameLoop, player, colisoes e) '
+(estados. Ao fim do playtest, cada bug ou ajuste de balanceamento vira um) '
+(commit documentado.) '
+(Mercado e Pratica: Composicao de portfolio inicial, participacao em Game) '
+(Jams e entregas de prototipos funcionais em ambiente de estudio.) '
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 10 0 R /Resources << /Font << /F1 11 0 R >> >> >>
+endobj
+10 0 obj
+<< /Length 998 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([SLIDES JD-107: PRATICA PROFISSIONAL SUPERVISIONADA I - PAGINA 3]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(LAMINA 3 - EXERCICIOS E CRITERIOS DE APROVACAO) '
+(Exercicio 1: Estruturar o diretorio do prototipo 2D integrando o GDD de 1) '
+(pagina e o arquivo README com controles e objetivo.) '
+(Exercicio 2: Gravar checklist de testes verificando movimentacao diagonal) '
+(normalizada, colisao AABB sem travar em paredes e reinicio do placar.) '
+(Exercicio 3: Documentar 3 ajustes reais realizados apos observar outra) '
+(pessoa jogar o prototipo sem ajuda verbal.) '
+(Avaliacao CAMPUS IA: Teste de Fixacao \(nota >= 7,0\) e Avaliacao Final de 10) '
+(questoes \(nota >= 7,0\).) '
+ET
+endstream
+endobj
+11 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000009 0000 n 
+0000000058 0000 n 
+0000000127 0000 n 
+0000000253 0000 n 
+0000001396 0000 n 
+0000001493 0000 n 
+0000001619 0000 n 
+0000003019 0000 n 
+0000003116 0000 n 
+0000003244 0000 n 
+0000004294 0000 n 
+trailer
+<< /Size 12 /Root 1 0 R >>
+startxref
+4392
+%%EOF

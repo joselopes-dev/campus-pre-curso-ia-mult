@@ -1,0 +1,118 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 6 0 R 9 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 903 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([SLIDES TI-105: SUPORTE E MANUTENCAO DE COMPUTADORES - PAGINA 1]) '
+(Tecnico de Nivel Medio em Informatica   Pre-Curso CAMPUS IA \(200H NA CAMPUS) '
+(IA | MATRIZ OFICIAL 1.200H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL   PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Curricular Oficial: 1.200h \(400h/modulo\) | Pre-Curso CAMPUS IA:) '
+(200h \(20 x 10h\)) '
+(LAMINA 1   APRESENTACAO E TOPICOS \(TI-105\)) '
+(Suporte e Manutencao de Computadores) '
+(Modulo: Modulo I | Carga Horaria Pre-Curso: 10h) '
+(1.1 Componentes internos: placa-mae, chipset, CPU, memoria RAM, SSD/HDD e) '
+(fontes ATX) '
+(1.2 Seguranca eletrica e protecao contra descarga eletrostatica \(ESD\)) '
+(1.3 Configuracao de BIOS/UEFI, sequencia de boot e diagnostico POST \(codigos) '
+(de bip\)) '
+(1.4 Manutencao preventiva, corretiva, instalacao de SO, drivers e rotinas de) '
+(backup) '
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 8 0 R >> >> >>
+endobj
+7 0 obj
+<< /Length 979 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([SLIDES TI-105: SUPORTE E MANUTENCAO DE COMPUTADORES - PAGINA 2]) '
+(Tecnico de Nivel Medio em Informatica   Pre-Curso CAMPUS IA \(200H NA CAMPUS) '
+(IA | MATRIZ OFICIAL 1.200H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL   PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Curricular Oficial: 1.200h \(400h/modulo\) | Pre-Curso CAMPUS IA:) '
+(200h \(20 x 10h\)) '
+(LAMINA 2   EXEMPLO PRATICO E APLICACAO) '
+(Exemplo de roteiro diagnostico \(POST sem video\): \(1\) Desconectar cabo de) '
+(forca e descarregar energia residual; \(2\) Vestir pulseira ESD; \(3\)) '
+(Inspecionar fonte ATX e LEDs de diagnostico na placa-mae; \(4\) Remover e) '
+(limpar contatos dos pentes de memoria RAM com limpa-contatos apropriado; \(5\)) '
+(Testar um modulo por vez em slots distintos.) '
+(Mercado e Pratica: Bancadas de assistencia tecnica, suporte presencial) '
+(corporativo, upgrades de parque tecnologico e elaboracao de laudos de) '
+(manutencao.) '
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 10 0 R /Resources << /Font << /F1 11 0 R >> >> >>
+endobj
+10 0 obj
+<< /Length 808 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([SLIDES TI-105: SUPORTE E MANUTENCAO DE COMPUTADORES - PAGINA 3]) '
+(Tecnico de Nivel Medio em Informatica   Pre-Curso CAMPUS IA \(200H NA CAMPUS) '
+(IA | MATRIZ OFICIAL 1.200H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL   PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Curricular Oficial: 1.200h \(400h/modulo\) | Pre-Curso CAMPUS IA:) '
+(200h \(20 x 10h\)) '
+(LAMINA 3   EXERCICIOS E CRITERIOS DE APROVACAO) '
+(Exercicio 1: Liste o passo a passo seguro de troca de pasta termica e) '
+(verificacao termica apos montagem.) '
+(Exercicio 2: Monte uma lista de verificacao pre-formatacao contemplando) '
+(backup de pastas do usuario e drivers de rede.) '
+(Avaliacao CAMPUS IA: Teste de Fixacao \(nota >= 7,0\) e Avaliacao Final de 10) '
+(questoes \(nota >= 7,0\).) '
+ET
+endstream
+endobj
+11 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000009 0000 n 
+0000000058 0000 n 
+0000000127 0000 n 
+0000000253 0000 n 
+0000001207 0000 n 
+0000001304 0000 n 
+0000001430 0000 n 
+0000002460 0000 n 
+0000002557 0000 n 
+0000002685 0000 n 
+0000003545 0000 n 
+trailer
+<< /Size 12 /Root 1 0 R >>
+startxref
+3643
+%%EOF

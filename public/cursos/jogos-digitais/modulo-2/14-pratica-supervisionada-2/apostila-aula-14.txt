@@ -1,0 +1,58 @@
+# JD-207 — PRÁTICA PROFISSIONAL SUPERVISIONADA II
+# Curso Técnico de Nível Médio em Programação de Jogos Digitais — Pré-Curso CAMPUS IA (190 HORAS NA CAMPUS IA)
+# MÓDULO: Módulo II | CARGA HORÁRIA CAMPUS IA: 10 HORAS
+# Referência Documental: Matriz Curricular CETAM (1.000h totais na matriz oficial; 60h neste componente como referência documental).
+
+--- Página 1: Secao 1: Ementa, Topicos e Competencias — JD-207: Prática Profissional Supervisionada II
+Projeto integrador do Módulo II: construção de jogo web/modular orientado a objetos com estruturas de dados eficientes, HUD acessível, persistência de placar/save em banco de dados e relatório de QA e profiling. Referência oficial na matriz CETAM: 60h (padronizada em 10h no pré-curso CAMPUS IA).
+
+Referencia oficial do componente na Matriz Curricular CETAM: 60h (padronizada em 10h no pre-curso CAMPUS IA).
+
+Topicos estruturados:
+14.1 Arquitetura modular orientada a objetos integrando gameplay, UI responsiva e dados
+14.2 Aplicacao pratica de estruturas de dados (pilhas de menus, mapas de itens, filas de eventos)
+14.3 Persistencia validada de saves e placar com seguranca de dados e tratamento de erros
+14.4 Bateria de testes funcionais, unitarios e medicoes de profiling (FPS e uso de memoria)
+14.5 Relatorio tecnico da Pratica II documentando arquitetura, modelo de dados e ganhos de otimizacao
+
+Competencias esperadas:
+- Desenvolver um jogo completo orientado a objetos com persistência de dados e interface acessível
+- Executar ciclo formal de testes, medição de desempenho (FPS/memória) e correção de defeitos
+- Apresentar relatório técnico documentando arquitetura, modelo de dados e métricas de otimização
+
+--- Página 2: Secao 2: Explicacao Didatica, Exemplo Pratico e Aplicacoes Profissionais
+Explicacao didatica: Na Pratica Profissional Supervisionada II, o prototipo evolui para uma aplicacao estruturada com padroes de engenharia de software. O projeto deve demonstrar separacao clara entre entidades orientadas a objetos (usando interfaces e eventos), escolha consciente de estruturas de dados, interface responsiva com recursos de acessibilidade, gravacao/leitura confiavel de progresso ou ranking e evidencias objetivas de QA. Exemplo pratico: comparar no relatorio tecnico o frame time e o numero de alocacoes por segundo antes e depois de substituir a criacao dinamica de objetos por Object Pooling.
+
+Aplicacoes profissionais:
+Desenvolvimento full-stack de jogos Web/desktop, entrega de marcos de producao (Milestones) e documentacao de qualidade tecnica.
+
+--- Página 3: Secao 3: Atividades de Fixacao, Exercicios Praticos e Recursos Complementares
+Exercicios praticos:
+Exercicio 1: Documentar o diagrama simplificado de classes/componentes e o fluxo de eventos entre Gameplay, Audio e HUD.
+Exercicio 2: Executar roteiro com 8 casos de teste cobrindo gameplay, pausa, salvamento, entrada invalida e acessibilidade.
+Exercicio 3: Registrar comparativo de metricas (FPS medio, frame time maximo e memoria) antes e apos uma otimizacao medida.
+
+Materiais complementares e status de videoaula:
+Videoaula pendente de gravacao pelo estudio institucional (isAvailable: false). Siga o checklist de entrega da Pratica II na apostila.
+
+--- Página 4: Secao 4: Questionario de Avaliacao e Gabarito Comentado
+1. Na Prática Profissional Supervisionada II, o que caracteriza uma entrega tecnicamente madura integrando os componentes do Módulo II?
+  A) Protótipo sem salvamento de pontuação nem testes de desempenho.
+  B) Jogo orientado a objetos com estruturas de dados eficientes, HUD acessível, persistência de dados validada e relatório de QA/profiling.
+  C) Código inteiramente contido em um único arquivo sem separação de responsabilidades.
+Gabarito: Alternativa B
+
+2. Antes de considerar otimizada uma cena com queda de FPS no projeto da Prática II, qual procedimento técnico deve ser executado?
+  A) Medir com profiler onde está o gargalo real (CPU script, física, alocação de memória ou GPU draw calls) antes e depois da otimização.
+  B) Reduzir aleatoriamente a resolução sem verificar se o gargalo está na lógica de script em CPU.
+  C) Remover o banco de dados mesmo que a consulta só ocorra ao fim da fase.
+Gabarito: Alternativa A
+
+3. Como validar a persistência de progresso/ranking no projeto integrador II?
+  A) Mantendo a pontuação apenas em memória RAM temporária perdida ao fechar a aba.
+  B) Permitindo que qualquer usuário sobrescreva o recorde de outro sem identificação.
+  C) Testando cenários de gravação, leitura após recarregamento e tratamento de entradas inválidas ou falhas de conexão.
+Gabarito: Alternativa C
+
+Criterio de correcao e justificativa: A Prática II une POO, estruturas de dados, programação web/modular, persistência, UI/UX acessível e QA guiado por métricas reais de profiling. (Nota minima 7,0 na plataforma CAMPUS IA).
+

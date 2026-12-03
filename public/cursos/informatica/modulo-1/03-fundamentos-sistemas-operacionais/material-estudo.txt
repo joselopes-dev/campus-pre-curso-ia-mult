@@ -1,0 +1,54 @@
+# TI-103 — FUNDAMENTOS DE SISTEMAS OPERACIONAIS
+# Técnico de Nível Médio em Informática — Pré-Curso CAMPUS IA (200 HORAS NA CAMPUS IA)
+# MÓDULO: Módulo I | CARGA HORÁRIA CAMPUS IA: 10 HORAS
+# REFERÊNCIA CURRICULAR OFICIAL: Matriz de 1.200 horas totais (400h por módulo), preservada apenas como referência curricular.
+
+--- Página 1: Secao 1: Ementa, Topicos e Subtopicos — TI-103: Fundamentos de Sistemas Operacionais
+Funções do kernel, gerenciamento de processos e threads, escalonamento de CPU, memória virtual, sistemas de arquivos (NTFS, ext4), permissões, administração Windows/Linux via CLI e virtualização.
+
+Topicos estruturados:
+1.1 Papel do Kernel, chamadas de sistema e gerenciamento de processos/threads
+1.2 Gerência de memória principal, paginação e memória virtual
+1.3 Sistemas de arquivos (NTFS, ext4, FAT32), permissões e controle de usuários
+1.4 Administração via linha de comando (Linux Bash e Windows PowerShell) e máquinas virtuais
+
+Competencias esperadas:
+- Explicar o papel do sistema operacional na gerência de CPU, memória, dispositivos e arquivos
+- Operar comandos essenciais de terminal Linux e Windows PowerShell para inspeção e permissões
+- Configurar máquinas virtuais e analisar consumo de processos e recursos do sistema
+
+--- Página 2: Secao 2: Explicacao Didatica, Exemplo Pratico e Aplicacoes Profissionais
+Exemplo prático em Linux CLI: `mkdir -p ~/projeto-ti && touch ~/projeto-ti/backup.sh && chmod 740 ~/projeto-ti/backup.sh && ls -l ~/projeto-ti`. O código octal 740 concede rwx (7) ao proprietário, r-- (4) ao grupo e --- (0) aos demais usuários. Para inspecionar processos e memória: `ps aux | head -n 10` e `free -h`.
+
+Aplicacoes profissionais:
+Administração de estações Windows/Linux, automação de rotinas operacionais, auditoria de permissões e criação de ambientes isolados em máquinas virtuais.
+
+--- Página 3: Secao 3: Atividades de Fixacao, Exercicios Praticos e Recursos Complementares
+Exercicios praticos:
+Exercício 1: Crie em ambiente de laboratório uma árvore de diretórios com permissões restritas somente ao dono (chmod 700).
+Exercício 2: Compare o consumo de RAM e CPU de dois processos utilizando Gerenciador de Tarefas ou top/htop.
+
+Materiais complementares e status de videoaula:
+Leitura complementar: Tanenbaum (Sistemas Operacionais Modernos) e guias oficiais Ubuntu/Debian CLI e Microsoft Learn PowerShell. Videoaula expositiva institucional: pendente de gravação pelo estúdio.
+
+--- Página 4: Secao 4: Questionario de Avaliacao e Gabarito Comentado
+1. Qual é a função da memória virtual gerenciada pelo sistema operacional?
+  A) Substituir fisicamente os módulos de RAM por cabos de rede.
+  B) Estender o espaço de endereçamento utilizando paginação em disco e isolar o espaço de memória entre processos.
+  C) Apagar arquivos temporários sempre que o usuário abre o terminal.
+Gabarito: Alternativa B
+
+2. Em sistemas Linux, qual comando altera as permissões de acesso de um arquivo ou script para leitura, escrita e execução pelo dono e leitura para o grupo (740)?
+  A) chmod 740 script.sh
+  B) mkdir 740 script.sh
+  C) ping 740 script.sh
+Gabarito: Alternativa A
+
+3. Qual diferença fundamental existe entre o sistema de arquivos NTFS (Windows) e o ext4 (Linux) em relação a sistemas básicos antigos como FAT32?
+  A) Ambos suportam journaling, controle granular de permissões e arquivos superiores a 4 GB.
+  B) Nenhum deles permite criação de diretórios.
+  C) FAT32 é mais seguro que NTFS e ext4 contra quedas de energia.
+Gabarito: Alternativa A
+
+Criterio de correcao e justificativa: A memória virtual isola processos e usa paginação; chmod define permissões octais no Linux; NTFS e ext4 oferecem journaling, permissões e suporte a arquivos grandes. (Nota minima 7,0 na plataforma CAMPUS IA).
+

@@ -1,0 +1,64 @@
+# TI-206 — PRÁTICA PROFISSIONAL SUPERVISIONADA II
+# Técnico de Nível Médio em Informática — Pré-Curso CAMPUS IA (200 HORAS NA CAMPUS IA)
+# MÓDULO: Módulo II | CARGA HORÁRIA CAMPUS IA: 10 HORAS
+# REFERÊNCIA CURRICULAR OFICIAL: Matriz de 1.200 horas totais (400h por módulo), preservada apenas como referência curricular.
+
+--- Página 1: Secao 1: Ementa, Topicos e Subtopicos — TI-206: Prática Profissional Supervisionada II
+Projeto prático integrador do Módulo II: modelagem e implementação de banco de dados relacional com scripts Python conectados à infraestrutura de rede local e serviços configurados com documentação.
+
+Topicos estruturados:
+1.1 Integração prática: scripts Python + Banco de Dados Relacional + Infraestrutura de Rede
+1.2 Gestão segura de credenciais em variáveis de ambiente (.env) e acesso controlado
+1.3 Testes de conectividade, validação de consultas SQL e tratamento de falhas de rede
+1.4 Documentação de topologia, esquema de banco e relatório técnico do Módulo II
+
+Competencias esperadas:
+- Integrar aplicação Python com persistência relacional em ambiente de rede configurado
+- Validar endereçamento IP, resolução DNS, segurança básica e acesso controlado aos serviços
+- Produzir documentação técnica completa de topologia, esquema de dados e testes executados
+
+--- Página 2: Secao 2: Explicacao Didatica, Exemplo Pratico e Aplicacoes Profissionais
+Exemplo de integração Python + SQL com parametrização segura:
+```python
+import os, sqlite3
+db_path = os.environ.get("APP_DB_PATH", "lab_redes.db")
+with sqlite3.connect(db_path) as conn:
+    cur = conn.cursor()
+    cur.execute("SELECT hostname, ip FROM dispositivos WHERE ativo = ?", (1,))
+    for host, ip in cur.fetchall():
+        print(f"{host} -> {ip}")
+```
+Uso de placeholders (`?` ou `$1`) previne SQL Injection.
+
+Aplicacoes profissionais:
+Construção de ferramentas internas de inventário de rede, monitoramento automatizado de hosts e backends corporativos conectados.
+
+--- Página 3: Secao 3: Atividades de Fixacao, Exercicios Praticos e Recursos Complementares
+Exercicios praticos:
+Exercício 1: Implemente um script Python que leia uma lista de IPs do banco SQLite/PostgreSQL e registre status de verificação.
+Exercício 2: Documente a topologia lógica de rede e o modelo relacional utilizado no laboratório.
+
+Materiais complementares e status de videoaula:
+Leitura complementar: Documentação oficial `psycopg`/`sqlite3` e OWASP SQL Injection Prevention Cheat Sheet. Videoaula expositiva institucional: pendente de gravação pelo estúdio.
+
+--- Página 4: Secao 4: Questionario de Avaliacao e Gabarito Comentado
+1. Ao conectar uma aplicação Python a um banco de dados em rede, como devem ser tratadas as credenciais de acesso (host, usuário, senha)?
+  A) Escritas diretamente no código-fonte publicado em repositório aberto.
+  B) Armazenadas em variáveis de ambiente protegidas (.env fora do versionamento) e nunca expostas no código público.
+  C) Compartilhadas em arquivo texto na área de trabalho pública.
+Gabarito: Alternativa B
+
+2. Durante os testes integrados do projeto do Módulo II, qual verificação confirma que o serviço de banco de dados está acessível pela rede autorizada?
+  A) Validação de resolução DNS/IP, porta do SGBD aberta apenas para a sub-rede/aplicação permitida e execução de consulta de teste autenticada.
+  B) Desabilitar o firewall para toda a internet.
+  C) Reiniciar o roteador a cada requisição.
+Gabarito: Alternativa A
+
+3. Qual artefato sintetiza a entrega da Prática Profissional Supervisionada II?
+  A) Diagrama de topologia de rede, script/modelo relacional validado, código Python modular e relatório técnico de testes.
+  B) Apenas uma captura de tela sem código ou esquema.
+  C) Exclusivamente o endereço MAC do computador.
+Gabarito: Alternativa A
+
+Criterio de correcao e justificativa: A integração segura entre Python, banco e rede exige segredos isolados em variáveis de ambiente, validação controlada de conectividade e documentação completa. (Nota minima 7,0 na plataforma CAMPUS IA).
+

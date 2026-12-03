@@ -1,0 +1,58 @@
+# JD-204 — BANCO DE DADOS PARA JOGOS DIGITAIS
+# Curso Técnico de Nível Médio em Programação de Jogos Digitais — Pré-Curso CAMPUS IA (190 HORAS NA CAMPUS IA)
+# MÓDULO: Módulo II | CARGA HORÁRIA CAMPUS IA: 10 HORAS
+# Referência Documental: Matriz Curricular CETAM (1.000h totais na matriz oficial; 40h neste componente como referência documental).
+
+--- Página 1: Secao 1: Ementa, Topicos e Competencias — JD-204: Banco de Dados para Jogos Digitais
+Modelagem relacional e serialização JSON para persistência de progresso (save games), perfis de jogadores, inventários, rankings (leaderboards), telemetria de partidas, transações ACID e conformidade com a LGPD. Referência oficial na matriz CETAM: 40h (padronizada em 10h no pré-curso CAMPUS IA).
+
+Referencia oficial do componente na Matriz Curricular CETAM: 40h (padronizada em 10h no pre-curso CAMPUS IA).
+
+Topicos estruturados:
+11.1 Modelagem relacional para jogos: jogadores, perfis, progressao por fase, inventarios e rankings
+11.2 Persistencia de saves (relacional normalizada vs. snapshots JSONB) e versionamento de save games
+11.3 Consultas SQL seguras (SELECT, INSERT, UPDATE, JOIN, ORDER BY) com parametros preparados contra SQL Injection
+11.4 Transacoes ACID para economia virtual (compra/troca atomica de itens sem duplicacao) e integridade de placares
+11.5 Seguranca e LGPD em jogos: minimizacao de dados, hashing de credenciais e anonimizacao de telemetria
+
+Competencias esperadas:
+- Modelar tabelas relacionais normalizadas para contas, progresso, inventários e rankings
+- Escrever consultas SQL seguras com parâmetros preparados e transações atômicas para economia de jogo
+- Aplicar boas práticas de privacidade (LGPD) e integridade contra manipulação de placares
+
+--- Página 2: Secao 2: Explicacao Didatica, Exemplo Pratico e Aplicacoes Profissionais
+Explicacao didatica: Jogos modernos mantem contas, conquistas, inventarios e rankings sincronizados em servidor. Se um jogador compra uma espada por 100 moedas, debitar as moedas e adicionar o item devem ocorrer dentro de uma unica transacao SQL (BEGIN ... COMMIT / ROLLBACK); se ocorrer falha no meio, nada fica inconsistente ou duplicado. Alem disso, nunca confie na pontuacao enviada cegamente pelo cliente sem validacao de limites ou logs no backend, nem concatene strings do usuario diretamente no SQL. Pela LGPD, rankings publicos devem exibir apenas apelidos (nicknames) e pontuacao — nunca e-mail, IP ou dados pessoais sensiveis.
+
+Aplicacoes profissionais:
+Backend para jogos online/casuais, servicos de leaderboard, sistemas de telemetria de balanceamento e persistencia em nuvem.
+
+--- Página 3: Secao 3: Atividades de Fixacao, Exercicios Praticos e Recursos Complementares
+Exercicios praticos:
+Exercicio 1: Modelar 3 tabelas SQL (players, saves, leaderboard_scores) com chaves primarias, estrangeiras e indice para Top 10.
+Exercicio 2: Escrever transacao SQL comentada simulando compra de item verificando saldo suficiente antes do UPDATE.
+Exercicio 3: Listar 4 cuidados obrigatorios da LGPD ao registrar telemetria de partidas e contas de menores ou adultos.
+
+Materiais complementares e status de videoaula:
+Videoaula pendente de gravacao pelo estudio institucional (isAvailable: false). Revise o esquema SQL e exemplos de transacoes na apostila.
+
+--- Página 4: Secao 4: Questionario de Avaliacao e Gabarito Comentado
+1. Ao registrar trocas de itens entre jogadores ou compra de melhorias com moedas virtuais em um banco de dados relacional, por que utilizar transações ACID?
+  A) Para garantir atomicidade (ou debita a moeda e entrega o item juntos, ou desfaz tudo em caso de falha), evitando duplicação ou perda de itens.
+  B) Para permitir que dois jogadores comprem o mesmo item único simultaneamente sem bloqueio.
+  C) Para remover chaves estrangeiras e acelerar a corrupção silenciosa do inventário.
+Gabarito: Alternativa A
+
+2. Qual prática de segurança em consultas SQL é obrigatória em APIs de jogos para evitar ataques de SQL Injection ao buscar perfis ou salvar pontuações?
+  A) Concatenar diretamente o apelido digitado pelo jogador dentro da string SQL.
+  B) Utilizar consultas parametrizadas (prepared statements) e validação estrita dos tipos de entrada no servidor.
+  C) Conceder permissões de superusuário do banco diretamente ao aplicativo cliente.
+Gabarito: Alternativa B
+
+3. Em conformidade com a LGPD, como devem ser tratados os dados pessoais coletados em contas de jogadores e telemetria de partidas?
+  A) Expor e-mail e endereço IP de todos os participantes na tabela pública de ranking.
+  B) Armazenar senhas em texto puro para facilitar suporte técnico.
+  C) Coletar apenas o estritamente necessário (minimização), proteger credenciais com hash seguro e anonimizar eventos de telemetria.
+Gabarito: Alternativa C
+
+Criterio de correcao e justificativa: Transações ACID protegem economias e inventários de jogo; queries parametrizadas bloqueiam SQL Injection; e minimização, hashing e anonimização cumprem a LGPD. (Nota minima 7,0 na plataforma CAMPUS IA).
+

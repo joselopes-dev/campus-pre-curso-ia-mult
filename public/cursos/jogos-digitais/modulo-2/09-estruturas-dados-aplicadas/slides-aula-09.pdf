@@ -1,0 +1,127 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 6 0 R 9 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1164 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([SLIDES JD-202: ESTRUTURAS DE DADOS APLICADAS - PAGINA 1]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(LAMINA 1 - APRESENTACAO E TOPICOS \(JD-202\)) '
+(Estruturas de Dados Aplicadas) '
+(Modulo: Modulo II | Carga Horaria Pre-Curso: 10h \(Ref. CETAM: 40h\)) '
+(9.1 Complexidade assintotica basica \(Big-O: O\(1\), O\(log n\), O\(n\), O\(n^2\)\) e) '
+(impacto no orcamento de 16,6 ms/frame) '
+(9.2 Pilhas \(LIFO\) aplicadas a historico de menus, pilha de acoes Undo/Redo e) '
+(estados de cena) '
+(9.3 Filas \(FIFO\) e Filas de Prioridade para filas de comandos, turnos e) '
+(eventos assincronos) '
+(9.4 Tabelas Hash \(Map / Dictionary\) para lookup O\(1\) de itens, definicoes de) '
+(monstros e localizacao de textos) '
+(9.5 Arvores \(arvores de habilidades/dialogos\) e Grafos \(conexoes de salas,) '
+(waypoints e busca em largura/profundidade\)) '
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 8 0 R >> >> >>
+endobj
+7 0 obj
+<< /Length 1315 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([SLIDES JD-202: ESTRUTURAS DE DADOS APLICADAS - PAGINA 2]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(LAMINA 2 - EXEMPLO PRATICO E APLICACAO) '
+(Explicacao didatica: Escolher a estrutura de dados errada pode derrubar o) '
+(frame rate conforme a fase cresce. Se um inventario ou catalogo possui 5.000) '
+(itens e procuramos um ID em uma lista simples a cada frame, fazemos milhares) '
+(de comparacoes O\(n\); usando uma Tabela Hash \(Dictionary/Map\), a consulta cai) '
+(para tempo constante O\(1\). Exemplo pratico: para gerenciar telas sobrepostas) '
+(\(Gameplay -> Pausa -> Configuracoes -> Graficos\), uma Pilha \(Stack\) garante) '
+(que pressionar Esc sempre fecha apenas a tela do topo e retorna exatamente a) '
+(anterior. Ja um grafo ponderado conecta salas de uma masmorra com custos de) '
+(travessia para planejar rotas.) '
+(Mercado e Pratica: Arquitetura de inventarios, sistemas de dialogo) '
+(ramificado, filas de rede multiplayer, particao espacial basica e navegacao) '
+(em mapas.) '
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 10 0 R /Resources << /Font << /F1 11 0 R >> >> >>
+endobj
+10 0 obj
+<< /Length 973 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([SLIDES JD-202: ESTRUTURAS DE DADOS APLICADAS - PAGINA 3]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(LAMINA 3 - EXERCICIOS E CRITERIOS DE APROVACAO) '
+(Exercicio 1: Implementar em pseudocodigo ou JS/C# uma Pilha de telas com) '
+(metodos push\(tela\), pop\(\) e peek\(\).) '
+(Exercicio 2: Modelar um catalogo de 5 itens em Map/Dictionary indexado por) '
+(codigo e recuperar preco e dano em O\(1\).) '
+(Exercicio 3: Representar um mapa com 6 salas conectadas via lista de) '
+(adjacencia de grafo e listar os vizinhos alcancaveis em 1 passo.) '
+(Avaliacao CAMPUS IA: Teste de Fixacao \(nota >= 7,0\) e Avaliacao Final de 10) '
+(questoes \(nota >= 7,0\).) '
+ET
+endstream
+endobj
+11 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000009 0000 n 
+0000000058 0000 n 
+0000000127 0000 n 
+0000000253 0000 n 
+0000001469 0000 n 
+0000001566 0000 n 
+0000001692 0000 n 
+0000003059 0000 n 
+0000003156 0000 n 
+0000003284 0000 n 
+0000004309 0000 n 
+trailer
+<< /Size 12 /Root 1 0 R >>
+startxref
+4407
+%%EOF

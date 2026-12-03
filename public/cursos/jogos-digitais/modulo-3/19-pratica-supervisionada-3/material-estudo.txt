@@ -1,0 +1,58 @@
+# JD-305 — PRÁTICA PROFISSIONAL SUPERVISIONADA III
+# Curso Técnico de Nível Médio em Programação de Jogos Digitais — Pré-Curso CAMPUS IA (190 HORAS NA CAMPUS IA)
+# MÓDULO: Módulo III | CARGA HORÁRIA CAMPUS IA: 10 HORAS
+# Referência Documental: Matriz Curricular CETAM (1.000h totais na matriz oficial; 60h neste componente como referência documental).
+
+--- Página 1: Secao 1: Ementa, Topicos e Competencias — JD-305: Prática Profissional Supervisionada III
+Projeto Técnico Integrador Final de Programação de Jogos Digitais: desenvolvimento e empacotamento de um jogo completo (2D/3D/Mobile/XR) com agentes de IA, HUD acessível, persistência, plano de QA e defesa técnica documentada. Referência oficial na matriz CETAM: 60h (padronizada em 10h no pré-curso CAMPUS IA).
+
+Referencia oficial do componente na Matriz Curricular CETAM: 60h (padronizada em 10h no pre-curso CAMPUS IA).
+
+Topicos estruturados:
+19.1 Planejamento e consolidacao do Projeto Integrador Final de Jogos Digitais (2D, 3D, Mobile ou XR)
+19.2 Integracao de agentes inteligentes (FSM/Behavior Tree/A*), fisica e HUD responsivo/acessivel
+19.3 Persistencia testada (saves/conquistas/ranking), audio polido e feedback ao jogador (game feel)
+19.4 Validacao final de QA, profiling de desempenho em build compilado e checklist de empacotamento
+19.5 Defesa tecnica final com demonstracao jogavel, GDD atualizado e documentacao de arquitetura
+
+Competencias esperadas:
+- Consolidar arquitetura completa de jogo digital com IA de NPCs, interface acessível e persistência
+- Executar validação final de desempenho, empacotamento multiplataforma e checklist de lançamento
+- Elaborar documentação técnica final, GDD atualizado e apresentação do projeto integrador
+
+--- Página 2: Secao 2: Explicacao Didatica, Exemplo Pratico e Aplicacoes Profissionais
+Explicacao didatica: A Pratica Profissional Supervisionada III sintetiza toda a trilha formativa do Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais. O estudante ou equipe entrega um build executavel completo e testado fora do editor, demonstrando ciclo fechado de jogo (Menu -> Tutorial/Onboarding -> Gameplay com desafio e IA -> Pausa -> Condicao de Fim/Vitoria -> Persistencia e Reinicio). Antes da apresentacao final, executa-se um checklist rigoroso no build empacotado: ausencia de excecoes em console, FPS estavel dentro do alvo da plataforma, controles testados e documentacao tecnica revisada.
+
+Aplicacoes profissionais:
+Lancamento de projetos autorais/indie, portfolio tecnico completo para vagas de Programador de Jogos Junior/Unity/Web e incubacao de projetos.
+
+--- Página 3: Secao 3: Atividades de Fixacao, Exercicios Praticos e Recursos Complementares
+Exercicios praticos:
+Exercicio 1: Preencher o Checklist Pre-Lancamento validando fluxo de cenas, salvamento apos fechar/reabrir e resolucoes alvo.
+Exercicio 2: Elaborar roteiro de demonstracao ao vivo de 5 minutos destacando arquitetura de codigo, comportamento da IA e metricas de FPS.
+Exercicio 3: Atualizar o GDD final comparando escopo planejado vs. entregue e registrando licoes aprendidas de QA.
+
+Materiais complementares e status de videoaula:
+Videoaula pendente de gravacao pelo estudio institucional (isAvailable: false). Utilize esta apostila e o Tutor IA para revisar sua entrega final.
+
+--- Página 4: Secao 4: Questionario de Avaliacao e Gabarito Comentado
+1. Na Prática Profissional Supervisionada III, qual conjunto demonstra prontidão técnica ao concluir o Pré-Curso de Programação de Jogos Digitais?
+  A) Build jogável e empacotado, agentes de IA integrados, UI responsiva/acessível, persistência testada, métricas de desempenho estáveis e documentação técnica final.
+  B) Apenas ideias verbais sem protótipo executável nem registro de testes.
+  C) Projeto sem controles funcionais e com erros críticos abertos na cena inicial.
+Gabarito: Alternativa A
+
+2. Antes de gerar o build final de entrega na Prática III, qual verificação de checklist é indispensável?
+  A) Desativar todas as cenas no gerenciador de build para diminuir o tamanho do arquivo.
+  B) Validar cenas incluídas no build, fluxo completo Menu → Gameplay → Pausa → Fim/Reinício, salvamento de dados, ausência de erros em console e desempenho alvo.
+  C) Remover qualquer tratamento de resolução e controles do usuário.
+Gabarito: Alternativa B
+
+3. Como a CAMPUS IA trata a aprovação e certificação do Curso Técnico de Nível Médio em Programação de Jogos Digitais?
+  A) O certificado é emitido automaticamente sem concluir os módulos nem responder às avaliações.
+  B) A nota de um módulo é compartilhada automaticamente entre outros cursos da plataforma.
+  C) A certificação independente do pré-curso (190h) é liberada pelo backend somente após aprovação com nota mínima 7,0 em todos os 19 componentes curriculares.
+Gabarito: Alternativa C
+
+Criterio de correcao e justificativa: A Prática III consolida desenvolvimento completo em engine, IA para NPCs, responsividade/acessibilidade, QA e empacotamento, seguindo as regras acadêmicas independentes da CAMPUS IA (nota >= 7,0 nos 19 componentes = 190h). (Nota minima 7,0 na plataforma CAMPUS IA).
+

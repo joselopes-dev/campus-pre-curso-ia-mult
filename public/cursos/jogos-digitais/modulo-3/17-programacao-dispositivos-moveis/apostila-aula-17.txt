@@ -1,0 +1,58 @@
+# JD-303 — PROGRAMAÇÃO PARA DISPOSITIVOS MÓVEIS (ANDROID/IOS)
+# Curso Técnico de Nível Médio em Programação de Jogos Digitais — Pré-Curso CAMPUS IA (190 HORAS NA CAMPUS IA)
+# MÓDULO: Módulo III | CARGA HORÁRIA CAMPUS IA: 10 HORAS
+# Referência Documental: Matriz Curricular CETAM (1.000h totais na matriz oficial; 80h neste componente como referência documental).
+
+--- Página 1: Secao 1: Ementa, Topicos e Competencias — JD-303: Programação para Dispositivos Móveis (Android/iOS)
+Particularidades do desenvolvimento mobile para jogos: entrada por toque e gestos, adaptação a múltiplos aspect ratios e notch, gerenciamento térmico e de bateria, otimização de build (APK/AAB/IPA) e diretrizes de publicação. Referência oficial na matriz CETAM: 80h (padronizada em 10h no pré-curso CAMPUS IA).
+
+Referencia oficial do componente na Matriz Curricular CETAM: 80h (padronizada em 10h no pre-curso CAMPUS IA).
+
+Topicos estruturados:
+17.1 Arquitetura mobile (Android/iOS): ciclos de pausa/foco do SO, resolucoes variadas, DPI e Safe Area (notches)
+17.2 Entradas por toque (Touch): toque simples, multi-touch, arraste (swipe), pinca e joysticks virtuais ergonomicos
+17.3 Gestao de bateria, controle termico (thermal throttling) e orcamento rigoroso de memoria/draw calls
+17.4 Otimizacao de assets moveis: compressao ASTC/ETC2, reducao de poligonos e audio comprimido (Vorbis/ADPCM)
+17.5 Empacotamento e distribuicao: assinatura digital, Android App Bundle (AAB), permissoes minimas e regras das lojas
+
+Competencias esperadas:
+- Projetar controles touch responsivos, joysticks virtuais e interfaces adaptáveis a diferentes telas
+- Otimizar texturas, memória e consumo energético para dispositivos Android e iOS
+- Preparar builds assinados, permissões mínimas e conformidade para publicação em lojas móveis
+
+--- Página 2: Secao 2: Explicacao Didatica, Exemplo Pratico e Aplicacoes Profissionais
+Explicacao didatica: Um smartphone nao tem ventilacao ativa nem energia ilimitada: se o jogo usar 100% da GPU sem controle, o aparelho aquece rapidamente e reduz o clock do processador (thermal throttling), derrubando o FPS pela metade. Por isso, jogos Android e iOS exigem compressao de texturas nativa da GPU (ASTC/ETC2), reducao de transparências sobrepostas (overdraw) e interface ancorada dentro da Safe Area para nao esconder botoes sob cameras frontais ou bordas arredondadas. Na publicacao Android, o Google Play exige pacote Android App Bundle (AAB) assinado com chave privada segura e apenas as permissoes estritamente necessarias.
+
+Aplicacoes profissionais:
+Desenvolvimento de jogos casuais e mid-core para Android/iOS, aplicativos interativos educacionais e portabilidade de jogos PC/Web para mobile.
+
+--- Página 3: Secao 3: Atividades de Fixacao, Exercicios Praticos e Recursos Complementares
+Exercicios praticos:
+Exercicio 1: Projetar o posicionamento ergonomico de controles touch (thumb zones) respeitando a Safe Area em modo paisagem.
+Exercicio 2: Identificar 3 causas de consumo excessivo de bateria em jogos mobile e propor mitigacoes tecnicas.
+Exercicio 3: Descrever o fluxo de geracao de build de producao Android (Keystore, AAB, teste em aparelho real de entrada).
+
+Materiais complementares e status de videoaula:
+Videoaula pendente de gravacao pelo estudio institucional (isAvailable: false). Utilize o checklist de otimizacao mobile e lojas na apostila.
+
+--- Página 4: Secao 4: Questionario de Avaliacao e Gabarito Comentado
+1. Ao projetar interfaces e controles para jogos em smartphones Android e iOS, qual cuidado garante compatibilidade com telas de proporções variadas e entalhes (notches)?
+  A) Configurar âncoras responsivas (Canvas Scaler), respeitar a Safe Area do dispositivo e posicionar botões confortavelmente na zona de alcance dos polegares.
+  B) Assumir que todos os smartphones possuem exatamente a proporção fixa 4:3 sem câmera frontal.
+  C) Exigir teclado físico USB e mouse para jogar no celular.
+Gabarito: Alternativa A
+
+2. Por que o controle de uso de CPU/GPU, draw calls e compressão de texturas (ASTC/ETC2) é ainda mais rigoroso em jogos mobile do que em desktops?
+  A) Porque dispositivos móveis não possuem memória RAM nem GPU.
+  B) Porque smartphones possuem energia limitada em bateria e sofrem thermal throttling (redução forçada de clock por aquecimento) quando sobrecarregados.
+  C) Porque lojas de aplicativos proíbem taxas de quadros acima de 10 FPS.
+Gabarito: Alternativa B
+
+3. Qual formato de pacote é atualmente exigido pelo Google Play para publicação de novos aplicativos e jogos Android?
+  A) Arquivo executável .EXE de Windows compactado em ZIP.
+  B) Apenas o código-fonte bruto em arquivos .cs sem compilação.
+  C) Android App Bundle (AAB) assinado digitalmente, permitindo entrega otimizada por arquitetura e densidade de tela.
+Gabarito: Alternativa C
+
+Criterio de correcao e justificativa: Safe Area e Canvas Scaler garantem adaptação multi-tela; compressão de textura e controle térmico evitam thermal throttling e drenagem de bateria; e AAB é o padrão de distribuição Android. (Nota minima 7,0 na plataforma CAMPUS IA).
+

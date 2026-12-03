@@ -1,0 +1,127 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 6 0 R 9 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1198 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([SLIDES JD-203: PROGRAMACAO PARA WEB \(HTML5, CSS, JAVASCRIPT\) - PAGINA 1]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(LAMINA 1 - APRESENTACAO E TOPICOS \(JD-203\)) '
+(Programacao para Web \(HTML5, CSS, JavaScript\)) '
+(Modulo: Modulo II | Carga Horaria Pre-Curso: 10h \(Ref. CETAM: 60h\)) '
+(10.1 HTML5 semantico e elemento <canvas> 2D: contexto grafico, desenhos) '
+(vetoriais e transformacoes de tela) '
+(10.2 CSS3 responsivo \(Flexbox, Grid, unidades relativas\) para menus e) '
+(overlays HUD sobre o Canvas) '
+(10.3 JavaScript moderno \(ES Modules, classes, manipulacao DOM, eventos de) '
+(teclado/ponteiro e Web Audio API\)) '
+(10.4 Loop de jogo Web com requestAnimationFrame, controle de visibilidade de) '
+(aba e calculo preciso de deltaTime) '
+(10.5 Persistencia local \(localStorage com cuidado\), Fetch API assincrona e) '
+(integracao segura com placar no servidor) '
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 8 0 R >> >> >>
+endobj
+7 0 obj
+<< /Length 1337 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([SLIDES JD-203: PROGRAMACAO PARA WEB \(HTML5, CSS, JAVASCRIPT\) - PAGINA 2]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(LAMINA 2 - EXEMPLO PRATICO E APLICACAO) '
+(Explicacao didatica: A Web permite distribuir jogos instantaneamente sem) '
+(instalacao previa. O elemento <canvas> oferece desenho rapido quadro a) '
+(quadro via ctx.clearRect, ctx.drawImage e transformacoes \(save/restore\),) '
+(enquanto HTML5 + CSS3 constroem menus e HUDs acessiveis e responsivos sobre) '
+(a viewport. Nunca use lacos infinitos bloqueantes ou setInterval impreciso:) '
+(utilize window.requestAnimationFrame\(loop\), que recebe o timestamp em) '
+(milissegundos sincronizado ao monitor. Exemplo pratico: calcular const dt =) '
+(Math.min\(\(now - lastTime\) / 1000, 0.05\) evita saltos gigantes de fisica se o) '
+(jogador trocar de aba e voltar depois de alguns segundos.) '
+(Mercado e Pratica: Desenvolvimento de jogos HTML5 multiplataforma,) '
+(advergames, jogos educativos em navegador, prototipos interativos e) '
+(interfaces Web.) '
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 10 0 R /Resources << /Font << /F1 11 0 R >> >> >>
+endobj
+10 0 obj
+<< /Length 1015 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([SLIDES JD-203: PROGRAMACAO PARA WEB \(HTML5, CSS, JAVASCRIPT\) - PAGINA 3]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(LAMINA 3 - EXERCICIOS E CRITERIOS DE APROVACAO) '
+(Exercicio 1: Criar pagina HTML5 com Canvas 800x450 responsivo e HUD em CSS) '
+(Flexbox exibindo vida e pontuacao no topo.) '
+(Exercicio 2: Escrever funcao loop\(timestamp\) com requestAnimationFrame) '
+(limitando deltaTime maximo a 0.05s ao alternar abas.) '
+(Exercicio 3: Implementar envio assincrono de pontuacao via fetch\(\) com) '
+(async/await e tratamento de erro amigavel caso o servidor esteja offline.) '
+(Avaliacao CAMPUS IA: Teste de Fixacao \(nota >= 7,0\) e Avaliacao Final de 10) '
+(questoes \(nota >= 7,0\).) '
+ET
+endstream
+endobj
+11 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000009 0000 n 
+0000000058 0000 n 
+0000000127 0000 n 
+0000000253 0000 n 
+0000001503 0000 n 
+0000001600 0000 n 
+0000001726 0000 n 
+0000003115 0000 n 
+0000003212 0000 n 
+0000003340 0000 n 
+0000004408 0000 n 
+trailer
+<< /Size 12 /Root 1 0 R >>
+startxref
+4506
+%%EOF

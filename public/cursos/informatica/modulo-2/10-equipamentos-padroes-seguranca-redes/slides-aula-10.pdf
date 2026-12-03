@@ -1,0 +1,121 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 6 0 R 9 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 993 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([SLIDES TI-203: EQUIPAMENTOS, PADROES E SEGURANCA DE REDES DE COMPUTADORES -) '
+(PAGINA 1]) '
+(Tecnico de Nivel Medio em Informatica   Pre-Curso CAMPUS IA \(200H NA CAMPUS) '
+(IA | MATRIZ OFICIAL 1.200H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL   PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Curricular Oficial: 1.200h \(400h/modulo\) | Pre-Curso CAMPUS IA:) '
+(200h \(20 x 10h\)) '
+(LAMINA 1   APRESENTACAO E TOPICOS \(TI-203\)) '
+(Equipamentos, Padroes e Seguranca de Redes de Computadores) '
+(Modulo: Modulo II | Carga Horaria Pre-Curso: 10h) '
+(1.1 Meios guiados e nao guiados: cabos UTP Cat5e/Cat6, fibra optica) '
+(\(monomodo/multimodo\) e Wi-Fi) '
+(1.2 Cabeamento estruturado \(TIA/EIA-568A/568B\), patch panels e racks de) '
+(telecomunicacoes) '
+(1.3 Ativos de rede: switches L2/L3, roteadores, access points e firewalls) '
+(1.4 Seguranca em redes locais: VLANs, controle de acesso MAC/802.1X,) '
+(WPA2/WPA3 e backups de configuracao) '
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 8 0 R >> >> >>
+endobj
+7 0 obj
+<< /Length 993 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([SLIDES TI-203: EQUIPAMENTOS, PADROES E SEGURANCA DE REDES DE COMPUTADORES -) '
+(PAGINA 2]) '
+(Tecnico de Nivel Medio em Informatica   Pre-Curso CAMPUS IA \(200H NA CAMPUS) '
+(IA | MATRIZ OFICIAL 1.200H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL   PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Curricular Oficial: 1.200h \(400h/modulo\) | Pre-Curso CAMPUS IA:) '
+(200h \(20 x 10h\)) '
+(LAMINA 2   EXEMPLO PRATICO E APLICACAO) '
+(Exemplo pratico de segmentacao e seguranca: em uma escola tecnica, separa-se) '
+(a rede em VLAN 10 \(Administracao/Secretaria\), VLAN 20 \(Laboratorios de) '
+(Informatica\) e VLAN 30 \(Wi-Fi Visitantes com WPA3 e isolamento de clientes\).) '
+(Regras no firewall bloqueiam o acesso da VLAN 30 aos servidores internos da) '
+(VLAN 10.) '
+(Mercado e Pratica: Instalacao e certificacao basica de pontos de rede,) '
+(organizacao de racks, configuracao segura de roteadores/APs e mitigacao de) '
+(acessos nao autorizados.) '
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 10 0 R /Resources << /Font << /F1 11 0 R >> >> >>
+endobj
+10 0 obj
+<< /Length 821 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([SLIDES TI-203: EQUIPAMENTOS, PADROES E SEGURANCA DE REDES DE COMPUTADORES -) '
+(PAGINA 3]) '
+(Tecnico de Nivel Medio em Informatica   Pre-Curso CAMPUS IA \(200H NA CAMPUS) '
+(IA | MATRIZ OFICIAL 1.200H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL   PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Curricular Oficial: 1.200h \(400h/modulo\) | Pre-Curso CAMPUS IA:) '
+(200h \(20 x 10h\)) '
+(LAMINA 3   EXERCICIOS E CRITERIOS DE APROVACAO) '
+(Exercicio 1: Compare a pinagem dos padroes T568A e T568B e indique quando) '
+(usar cabo direto.) '
+(Exercicio 2: Proponha uma segmentacao em 3 VLANs para uma empresa de pequeno) '
+(porte justificando as regras de firewall.) '
+(Avaliacao CAMPUS IA: Teste de Fixacao \(nota >= 7,0\) e Avaliacao Final de 10) '
+(questoes \(nota >= 7,0\).) '
+ET
+endstream
+endobj
+11 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000009 0000 n 
+0000000058 0000 n 
+0000000127 0000 n 
+0000000253 0000 n 
+0000001297 0000 n 
+0000001394 0000 n 
+0000001520 0000 n 
+0000002564 0000 n 
+0000002661 0000 n 
+0000002789 0000 n 
+0000003662 0000 n 
+trailer
+<< /Size 12 /Root 1 0 R >>
+startxref
+3760
+%%EOF

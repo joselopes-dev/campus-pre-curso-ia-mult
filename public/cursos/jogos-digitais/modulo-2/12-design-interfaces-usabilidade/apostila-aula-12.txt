@@ -1,0 +1,58 @@
+# JD-205 — DESIGN DE INTERFACES E USABILIDADE
+# Curso Técnico de Nível Médio em Programação de Jogos Digitais — Pré-Curso CAMPUS IA (190 HORAS NA CAMPUS IA)
+# MÓDULO: Módulo II | CARGA HORÁRIA CAMPUS IA: 10 HORAS
+# Referência Documental: Matriz Curricular CETAM (1.000h totais na matriz oficial; 60h neste componente como referência documental).
+
+--- Página 1: Secao 1: Ementa, Topicos e Competencias — JD-205: Design de Interfaces e Usabilidade
+Princípios de UI/UX e heurísticas de usabilidade aplicadas a jogos, interfaces diegéticas vs. não diegéticas, projeto de HUD claro, feedback sensorial (game feel/juice), acessibilidade visual/motora e navegação multi-resolução. Referência oficial na matriz CETAM: 60h (padronizada em 10h no pré-curso CAMPUS IA).
+
+Referencia oficial do componente na Matriz Curricular CETAM: 60h (padronizada em 10h no pre-curso CAMPUS IA).
+
+Topicos estruturados:
+12.1 Heuristicas de usabilidade e arquitetura da informacao aplicadas a menus, configuracoes e onboarding
+12.2 Interfaces diegeticas, espaciais, meta e nao diegeticas: quando usar cada abordagem no HUD
+12.3 Game Feel (Juice) equilibrado: feedback visual, sonoro e tatil sem poluir a leitura da acao
+12.4 Acessibilidade em jogos: contraste, tamanho de fonte, legendas, modo daltonico e remapeamento de controles
+12.5 Design responsivo para multiplas resolucoes e proporcoes (16:9, ultrawide, portrait mobile)
+
+Competencias esperadas:
+- Projetar HUDs, menus e fluxos de onboarding intuitivos com baixa carga cognitiva
+- Incorporar recursos de acessibilidade em jogos (legendas, alto contraste, remapeamento de controles)
+- Avaliar usabilidade com testes de observação de jogadores e ajustes iterativos de feedback
+
+--- Página 2: Secao 2: Explicacao Didatica, Exemplo Pratico e Aplicacoes Profissionais
+Explicacao didatica: Uma interface excelente e aquela que comunica o estado critico (vida, municao, objetivo, cooldown) em fracoes de segundo sem desviar os olhos do centro da acao. Enquanto a interface nao diegetica fica na camada da tela (como minimapa no canto), a interface diegetica integra a informacao ao proprio mundo (como um visor luminoso nas costas da armadura do personagem). Para acessibilidade real, nunca comunique perigo ou raridade apenas pela cor: combine cor + icone/forma + som/texto, permita ajustar tamanho de legendas e remapeamento de teclas, garantindo inclusao a mais jogadores.
+
+Aplicacoes profissionais:
+Design de UI/UX para jogos, prototipagem de menus e HUDs, consultoria de acessibilidade (Game Accessibility Guidelines) e testes de usabilidade.
+
+--- Página 3: Secao 3: Atividades de Fixacao, Exercicios Praticos e Recursos Complementares
+Exercicios praticos:
+Exercicio 1: Classificar 5 elementos de UI de jogos conhecidos entre diegetico, nao diegetico, espacial e meta.
+Exercicio 2: Auditar um HUD hipotetico identificando excesso de carga cognitiva e propor layout enxuto com hierarquia visual clara.
+Exercicio 3: Especificar checklist de 6 requisitos praticos de acessibilidade (visual, auditiva e motora) para um jogo 2D de acao.
+
+Materiais complementares e status de videoaula:
+Videoaula pendente de gravacao pelo estudio institucional (isAvailable: false). Consulte os modelos de HUD e acessibilidade nos slides.
+
+--- Página 4: Secao 4: Questionario de Avaliacao e Gabarito Comentado
+1. Qual é a diferença entre uma interface diegética e uma interface não diegética em um jogo digital?
+  A) Interfaces diegéticas não exibem nenhuma informação útil ao jogador.
+  B) A interface diegética existe dentro do mundo do jogo e é visível aos personagens (ex.: visor do capacete), enquanto a não diegética fica sobreposta na tela apenas para o jogador.
+  C) Interfaces não diegéticas são proibidas em jogos 2D.
+Gabarito: Alternativa B
+
+2. Quais recursos tornam o design de interface e feedback de um jogo verdadeiramente acessível a mais jogadores?
+  A) Alto contraste configurável, legendas legíveis para áudio/diálogos, indicadores visuais além da cor (para daltonismo) e remapeamento de controles.
+  B) Remover opções de volume e obrigar o uso de fontes minúsculas sem contraste.
+  C) Comunicar alertas críticos exclusivamente por diferenciação sutil entre verde e vermelho.
+Gabarito: Alternativa A
+
+3. Por que o excesso de elementos simultâneos no HUD prejudica a usabilidade durante partidas intensas?
+  A) Reduz a necessidade de testes de usabilidade com usuários reais.
+  B) Garante que jogadores iniciantes memorizem todas as mecânicas no primeiro segundo.
+  C) Aumenta a carga cognitiva, obstrui o campo de visão útil e dificulta a tomada rápida de decisão.
+Gabarito: Alternativa C
+
+Criterio de correcao e justificativa: Interfaces diegéticas integram informação à narrativa espacial; acessibilidade exige redundância visual/textual e personalização; e HUDs enxutos preservam atenção e clareza. (Nota minima 7,0 na plataforma CAMPUS IA).
+

@@ -1,0 +1,60 @@
+# TI-205 — SERVIÇOS EM REDES
+# Técnico de Nível Médio em Informática — Pré-Curso CAMPUS IA (200 HORAS NA CAMPUS IA)
+# MÓDULO: Módulo II | CARGA HORÁRIA CAMPUS IA: 10 HORAS
+# REFERÊNCIA CURRICULAR OFICIAL: Matriz de 1.200 horas totais (400h por módulo), preservada apenas como referência curricular.
+
+--- Página 1: Secao 1: Ementa, Topicos e Subtopicos — TI-205: Serviços em Redes
+Configuração e funcionamento de serviços essenciais: DHCP, DNS, HTTP/HTTPS, SSH, FTP/SFTP, compartilhamento de arquivos (SMB/NFS), serviço de diretório e controle de logs em servidores Linux/Windows.
+
+Topicos estruturados:
+1.1 Protocolo DHCP: fluxo DORA (Discover, Offer, Request, Acknowledge) e reservas por MAC
+1.2 Sistema DNS: hierarquia de nomes, registros A, AAAA, CNAME, MX e TXT
+1.3 Acesso remoto seguro via SSH (chaves assimétricas) e transferência SFTP
+1.4 Servidores Web HTTP/HTTPS, compartilhamento SMB/NFS e inspeção de logs de serviços
+
+Competencias esperadas:
+- Configurar e testar serviços fundamentais de rede como DHCP (concessão IP) e DNS (resolução de nomes)
+- Administrar acesso remoto seguro via SSH e publicação básica de serviços web HTTP/HTTPS
+- Inspecionar registros de logs e verificar disponibilidade e portas de serviços em rede
+
+--- Página 2: Secao 2: Explicacao Didatica, Exemplo Pratico e Aplicacoes Profissionais
+Exemplo prático de verificação de serviços em Linux:
+```bash
+dig +short campus.ia.br A
+ss -tulpn | grep -E ":(22|53|80|443)"
+ssh-keygen -t ed25519 -C "tecnico@lab.local"
+```
+O comando `dig` testa a resolução DNS, `ss -tulpn` confirma serviços escutando em portas TCP/UDP e `ssh-keygen` cria chaves seguras substituindo senhas fracas.
+
+Aplicacoes profissionais:
+Administração de servidores de rede local, manutenção de serviços DHCP/DNS, publicação de aplicações web e monitoramento de disponibilidade.
+
+--- Página 3: Secao 3: Atividades de Fixacao, Exercicios Praticos e Recursos Complementares
+Exercicios praticos:
+Exercício 1: Descreva as 4 etapas DORA da concessão de endereço IP via DHCP.
+Exercício 2: Explique a diferença entre os registros DNS tipo A, CNAME e MX em um domínio institucional.
+
+Materiais complementares e status de videoaula:
+Leitura complementar: Documentação BIND9, OpenSSH, Nginx e Samba. Videoaula expositiva institucional: pendente de gravação pelo estúdio.
+
+--- Página 4: Secao 4: Questionario de Avaliacao e Gabarito Comentado
+1. Qual serviço de rede é responsável por atribuir automaticamente endereço IP, máscara, gateway padrão e servidores DNS aos dispositivos clientes?
+  A) DHCP (Dynamic Host Configuration Protocol).
+  B) SMTP (Simple Mail Transfer Protocol).
+  C) FTP (File Transfer Protocol).
+Gabarito: Alternativa A
+
+2. Para que serve o serviço DNS (Domain Name System)?
+  A) Criptografar discos rígidos localmente.
+  B) Traduzir nomes de domínio legíveis (ex.: campus.ia.br) em endereços IP (A/AAAA) e registros de serviço.
+  C) Substituir cabos de fibra óptica.
+Gabarito: Alternativa B
+
+3. Por que o protocolo SSH (porta 22) deve substituir o antigo Telnet (porta 23) na administração remota de servidores?
+  A) Porque o SSH criptografa toda a sessão e autenticação, enquanto o Telnet trafega credenciais em texto claro.
+  B) Porque o Telnet só funciona em placas de som.
+  C) Porque o SSH não exige usuário ou chave.
+Gabarito: Alternativa A
+
+Criterio de correcao e justificativa: DHCP automatiza configurações IP, DNS resolve nomes em IPs e SSH protege o acesso administrativo remoto com criptografia forte. (Nota minima 7,0 na plataforma CAMPUS IA).
+

@@ -1,0 +1,180 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 6 0 R 9 0 R 12 0 R] /Count 4 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1382 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([TI-205: SERVICOS EM REDES - PAGINA 1]) '
+(Tecnico de Nivel Medio em Informatica   Pre-Curso CAMPUS IA \(200H NA CAMPUS) '
+(IA | MATRIZ OFICIAL 1.200H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL   PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Curricular Oficial: 1.200h \(400h/modulo\) | Pre-Curso CAMPUS IA:) '
+(200h \(20 x 10h\)) '
+(Secao 1: Ementa, Topicos e Subtopicos   TI-205: Servicos em Redes) '
+(Configuracao e funcionamento de servicos essenciais: DHCP, DNS, HTTP/HTTPS,) '
+(SSH, FTP/SFTP, compartilhamento de arquivos \(SMB/NFS\), servico de diretorio) '
+(e controle de logs em servidores Linux/Windows.) '
+(Topicos estruturados:) '
+(1.1 Protocolo DHCP: fluxo DORA \(Discover, Offer, Request, Acknowledge\) e) '
+(reservas por MAC) '
+(1.2 Sistema DNS: hierarquia de nomes, registros A, AAAA, CNAME, MX e TXT) '
+(1.3 Acesso remoto seguro via SSH \(chaves assimetricas\) e transferencia SFTP) '
+(1.4 Servidores Web HTTP/HTTPS, compartilhamento SMB/NFS e inspecao de logs) '
+(de servicos) '
+(Competencias esperadas:) '
+(- Configurar e testar servicos fundamentais de rede como DHCP \(concessao IP\)) '
+(e DNS \(resolucao de nomes\)) '
+(- Administrar acesso remoto seguro via SSH e publicacao basica de servicos) '
+(web HTTP/HTTPS) '
+(- Inspecionar registros de logs e verificar disponibilidade e portas de) '
+(servicos em rede) '
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 8 0 R >> >> >>
+endobj
+7 0 obj
+<< /Length 1007 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([TI-205: SERVICOS EM REDES - PAGINA 2]) '
+(Tecnico de Nivel Medio em Informatica   Pre-Curso CAMPUS IA \(200H NA CAMPUS) '
+(IA | MATRIZ OFICIAL 1.200H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL   PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Curricular Oficial: 1.200h \(400h/modulo\) | Pre-Curso CAMPUS IA:) '
+(200h \(20 x 10h\)) '
+(Secao 2: Explicacao Didatica, Exemplo Pratico e Aplicacoes Profissionais) '
+(Exemplo pratico de verificacao de servicos em Linux:) '
+(```bash) '
+(dig +short campus.ia.br A) '
+(ss -tulpn | grep -E ":\(22|53|80|443\)") '
+(ssh-keygen -t ed25519 -C "tecnico@lab.local") '
+(```) '
+(O comando `dig` testa a resolucao DNS, `ss -tulpn` confirma servicos) '
+(escutando em portas TCP/UDP e `ssh-keygen` cria chaves seguras substituindo) '
+(senhas fracas.) '
+(Aplicacoes profissionais:) '
+(Administracao de servidores de rede local, manutencao de servicos DHCP/DNS,) '
+(publicacao de aplicacoes web e monitoramento de disponibilidade.) '
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 10 0 R /Resources << /Font << /F1 11 0 R >> >> >>
+endobj
+10 0 obj
+<< /Length 881 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([TI-205: SERVICOS EM REDES - PAGINA 3]) '
+(Tecnico de Nivel Medio em Informatica   Pre-Curso CAMPUS IA \(200H NA CAMPUS) '
+(IA | MATRIZ OFICIAL 1.200H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL   PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Curricular Oficial: 1.200h \(400h/modulo\) | Pre-Curso CAMPUS IA:) '
+(200h \(20 x 10h\)) '
+(Secao 3: Atividades de Fixacao, Exercicios Praticos e Recursos) '
+(Complementares) '
+(Exercicios praticos:) '
+(Exercicio 1: Descreva as 4 etapas DORA da concessao de endereco IP via DHCP.) '
+(Exercicio 2: Explique a diferenca entre os registros DNS tipo A, CNAME e MX) '
+(em um dominio institucional.) '
+(Materiais complementares e status de videoaula:) '
+(Leitura complementar: Documentacao BIND9, OpenSSH, Nginx e Samba. Videoaula) '
+(expositiva institucional: pendente de gravacao pelo estudio.) '
+ET
+endstream
+endobj
+11 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 13 0 R /Resources << /Font << /F1 14 0 R >> >> >>
+endobj
+13 0 obj
+<< /Length 1670 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([TI-205: SERVICOS EM REDES - PAGINA 4]) '
+(Tecnico de Nivel Medio em Informatica   Pre-Curso CAMPUS IA \(200H NA CAMPUS) '
+(IA | MATRIZ OFICIAL 1.200H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL   PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Curricular Oficial: 1.200h \(400h/modulo\) | Pre-Curso CAMPUS IA:) '
+(200h \(20 x 10h\)) '
+(Secao 4: Questionario de Avaliacao e Gabarito Comentado) '
+(1. Qual servico de rede e responsavel por atribuir automaticamente endereco) '
+(IP, mascara, gateway padrao e servidores DNS aos dispositivos clientes?) '
+(A\) DHCP \(Dynamic Host Configuration Protocol\).) '
+(B\) SMTP \(Simple Mail Transfer Protocol\).) '
+(C\) FTP \(File Transfer Protocol\).) '
+(Gabarito: Alternativa A) '
+(2. Para que serve o servico DNS \(Domain Name System\)?) '
+(A\) Criptografar discos rigidos localmente.) '
+(B\) Traduzir nomes de dominio legiveis \(ex.: campus.ia.br\) em enderecos IP) '
+(\(A/AAAA\) e registros de servico.) '
+(C\) Substituir cabos de fibra optica.) '
+(Gabarito: Alternativa B) '
+(3. Por que o protocolo SSH \(porta 22\) deve substituir o antigo Telnet \(porta) '
+(23\) na administracao remota de servidores?) '
+(A\) Porque o SSH criptografa toda a sessao e autenticacao, enquanto o Telnet) '
+(trafega credenciais em texto claro.) '
+(B\) Porque o Telnet so funciona em placas de som.) '
+(C\) Porque o SSH nao exige usuario ou chave.) '
+(Gabarito: Alternativa A) '
+(Criterio de correcao e justificativa: DHCP automatiza configuracoes IP, DNS) '
+(resolve nomes em IPs e SSH protege o acesso administrativo remoto com) '
+(criptografia forte. \(Nota minima 7,0 na plataforma CAMPUS IA\).) '
+ET
+endstream
+endobj
+14 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 15
+0000000000 65535 f 
+0000000009 0000 n 
+0000000058 0000 n 
+0000000134 0000 n 
+0000000260 0000 n 
+0000001694 0000 n 
+0000001791 0000 n 
+0000001917 0000 n 
+0000002976 0000 n 
+0000003073 0000 n 
+0000003201 0000 n 
+0000004134 0000 n 
+0000004232 0000 n 
+0000004361 0000 n 
+0000006084 0000 n 
+trailer
+<< /Size 15 /Root 1 0 R >>
+startxref
+6182
+%%EOF

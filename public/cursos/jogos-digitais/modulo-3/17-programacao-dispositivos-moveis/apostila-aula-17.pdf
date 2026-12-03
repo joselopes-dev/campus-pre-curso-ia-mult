@@ -1,0 +1,199 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 6 0 R 9 0 R 12 0 R] /Count 4 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1978 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([JD-303: PROGRAMACAO PARA DISPOSITIVOS MOVEIS \(ANDROID/IOS\) - PAGINA 1]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(Secao 1: Ementa, Topicos e Competencias - JD-303: Programacao para) '
+(Dispositivos Moveis \(Android/iOS\)) '
+(Particularidades do desenvolvimento mobile para jogos: entrada por toque e) '
+(gestos, adaptacao a multiplos aspect ratios e notch, gerenciamento termico e) '
+(de bateria, otimizacao de build \(APK/AAB/IPA\) e diretrizes de publicacao.) '
+(Referencia oficial na matriz CETAM: 80h \(padronizada em 10h no pre-curso) '
+(CAMPUS IA\).) '
+(Referencia oficial do componente na Matriz Curricular CETAM: 80h) '
+(\(padronizada em 10h no pre-curso CAMPUS IA\).) '
+(Topicos estruturados:) '
+(17.1 Arquitetura mobile \(Android/iOS\): ciclos de pausa/foco do SO,) '
+(resolucoes variadas, DPI e Safe Area \(notches\)) '
+(17.2 Entradas por toque \(Touch\): toque simples, multi-touch, arraste) '
+(\(swipe\), pinca e joysticks virtuais ergonomicos) '
+(17.3 Gestao de bateria, controle termico \(thermal throttling\) e orcamento) '
+(rigoroso de memoria/draw calls) '
+(17.4 Otimizacao de assets moveis: compressao ASTC/ETC2, reducao de poligonos) '
+(e audio comprimido \(Vorbis/ADPCM\)) '
+(17.5 Empacotamento e distribuicao: assinatura digital, Android App Bundle) '
+(\(AAB\), permissoes minimas e regras das lojas) '
+(Competencias esperadas:) '
+(- Projetar controles touch responsivos, joysticks virtuais e interfaces) '
+(adaptaveis a diferentes telas) '
+(- Otimizar texturas, memoria e consumo energetico para dispositivos Android) '
+(e iOS) '
+(- Preparar builds assinados, permissoes minimas e conformidade para) '
+(publicacao em lojas moveis) '
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 8 0 R >> >> >>
+endobj
+7 0 obj
+<< /Length 1380 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([JD-303: PROGRAMACAO PARA DISPOSITIVOS MOVEIS \(ANDROID/IOS\) - PAGINA 2]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(Secao 2: Explicacao Didatica, Exemplo Pratico e Aplicacoes Profissionais) '
+(Explicacao didatica: Um smartphone nao tem ventilacao ativa nem energia) '
+(ilimitada: se o jogo usar 100% da GPU sem controle, o aparelho aquece) '
+(rapidamente e reduz o clock do processador \(thermal throttling\), derrubando) '
+(o FPS pela metade. Por isso, jogos Android e iOS exigem compressao de) '
+(texturas nativa da GPU \(ASTC/ETC2\), reducao de transparencias sobrepostas) '
+(\(overdraw\) e interface ancorada dentro da Safe Area para nao esconder botoes) '
+(sob cameras frontais ou bordas arredondadas. Na publicacao Android, o Google) '
+(Play exige pacote Android App Bundle \(AAB\) assinado com chave privada segura) '
+(e apenas as permissoes estritamente necessarias.) '
+(Aplicacoes profissionais:) '
+(Desenvolvimento de jogos casuais e mid-core para Android/iOS, aplicativos) '
+(interativos educacionais e portabilidade de jogos PC/Web para mobile.) '
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 10 0 R /Resources << /Font << /F1 11 0 R >> >> >>
+endobj
+10 0 obj
+<< /Length 1138 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([JD-303: PROGRAMACAO PARA DISPOSITIVOS MOVEIS \(ANDROID/IOS\) - PAGINA 3]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(Secao 3: Atividades de Fixacao, Exercicios Praticos e Recursos) '
+(Complementares) '
+(Exercicios praticos:) '
+(Exercicio 1: Projetar o posicionamento ergonomico de controles touch \(thumb) '
+(zones\) respeitando a Safe Area em modo paisagem.) '
+(Exercicio 2: Identificar 3 causas de consumo excessivo de bateria em jogos) '
+(mobile e propor mitigacoes tecnicas.) '
+(Exercicio 3: Descrever o fluxo de geracao de build de producao Android) '
+(\(Keystore, AAB, teste em aparelho real de entrada\).) '
+(Materiais complementares e status de videoaula:) '
+(Videoaula pendente de gravacao pelo estudio institucional \(isAvailable:) '
+(false\). Utilize o checklist de otimizacao mobile e lojas na apostila.) '
+ET
+endstream
+endobj
+11 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 13 0 R /Resources << /Font << /F1 14 0 R >> >> >>
+endobj
+13 0 obj
+<< /Length 2251 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([JD-303: PROGRAMACAO PARA DISPOSITIVOS MOVEIS \(ANDROID/IOS\) - PAGINA 4]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(Secao 4: Questionario de Avaliacao e Gabarito Comentado) '
+(1. Ao projetar interfaces e controles para jogos em smartphones Android e) '
+(iOS, qual cuidado garante compatibilidade com telas de proporcoes variadas e) '
+(entalhes \(notches\)?) '
+(A\) Configurar ancoras responsivas \(Canvas Scaler\), respeitar a Safe Area do) '
+(dispositivo e posicionar botoes confortavelmente na zona de alcance dos) '
+(polegares.) '
+(B\) Assumir que todos os smartphones possuem exatamente a proporcao fixa 4:3) '
+(sem camera frontal.) '
+(C\) Exigir teclado fisico USB e mouse para jogar no celular.) '
+(Gabarito: Alternativa A) '
+(2. Por que o controle de uso de CPU/GPU, draw calls e compressao de texturas) '
+(\(ASTC/ETC2\) e ainda mais rigoroso em jogos mobile do que em desktops?) '
+(A\) Porque dispositivos moveis nao possuem memoria RAM nem GPU.) '
+(B\) Porque smartphones possuem energia limitada em bateria e sofrem thermal) '
+(throttling \(reducao forcada de clock por aquecimento\) quando) '
+(sobrecarregados.) '
+(C\) Porque lojas de aplicativos proibem taxas de quadros acima de 10 FPS.) '
+(Gabarito: Alternativa B) '
+(3. Qual formato de pacote e atualmente exigido pelo Google Play para) '
+(publicacao de novos aplicativos e jogos Android?) '
+(A\) Arquivo executavel .EXE de Windows compactado em ZIP.) '
+(B\) Apenas o codigo-fonte bruto em arquivos .cs sem compilacao.) '
+(C\) Android App Bundle \(AAB\) assinado digitalmente, permitindo entrega) '
+(otimizada por arquitetura e densidade de tela.) '
+(Gabarito: Alternativa C) '
+(Criterio de correcao e justificativa: Safe Area e Canvas Scaler garantem) '
+(adaptacao multi-tela; compressao de textura e controle termico evitam) '
+(thermal throttling e drenagem de bateria; e AAB e o padrao de distribuicao) '
+(Android. \(Nota minima 7,0 na plataforma CAMPUS IA\).) '
+ET
+endstream
+endobj
+14 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 15
+0000000000 65535 f 
+0000000009 0000 n 
+0000000058 0000 n 
+0000000134 0000 n 
+0000000260 0000 n 
+0000002290 0000 n 
+0000002387 0000 n 
+0000002513 0000 n 
+0000003945 0000 n 
+0000004042 0000 n 
+0000004170 0000 n 
+0000005361 0000 n 
+0000005459 0000 n 
+0000005588 0000 n 
+0000007892 0000 n 
+trailer
+<< /Size 15 /Root 1 0 R >>
+startxref
+7990
+%%EOF

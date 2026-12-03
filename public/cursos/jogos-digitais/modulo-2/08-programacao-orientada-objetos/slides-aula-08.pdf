@@ -1,0 +1,127 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 6 0 R 9 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1087 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([SLIDES JD-201: PROGRAMACAO ORIENTADA A OBJETOS - PAGINA 1]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(LAMINA 1 - APRESENTACAO E TOPICOS \(JD-201\)) '
+(Programacao Orientada a Objetos) '
+(Modulo: Modulo II | Carga Horaria Pre-Curso: 10h \(Ref. CETAM: 60h\)) '
+(8.1 Classes, objetos, construtores, encapsulamento e invariantes de estado) '
+(\(vida, energia, inventario\)) '
+(8.2 Heranca, polimorfismo, classes abstratas e interfaces \(ex.: IDamageable,) '
+(IInteractable\)) '
+(8.3 Composicao sobre heranca: arquitetura baseada em componentes) '
+(reutilizaveis) '
+(8.4 Padroes de projeto em jogos: Observer \(eventos\), State \(estados de) '
+(personagem\) e Factory) '
+(8.5 Principios SOLID aplicados para reduzir acoplamento entre logica de) '
+(gameplay e interface) '
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 8 0 R >> >> >>
+endobj
+7 0 obj
+<< /Length 1329 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([SLIDES JD-201: PROGRAMACAO ORIENTADA A OBJETOS - PAGINA 2]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(LAMINA 2 - EXEMPLO PRATICO E APLICACAO) '
+(Explicacao didatica: Em jogos com dezenas de inimigos, itens e obstaculos) '
+(destrutiveis, herancas profundas rapidamente criam classes rigidas e) '
+(dificeis de manter. Ao usar interfaces como IDamageable) '
+(\(ReceberDano\(quantidade\)\) e composicao \(acoplar um componente BarraDeVida a) '
+(caixas, chefes ou portas\), um mesmo projetil aplica dano a qualquer entidade) '
+(sem saber sua classe concreta. Exemplo pratico com Observer: quando o) '
+(componente Saude perde pontos de vida, ele dispara o evento) '
+(OnHealthChanged\(atual, maximo\); o HUD atualiza a barra e o sistema de audio) '
+(toca o som de impacto sem que o personagem precise importar classes de UI.) '
+(Mercado e Pratica: Engenharia de software em motores modernos \(Unity C#,) '
+(Godot C#/GDScript, Unreal C++\), desenvolvimento de sistemas escalaveis de) '
+(RPG, combate e inventario.) '
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 10 0 R /Resources << /Font << /F1 11 0 R >> >> >>
+endobj
+10 0 obj
+<< /Length 981 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([SLIDES JD-201: PROGRAMACAO ORIENTADA A OBJETOS - PAGINA 3]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(LAMINA 3 - EXERCICIOS E CRITERIOS DE APROVACAO) '
+(Exercicio 1: Modelar uma interface IInteractable com metodo) '
+(Interagir\(Jogador\) e criar 3 implementacoes: Bau, Porta e NPC.) '
+(Exercicio 2: Refatorar uma classe monolitica "Jogador" separando) '
+(responsabilidades em Movimento, Saude e Inventario.) '
+(Exercicio 3: Implementar o padrao State para alternar um personagem entre os) '
+(estados Idle, Correndo e Pulando sem if/else gigante.) '
+(Avaliacao CAMPUS IA: Teste de Fixacao \(nota >= 7,0\) e Avaliacao Final de 10) '
+(questoes \(nota >= 7,0\).) '
+ET
+endstream
+endobj
+11 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000009 0000 n 
+0000000058 0000 n 
+0000000127 0000 n 
+0000000253 0000 n 
+0000001392 0000 n 
+0000001489 0000 n 
+0000001615 0000 n 
+0000002996 0000 n 
+0000003093 0000 n 
+0000003221 0000 n 
+0000004254 0000 n 
+trailer
+<< /Size 12 /Root 1 0 R >>
+startxref
+4352
+%%EOF

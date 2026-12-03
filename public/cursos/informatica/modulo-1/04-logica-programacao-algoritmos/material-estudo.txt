@@ -1,0 +1,66 @@
+# TI-104 — LÓGICA DE PROGRAMAÇÃO E ALGORITMOS
+# Técnico de Nível Médio em Informática — Pré-Curso CAMPUS IA (200 HORAS NA CAMPUS IA)
+# MÓDULO: Módulo I | CARGA HORÁRIA CAMPUS IA: 10 HORAS
+# REFERÊNCIA CURRICULAR OFICIAL: Matriz de 1.200 horas totais (400h por módulo), preservada apenas como referência curricular.
+
+--- Página 1: Secao 1: Ementa, Topicos e Subtopicos — TI-104: Lógica de Programação e Algoritmos
+Pensamento computacional, fluxogramas e pseudocódigo, variáveis, operadores lógicos e relacionais, estruturas condicionais e de repetição, vetores, matrizes, funções e depuração passo a passo.
+
+Topicos estruturados:
+1.1 Decomposição de problemas, fluxogramas, pseudocódigo e teste de mesa
+1.2 Variáveis, tipos primitivos e operadores aritméticos, relacionais e lógicos
+1.3 Estruturas de decisão (se-então-senão) e laços de repetição (para, enquanto, repita)
+1.4 Vetores, matrizes, funções e passagem de parâmetros
+
+Competencias esperadas:
+- Construir algoritmos estruturados utilizando entrada, processamento e saída com teste de mesa
+- Aplicar desvios condicionais, laços de repetição, vetores e matrizes na resolução de problemas
+- Modularizar soluções em sub-rotinas e funções reutilizáveis com clareza lógica
+
+--- Página 2: Secao 2: Explicacao Didatica, Exemplo Pratico e Aplicacoes Profissionais
+Exemplo em pseudocódigo com teste de mesa:
+```text
+ALGORITMO CalculaMedia
+  soma <- 0
+  PARA i DE 1 ATE 3 FACA
+    LEIA nota
+    soma <- soma + nota
+  FIMPARA
+  media <- soma / 3
+  SE (media >= 7.0) ENTAO ESCREVA("Aprovado") SENAO ESCREVA("Revisao") FIMSE
+FIMALGORITMO
+```
+Com notas 8.0, 6.0 e 7.0 -> soma=21.0, media=7.0 -> saída: "Aprovado".
+
+Aplicacoes profissionais:
+Base indispensável para qualquer linguagem de programação, automação de scripts administrativos, validação de regras de negócio e resolução algorítmica.
+
+--- Página 3: Secao 3: Atividades de Fixacao, Exercicios Praticos e Recursos Complementares
+Exercicios praticos:
+Exercício 1: Elabore o pseudocódigo e o teste de mesa para encontrar o maior número em um vetor de 5 posições.
+Exercício 2: Crie um algoritmo que valide faixa etária e exiba categoria utilizando desvios encadeados.
+
+Materiais complementares e status de videoaula:
+Leitura complementar: Forbellone & Eberspacher (Lógica de Programação) e prática visual em Portugol Studio. Videoaula expositiva institucional: pendente de gravação pelo estúdio.
+
+--- Página 4: Secao 4: Questionario de Avaliacao e Gabarito Comentado
+1. Em lógica de programação, qual é a utilidade do "teste de mesa" antes ou durante a codificação?
+  A) Medir a temperatura do processador durante a compilação.
+  B) Simular manualmente a execução linha a linha, acompanhando a evolução das variáveis para validar a lógica.
+  C) Substituir o uso de estruturas condicionais por comentários.
+Gabarito: Alternativa B
+
+2. Se uma condição lógica exige que a nota seja >= 7.0 E a frequência >= 75%, qual operador lógico booleano deve conectar as duas expressões?
+  A) OU (OR)
+  B) E (AND)
+  C) NÃO (NOT)
+Gabarito: Alternativa B
+
+3. Quando um algoritmo precisa executar um bloco de instruções um número conhecido de vezes (por exemplo, ler 10 notas), qual estrutura é mais indicada?
+  A) Laço contado (Para / for).
+  B) Apenas desvio simples (Se / if) sem repetição.
+  C) Declaração de 10 programas separados.
+Gabarito: Alternativa A
+
+Criterio de correcao e justificativa: O teste de mesa valida a lógica passo a passo, o operador AND exige cumprimento simultâneo de todas as condições e o laço contado (for) é ideal para repetições definidas. (Nota minima 7,0 na plataforma CAMPUS IA).
+

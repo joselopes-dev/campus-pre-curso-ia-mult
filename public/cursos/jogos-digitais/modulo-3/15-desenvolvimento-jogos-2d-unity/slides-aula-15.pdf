@@ -1,0 +1,127 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 6 0 R 9 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1128 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([SLIDES JD-301: DESENVOLVIMENTO DE JOGOS 2D COM UNITY - PAGINA 1]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(LAMINA 1 - APRESENTACAO E TOPICOS \(JD-301\)) '
+(Desenvolvimento de Jogos 2D com Unity) '
+(Modulo: Modulo III | Carga Horaria Pre-Curso: 10h \(Ref. CETAM: 80h\)) '
+(15.1 Interface do Unity Editor, hierarquia de cenas, Prefabs aninhados e) '
+(fluxo de trabalho 2D) '
+(15.2 Scripting C# com MonoBehaviour: ciclo de vida \(Awake, OnEnable, Start,) '
+(Update, FixedUpdate\)) '
+(15.3 Fisica 2D no Unity: Rigidbody2D, Box/Circle/CompositeCollider2D,) '
+(Raycast2D e deteccao de chao) '
+(15.4 Construcao de cenarios com Grid e Tilemaps 2D, camadas de ordenacao) '
+(\(Sorting Layers\) e Parallax) '
+(15.5 Maquinas de animacao \(Animator 2D\), Eventos em C# e ScriptableObjects) '
+(para dados desacoplados) '
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 8 0 R >> >> >>
+endobj
+7 0 obj
+<< /Length 1377 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([SLIDES JD-301: DESENVOLVIMENTO DE JOGOS 2D COM UNITY - PAGINA 2]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(LAMINA 2 - EXEMPLO PRATICO E APLICACAO) '
+(Explicacao didatica: O Unity organiza tudo em GameObjects compostos por) '
+(Components, controlados por scripts C# herdados de MonoBehaviour. Um erro) '
+(comum de iniciantes e alterar velocidades fisicas dentro de Update\(\) \(que) '
+(varia com o FPS\) em vez de FixedUpdate\(\) \(passo fisico fixo, padrao 50 Hz\).) '
+(Exemplo pratico: ler o input horizontal em Update\(\) para nao perder cliques) '
+(curtos, e aplicar rb.velocity = new Vector2\(inputX * speed, rb.velocity.y\)) '
+(dentro de FixedUpdate\(\). Para construir fases 2D sem emendas que prendam o) '
+(personagem, combinamos TilemapCollider2D com CompositeCollider2D, gerando um) '
+(contorno fisico continuo. ScriptableObjects guardam atributos de armas e) '
+(inimigos fora das cenas.) '
+(Mercado e Pratica: Producao profissional de jogos 2D comerciais em Unity) '
+(\(plataformas, metroidvanias, roguelikes, puzzles\) para PC, web e mobile.) '
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 10 0 R /Resources << /Font << /F1 11 0 R >> >> >>
+endobj
+10 0 obj
+<< /Length 980 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([SLIDES JD-301: DESENVOLVIMENTO DE JOGOS 2D COM UNITY - PAGINA 3]) '
+(Curso Tecnico de Nivel Medio em Programacao de Jogos Digitais - Pre-Curso) '
+(CAMPUS IA \(190H NA CAMPUS IA | MATRIZ CETAM 1.000H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL - PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Documental: Matriz Curricular CETAM \(1.000h ref.\) | CAMPUS IA:) '
+(190h \(19 x 10h\)) '
+(LAMINA 3 - EXERCICIOS E CRITERIOS DE APROVACAO) '
+(Exercicio 1: Explicar a diferenca pratica entre Update\(\) e FixedUpdate\(\) ao) '
+(programar pulo e movimento com Rigidbody2D.) '
+(Exercicio 2: Projetar um ScriptableObject "DadosInimigoSO" com vidaMaxima,) '
+(velocidade, dano e prefabDrop.) '
+(Exercicio 3: Configurar a ordem de camadas \(Background -> Cenario ->) '
+(Coletaveis -> Player -> Foreground -> UI\) usando Sorting Layers.) '
+(Avaliacao CAMPUS IA: Teste de Fixacao \(nota >= 7,0\) e Avaliacao Final de 10) '
+(questoes \(nota >= 7,0\).) '
+ET
+endstream
+endobj
+11 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000009 0000 n 
+0000000058 0000 n 
+0000000127 0000 n 
+0000000253 0000 n 
+0000001433 0000 n 
+0000001530 0000 n 
+0000001656 0000 n 
+0000003085 0000 n 
+0000003182 0000 n 
+0000003310 0000 n 
+0000004342 0000 n 
+trailer
+<< /Size 12 /Root 1 0 R >>
+startxref
+4440
+%%EOF

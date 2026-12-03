@@ -1,0 +1,58 @@
+# JD-201 — PROGRAMAÇÃO ORIENTADA A OBJETOS
+# Curso Técnico de Nível Médio em Programação de Jogos Digitais — Pré-Curso CAMPUS IA (190 HORAS NA CAMPUS IA)
+# MÓDULO: Módulo II | CARGA HORÁRIA CAMPUS IA: 10 HORAS
+# Referência Documental: Matriz Curricular CETAM (1.000h totais na matriz oficial; 60h neste componente como referência documental).
+
+--- Página 1: Secao 1: Ementa, Topicos e Competencias — JD-201: Programação Orientada a Objetos
+Classes, objetos, encapsulamento, herança, polimorfismo, interfaces e composição aplicadas a entidades de jogos (Personagens, Armas, Inimigos, Itens), além de padrões Observer, State e Object Pool. Referência oficial na matriz CETAM: 60h (padronizada em 10h no pré-curso CAMPUS IA).
+
+Referencia oficial do componente na Matriz Curricular CETAM: 60h (padronizada em 10h no pre-curso CAMPUS IA).
+
+Topicos estruturados:
+8.1 Classes, objetos, construtores, encapsulamento e invariantes de estado (vida, energia, inventario)
+8.2 Heranca, polimorfismo, classes abstratas e interfaces (ex.: IDamageable, IInteractable)
+8.3 Composicao sobre heranca: arquitetura baseada em componentes reutilizaveis
+8.4 Padroes de projeto em jogos: Observer (eventos), State (estados de personagem) e Factory
+8.5 Principios SOLID aplicados para reduzir acoplamento entre logica de gameplay e interface
+
+Competencias esperadas:
+- Modelar entidades de jogo com encapsulamento, interfaces e preferência por composição sobre herança profunda
+- Aplicar padrões de projeto recorrentes em jogos como State, Observer e Factory
+- Escrever código modular, reutilizável e desacoplado entre lógica de domínio e renderização
+
+--- Página 2: Secao 2: Explicacao Didatica, Exemplo Pratico e Aplicacoes Profissionais
+Explicacao didatica: Em jogos com dezenas de inimigos, itens e obstaculos destrutiveis, herancas profundas rapidamente criam classes rigidas e dificeis de manter. Ao usar interfaces como IDamageable (ReceberDano(quantidade)) e composicao (acoplar um componente BarraDeVida a caixas, chefes ou portas), um mesmo projetil aplica dano a qualquer entidade sem saber sua classe concreta. Exemplo pratico com Observer: quando o componente Saude perde pontos de vida, ele dispara o evento OnHealthChanged(atual, maximo); o HUD atualiza a barra e o sistema de audio toca o som de impacto sem que o personagem precise importar classes de UI.
+
+Aplicacoes profissionais:
+Engenharia de software em motores modernos (Unity C#, Godot C#/GDScript, Unreal C++), desenvolvimento de sistemas escalaveis de RPG, combate e inventario.
+
+--- Página 3: Secao 3: Atividades de Fixacao, Exercicios Praticos e Recursos Complementares
+Exercicios praticos:
+Exercicio 1: Modelar uma interface IInteractable com metodo Interagir(Jogador) e criar 3 implementacoes: Bau, Porta e NPC.
+Exercicio 2: Refatorar uma classe monolitica "Jogador" separando responsabilidades em Movimento, Saude e Inventario.
+Exercicio 3: Implementar o padrao State para alternar um personagem entre os estados Idle, Correndo e Pulando sem if/else gigante.
+
+Materiais complementares e status de videoaula:
+Videoaula pendente de gravacao pelo estudio institucional (isAvailable: false). Consulte os diagramas de classes e padroes nos slides.
+
+--- Página 4: Secao 4: Questionario de Avaliacao e Gabarito Comentado
+1. Na Programação Orientada a Objetos aplicada a motores de jogos, por que frequentemente se prefere Composição (componentes de Vida, Movimento, Inventário) à Herança profunda?
+  A) Porque a composição proíbe o uso de interfaces e encapsulamento.
+  B) Porque evita hierarquias rígidas e frágeis, permitindo combinar comportamentos flexíveis em diferentes entidades de jogo.
+  C) Porque herança múltipla irrestrita não gera conflitos de manutenção em projetos grandes.
+Gabarito: Alternativa B
+
+2. Qual padrão de projeto é ideal para que a barra de vida no HUD e o sistema de conquistas reajam automaticamente quando o jogador sofre dano, sem acoplamento direto?
+  A) Padrão Observer (ou sistema de Eventos/Signals), no qual os ouvintes se inscrevem nas notificações de alteração de vida.
+  B) Colocar chamadas diretas de desenho de UI dentro da função de cálculo físico de gravidade.
+  C) Copiar e colar o código do HUD dentro de todas as classes de inimigos.
+Gabarito: Alternativa A
+
+3. Qual é o benefício de aplicar o princípio do Encapsulamento em atributos como "hp" ou "moedas" de um personagem?
+  A) Permitir que qualquer script altere variáveis internas aleatoriamente sem validação.
+  B) Substituir todas as classes por variáveis globais públicas.
+  C) Proteger o estado interno contra valores inválidos (como HP negativo não tratado) por meio de métodos controlados como ReceberDano().
+Gabarito: Alternativa C
+
+Criterio de correcao e justificativa: A composição desacopla funcionalidades em componentes reutilizáveis; o padrão Observer evita dependências rígidas entre lógica e interface; e o encapsulamento preserva a integridade do estado. (Nota minima 7,0 na plataforma CAMPUS IA).
+

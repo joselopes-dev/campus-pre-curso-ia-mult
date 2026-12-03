@@ -1,0 +1,58 @@
+# JD-302 — DESENVOLVIMENTO DE JOGOS 3D E REALIDADE VIRTUAL
+# Curso Técnico de Nível Médio em Programação de Jogos Digitais — Pré-Curso CAMPUS IA (190 HORAS NA CAMPUS IA)
+# MÓDULO: Módulo III | CARGA HORÁRIA CAMPUS IA: 10 HORAS
+# Referência Documental: Matriz Curricular CETAM (1.000h totais na matriz oficial; 80h neste componente como referência documental).
+
+--- Página 1: Secao 1: Ementa, Topicos e Competencias — JD-302: Desenvolvimento de Jogos 3D e Realidade Virtual
+Espaço tridimensional, quatérnions e transformações 3D, malhas, materiais PBR, iluminação e shaders, câmeras e Física 3D, além de fundamentos de Realidade Virtual (XR Interaction Toolkit, conforto de locomoção e 90 FPS). Referência oficial na matriz CETAM: 80h (padronizada em 10h no pré-curso CAMPUS IA).
+
+Referencia oficial do componente na Matriz Curricular CETAM: 80h (padronizada em 10h no pre-curso CAMPUS IA).
+
+Topicos estruturados:
+16.1 Espaco 3D, sistemas de coordenadas (X, Y, Z), angulos de Euler vs. Quaternions e prevencao de Gimbal Lock
+16.2 Geometria 3D (malhas, UV mapping), materiais PBR (Albedo, Metallic, Roughness, Normal Map) e shaders
+16.3 Iluminacao 3D (Directional, Point, Spot), Lightmaps (Baked Lighting) e pos-processamento otimizado
+16.4 Fisica 3D (Rigidbody, CharacterController, Raycast 3D) e cameras em primeira/terceira pessoa (Cinemachine)
+16.5 Fundamentos de Realidade Virtual (XR): estereoscopia, XR Interaction Toolkit, 90 FPS e conforto do usuario
+
+Competencias esperadas:
+- Manipular coordenadas 3D, quatérnions, colisões 3D e câmeras em terceira/primeira pessoa
+- Configurar materiais PBR, iluminação otimizada (baked/realtime) e pós-processamento básico
+- Aplicar diretrizes de interação XR/VR e prevenção de motion sickness mantendo latência baixa
+
+--- Página 2: Secao 2: Explicacao Didatica, Exemplo Pratico e Aplicacoes Profissionais
+Explicacao didatica: Ao passar para 3D, alem do eixo Z de profundidade, lidamos com rotacoes complexas e custo elevado de renderizacao. Usar angulos de Euler sequenciais pode causar Gimbal Lock (perda de um eixo de giro); por isso engines usam Quaternions internamente e oferecem Quaternion.Slerp para girar cameras e personagens suavemente. Na iluminacao, luzes dinamicas projetando sombras custam muito em GPU: marcar paredes estaticas como Static e gerar Lightmaps pre-calculados mantem visual rico com alta performance. Em Realidade Virtual (XR), queda de FPS abaixo da taxa do visor ou aceleracao brusca da camera provoca enjoo (motion sickness); priorize locomoção por teleporte, vinheta de conforto e baixa latencia.
+
+Aplicacoes profissionais:
+Desenvolvimento de jogos 3D para PC/console, simuladores virtuais de treinamento tecnico, tours interativos em VR e experiencias XR.
+
+--- Página 3: Secao 3: Atividades de Fixacao, Exercicios Praticos e Recursos Complementares
+Exercicios praticos:
+Exercicio 1: Explicar o fenomeno de Gimbal Lock e como Quaternion.LookRotation + Slerp resolvem a orientacao suave de um alvo 3D.
+Exercicio 2: Diferenciar quando usar luz Realtime vs. Baked Lightmap em uma cena interna com 15 luminarias.
+Exercicio 3: Listar 4 boas praticas obrigatorias de ergonomia e desempenho para evitar desconforto em aplicacoes de Realidade Virtual.
+
+Materiais complementares e status de videoaula:
+Videoaula pendente de gravacao pelo estudio institucional (isAvailable: false). Consulte os quadros comparativos de PBR, luz e XR na apostila.
+
+--- Página 4: Secao 4: Questionario de Avaliacao e Gabarito Comentado
+1. Por que motores 3D como Unity representam rotações internamente com Quatérnions em vez de depender apenas de ângulos de Euler durante interpolações?
+  A) Porque ângulos de Euler só funcionam em telas monocromáticas.
+  B) Para evitar o problema de Gimbal Lock (perda de um grau de liberdade) e realizar interpolações suaves (Slerp) entre orientações 3D.
+  C) Porque quatérnions eliminam a necessidade de matrizes de projeção da câmera.
+Gabarito: Alternativa B
+
+2. No desenvolvimento de aplicações em Realidade Virtual (VR/XR), quais fatores são críticos para prevenir desconforto visual e enjoo (motion sickness)?
+  A) Manter taxa de quadros elevada e estável, baixa latência de rastreamento da cabeça, horizonte estável e opções de locomoção como teleporte ou vinheta.
+  B) Rodar o jogo a 15 FPS com movimentos bruscos e involuntários da câmera do jogador.
+  C) Desligar a renderização estereoscópica em um dos olhos.
+Gabarito: Alternativa A
+
+3. Qual estratégia de iluminação melhora drasticamente o desempenho em cenas 3D estáticas para dispositivos com GPU limitada ou headsets VR?
+  A) Adicionar cem luzes pontuais dinâmicas projetando sombras em alta resolução a cada quadro.
+  B) Remover todos os materiais PBR e duplicar todas as malhas na mesma posição.
+  C) Utilizar Baked Lighting (mapas de luz pré-calculados / lightmaps) para geometria estática em vez de dezenas de luzes dinâmicas.
+Gabarito: Alternativa C
+
+Criterio de correcao e justificativa: Quatérnions evitam Gimbal Lock; conforto em VR exige alto FPS estável e locomoção cuidadosa; e lightmaps (Baked Lighting) reduzem drasticamente o custo de GPU em cenas 3D. (Nota minima 7,0 na plataforma CAMPUS IA).
+

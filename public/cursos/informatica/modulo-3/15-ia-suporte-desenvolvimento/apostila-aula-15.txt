@@ -1,0 +1,55 @@
+# TI-302 — IA APLICADA AO SUPORTE E DESENVOLVIMENTO
+# Técnico de Nível Médio em Informática — Pré-Curso CAMPUS IA (200 HORAS NA CAMPUS IA)
+# MÓDULO: Módulo III | CARGA HORÁRIA CAMPUS IA: 10 HORAS
+# REFERÊNCIA CURRICULAR OFICIAL: Matriz de 1.200 horas totais (400h por módulo), preservada apenas como referência curricular.
+
+--- Página 1: Secao 1: Ementa, Topicos e Subtopicos — TI-302: IA aplicada ao Suporte e Desenvolvimento
+Uso prático e responsável de IA generativa e assistentes de código no dia a dia de TI: engenharia de prompts técnicos, triagem assistida de chamados, geração de scripts, revisão de código, RAG e segurança/LGPD.
+
+Topicos estruturados:
+1.1 Fundamentos práticos de IA Generativa e LLMs no apoio ao suporte e desenvolvimento
+1.2 Engenharia de prompts técnicos: contexto, restrições, formato de saída e exemplos
+1.3 Estratégia RAG (Retrieval-Augmented Generation) sobre manuais e bases de conhecimento
+1.4 Riscos, alucinações, revisão humana obrigatória, segurança de código e conformidade LGPD
+
+Competencias esperadas:
+- Formular prompts estruturados para diagnóstico técnico, documentação e geração assistida de código
+- Aplicar técnicas de validação humana para evitar alucinações, falhas de segurança e vazamento de dados
+- Compreender arquiteturas RAG na consulta a bases de conhecimento de suporte técnico
+
+--- Página 2: Secao 2: Explicacao Didatica, Exemplo Pratico e Aplicacoes Profissionais
+Exemplo de prompt estruturado para apoio técnico seguro:
+"Atue como analista de suporte N2. Com base APENAS no log anonimizado abaixo (sem dados pessoais), liste 3 hipóteses ordenadas da mais provável para a menos provável para o erro HTTP 502 no Nginx e indique comandos de verificação seguros no Linux."
+
+Aplicacoes profissionais:
+Aceleração da triagem de chamados com bases RAG, geração assistida de testes unitários e scripts, revisão de documentação técnica.
+
+--- Página 3: Secao 3: Atividades de Fixacao, Exercicios Praticos e Recursos Complementares
+Exercicios praticos:
+Exercício 1: Elabore um prompt com papel, contexto e formato JSON para classificar categorias de chamados de suporte.
+Exercício 2: Audite um trecho de código gerado por IA identificando possíveis falhas de validação ou segurança.
+
+Materiais complementares e status de videoaula:
+Leitura complementar: Guia OWASP Top 10 for LLM Applications e boas práticas de anonimização antes de uso de IA. Videoaula expositiva institucional: pendente de gravação pelo estúdio.
+
+--- Página 4: Secao 4: Questionario de Avaliacao e Gabarito Comentado
+1. Por que códigos ou procedimentos técnicos gerados por assistentes de IA devem passar por revisão e testes humanos antes de ir para produção?
+  A) Porque modelos de IA podem gerar alucinações, dependências inexistentes ou falhas de segurança e lógica.
+  B) Porque compiladores bloqueiam qualquer código digitado rapidamente.
+  C) Apenas para aumentar o tempo de desenvolvimento.
+Gabarito: Alternativa A
+
+2. Qual é o benefício da estratégia RAG (Retrieval-Augmented Generation) em um Tutor IA ou sistema de Help-Desk?
+  A) Fundamentar a resposta recuperando trechos verificados da base documental oficial do curso/empresa, reduzindo invenções.
+  B) Apagar o banco de conhecimento antigo automaticamente.
+  C) Permitir que o modelo invente normas sem consultar documentos.
+Gabarito: Alternativa A
+
+3. Qual informação NUNCA deve ser colada em prompts de ferramentas públicas de IA generativa?
+  A) Exemplos didáticos genéricos de sintaxe Python.
+  B) Senhas, chaves de API, dados pessoais sensíveis de clientes (LGPD) e segredos corporativos.
+  C) Dúvidas conceituais sobre laços de repetição.
+Gabarito: Alternativa B
+
+Criterio de correcao e justificativa: IA no suporte e desenvolvimento exige revisão humana rigorosa, uso de RAG sobre documentos confiáveis e proteção absoluta contra vazamento de segredos e dados pessoais. (Nota minima 7,0 na plataforma CAMPUS IA).
+

@@ -1,0 +1,58 @@
+# JD-101 — FUNDAMENTOS DE JOGOS DIGITAIS E GAMIFICAÇÃO
+# Curso Técnico de Nível Médio em Programação de Jogos Digitais — Pré-Curso CAMPUS IA (190 HORAS NA CAMPUS IA)
+# MÓDULO: Módulo I | CARGA HORÁRIA CAMPUS IA: 10 HORAS
+# Referência Documental: Matriz Curricular CETAM (1.000h totais na matriz oficial; 40h neste componente como referência documental).
+
+--- Página 1: Secao 1: Ementa, Topicos e Competencias — JD-101: Fundamentos de Jogos Digitais e Gamificação
+História e indústria dos jogos digitais, taxonomia de gêneros, elementos de jogos (MDA: Mecânica, Dinâmica e Estética), loops de engajamento e gamificação ética aplicada à educação e negócios. Referência oficial na matriz CETAM: 40h (padronizada em 10h no pré-curso CAMPUS IA).
+
+Referencia oficial do componente na Matriz Curricular CETAM: 40h (padronizada em 10h no pre-curso CAMPUS IA).
+
+Topicos estruturados:
+1.1 Evolucao historica dos jogos digitais, plataformas (PC, consoles, web, mobile e XR) e cadeia produtiva
+1.2 Taxonomia de generos (plataforma, RPG, puzzle, estrategia, acao, simulacao) e perfis de jogadores
+1.3 Framework MDA: relacao entre Mecanicas (regras), Dinamicas (execucao) e Estetica (emocao)
+1.4 Gamificacao aplicada a educacao, treinamento corporativo e produtos digitais com motivacao intrinseca
+1.5 Etica na economia de jogos: combate a padroes manipulativos (dark patterns) e protecao de menores
+
+Competencias esperadas:
+- Analisar gêneros, plataformas e ciclos de produção na indústria de jogos digitais
+- Aplicar o framework MDA e técnicas de gamificação com foco em motivação intrínseca
+- Distinguir mecânicas saudáveis de práticas manipulativas em sistemas gamificados
+
+--- Página 2: Secao 2: Explicacao Didatica, Exemplo Pratico e Aplicacoes Profissionais
+Explicacao didatica: Um jogo digital combina regras formais com interatividade em tempo real para produzir uma experiencia significativa. Pelo modelo MDA, o programador implementa Mecanicas (ex.: barra de energia, pontuacao por combo, tempo limite), que ao interagirem com o jogador geram Dinamicas (ex.: corrida contra o relogio ou cooperacao), despertando Esteticas como desafio, descoberta ou fantasia. Na gamificacao, aplicamos esses elementos fora do entretenimento sem reduzir a atividade a pontuacoes vazias. Exemplo pratico: em um aplicativo de estudos da CAMPUS IA, oferecer trilhas de maestria, feedback imediato apos cada exercicio e desbloqueio progressivo de desafios gera autonomia e competencia.
+
+Aplicacoes profissionais:
+Atuacao em estudios independentes (indie), empresas de serious games, edtechs, simuladores industriais e projetos de gamificacao corporativa.
+
+--- Página 3: Secao 3: Atividades de Fixacao, Exercicios Praticos e Recursos Complementares
+Exercicios praticos:
+Exercicio 1: Analisar um jogo conhecido decompondo 4 Mecanicas, 3 Dinamicas observadas e 2 Esteticas predominantes pelo modelo MDA.
+Exercicio 2: Projetar um sistema gamificado para treino de logica de programacao definindo metas claras, feedback e recompensas nao manipulativas.
+Exercicio 3: Mapear os papeis da equipe de desenvolvimento (Game Designer, Programador, Artista 2D/3D, Audio e QA) em um cronograma enxuto.
+
+Materiais complementares e status de videoaula:
+Videoaula expositiva da disciplina pendente de gravacao pelo estudio institucional (sinalizada como isAvailable: false na sala de aula). Utilizar a apostila integral, os slides PDF e o Tutor IA para revisao.
+
+--- Página 4: Secao 4: Questionario de Avaliacao e Gabarito Comentado
+1. No framework MDA (Mechanics, Dynamics, Aesthetics) aplicado ao design de jogos e gamificação, qual alternativa descreve corretamente a relação entre esses três níveis?
+  A) Mecânicas são as regras e ações implementadas no código; Dinâmicas são os comportamentos emergentes durante o uso; Estética representa as respostas emocionais desejadas no jogador.
+  B) Estética refere-se exclusivamente aos arquivos de textura 3D, sem relação com a experiência do jogador.
+  C) Mecânicas só existem em jogos de tabuleiro físicos e não se aplicam a sistemas digitais.
+Gabarito: Alternativa A
+
+2. Ao aplicar gamificação em um ambiente educacional ou corporativo, qual prática promove engajamento sustentável e ético?
+  A) Substituir completamente o conteúdo pedagógico por pontos aleatórios sem vínculo com os objetivos de aprendizagem.
+  B) Combinar metas claras, feedback imediato e autonomia de escolha com motivação intrínseca, evitando mecânicas manipulativas.
+  C) Expor publicamente o desempenho dos últimos colocados para gerar constrangimento competitivo.
+Gabarito: Alternativa B
+
+3. Na plataforma CAMPUS IA, como a carga horária do Pré-Curso Técnico em Programação de Jogos Digitais é organizada?
+  A) Carga horária variável sem controle de módulos nem avaliação final.
+  B) Apenas 30 horas totais sem separação entre os Módulos I, II e III.
+  C) 19 componentes curriculares padronizados em 10 horas cada (190h na CAMPUS IA), preservando as 1.000h da matriz CETAM como referência documental.
+Gabarito: Alternativa C
+
+Criterio de correcao e justificativa: O framework MDA conecta regras (Mecânicas), comportamento em execução (Dinâmicas) e experiência emocional (Estética). Na gamificação ética, elementos de jogo reforçam autonomia e propósito; na CAMPUS IA, cada componente tem 10h (19 × 10h = 190h). (Nota minima 7,0 na plataforma CAMPUS IA).
+

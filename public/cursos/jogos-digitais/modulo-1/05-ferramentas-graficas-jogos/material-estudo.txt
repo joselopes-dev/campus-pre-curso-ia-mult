@@ -1,0 +1,58 @@
+# JD-105 — FERRAMENTAS GRÁFICAS BÁSICAS PARA JOGOS
+# Curso Técnico de Nível Médio em Programação de Jogos Digitais — Pré-Curso CAMPUS IA (190 HORAS NA CAMPUS IA)
+# MÓDULO: Módulo I | CARGA HORÁRIA CAMPUS IA: 10 HORAS
+# Referência Documental: Matriz Curricular CETAM (1.000h totais na matriz oficial; 40h neste componente como referência documental).
+
+--- Página 1: Secao 1: Ementa, Topicos e Competencias — JD-105: Ferramentas Gráficas Básicas para Jogos
+Gráficos raster vs. vetoriais, pixel art, criação de spritesheets e tilesets, paletas de cores, resolução, formatos de exportação (PNG/SVG/Atlas) e princípios básicos de animação 2D e modelagem introdutória. Referência oficial na matriz CETAM: 40h (padronizada em 10h no pré-curso CAMPUS IA).
+
+Referencia oficial do componente na Matriz Curricular CETAM: 40h (padronizada em 10h no pre-curso CAMPUS IA).
+
+Topicos estruturados:
+5.1 Imagens raster (pixel art, sprites) vs. imagens vetoriais (SVG) e resolucoes em jogos 2D
+5.2 Teoria das cores aplicada a jogabilidade: contraste figura-fundo, paleta limitada e acessibilidade cromatica
+5.3 Producao de spritesheets, tilesets modulares (auto-tiling) e configuracao de ponto de pivo
+5.4 Principios basicos de animacao 2D: idle, walk, jump, hit flash e antecipacao de movimento
+5.5 Organizacao e exportacao de assets: canal alfa (PNG), Texture Atlas, potencias de dois e nomenclatura
+
+Competencias esperadas:
+- Produzir e organizar spritesheets, tilesets e camadas visuais coerentes com a direção de arte
+- Aplicar teoria das cores, contraste figura-fundo e legibilidade visual em tempo real
+- Exportar assets otimizados com canal alfa, dimensões potência-de-dois e nomenclatura padronizada
+
+--- Página 2: Secao 2: Explicacao Didatica, Exemplo Pratico e Aplicacoes Profissionais
+Explicacao didatica: Mesmo quando o programador trabalha em conjunto com artistas, compreender como assets graficos sao produzidos e integrados evita falhas visuais e gargalos de GPU. Em jogos 2D, cenarios sao montados a partir de tilesets (ex.: blocos de 16x16 ou 32x32 pixels) e personagens sao animados em sequencias agrupadas em um unico spritesheet. Exemplo pratico: exportar um personagem com 6 quadros de corrida de 64x64 pixels em uma tira horizontal de 384x64 PNG transparente, alinhando o pivo na base dos pes para que a troca de animacao nao faca o sprite flutuar ou afundar no chao. Manter fundo com menor contraste e saturacao garante que projeteis e inimigos se destaquem instantaneamente.
+
+Aplicacoes profissionais:
+Preparacao e integracao de pipelines de arte 2D, direcao tecnica de sprites/UI, otimizacao de texturas e prototipagem visual independente.
+
+--- Página 3: Secao 3: Atividades de Fixacao, Exercicios Praticos e Recursos Complementares
+Exercicios praticos:
+Exercicio 1: Planejar a grade de um spritesheet 4x4 (tiles de 32x32 px) listando os estados idle, corrida, pulo e dano.
+Exercicio 2: Definir paleta de 8 cores separando 4 tons dessaturados para cenario e 4 tons de alto contraste para jogador, coletaveis e perigos.
+Exercicio 3: Padronizar uma convencao de nomes de arquivos de assets (ex.: spr_player_run_strip6.png, bg_floresta_camada1.png).
+
+Materiais complementares e status de videoaula:
+Videoaula pendente de gravacao pelo estudio institucional (isAvailable: false). Revise os esquemas de spritesheet e contraste nos slides PDF.
+
+--- Página 4: Secao 4: Questionario de Avaliacao e Gabarito Comentado
+1. Qual é a principal vantagem técnica de consolidar vários quadros de animação em um único Spritesheet (ou Texture Atlas) em vez de carregar dezenas de arquivos PNG separados?
+  A) Impedir que o motor gráfico aplique transparência alfa nos personagens.
+  B) Reduzir trocas de estado de textura na GPU (draw calls) e melhorar o uso de memória de vídeo.
+  C) Aumentar propositalmente o tempo de carregamento inicial em disco.
+Gabarito: Alternativa B
+
+2. Na direção de arte e interface de jogos 2D, como garantir leitura imediata entre personagens interativos e o cenário de fundo?
+  A) Controlando contraste de valor/luminosidade e saturação entre primeiro plano (sprites interativos) e plano de fundo (background).
+  B) Usando exatamente a mesma cor e o mesmo brilho no fundo e nos projéteis inimigos.
+  C) Exportando sprites em JPEG com compressão agressiva sem canal de transparência.
+Gabarito: Alternativa A
+
+3. Qual característica diferencia gráficos vetoriais (SVG) de imagens raster/pixel art (PNG)?
+  A) Imagens raster não suportam cores RGB nem canal alfa.
+  B) Arquivos vetoriais são gravados obrigatoriamente em taxa fixa de 8x8 pixels.
+  C) Gráficos vetoriais são definidos por equações matemáticas de curvas e escalam sem serrilhamento, enquanto raster armazena grade fixa de pixels.
+Gabarito: Alternativa C
+
+Criterio de correcao e justificativa: Spritesheets/atlases reduzem draw calls; contraste entre foreground e background assegura legibilidade em ação; e gráficos vetoriais preservam nitidez em qualquer escala enquanto imagens raster trabalham por pixels. (Nota minima 7,0 na plataforma CAMPUS IA).
+

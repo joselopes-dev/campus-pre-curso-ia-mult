@@ -1,0 +1,58 @@
+# JD-301 — DESENVOLVIMENTO DE JOGOS 2D COM UNITY
+# Curso Técnico de Nível Médio em Programação de Jogos Digitais — Pré-Curso CAMPUS IA (190 HORAS NA CAMPUS IA)
+# MÓDULO: Módulo III | CARGA HORÁRIA CAMPUS IA: 10 HORAS
+# Referência Documental: Matriz Curricular CETAM (1.000h totais na matriz oficial; 80h neste componente como referência documental).
+
+--- Página 1: Secao 1: Ementa, Topicos e Competencias — JD-301: Desenvolvimento de Jogos 2D com Unity
+Arquitetura de cenas, GameObjects e componentes em Unity, scripting em C# (MonoBehaviour, eventos, ScriptableObjects), Física 2D (Rigidbody2D, Colliders, Raycast2D), Tilemaps, Animator 2D e UI Toolkit/Canvas. Referência oficial na matriz CETAM: 80h (padronizada em 10h no pré-curso CAMPUS IA).
+
+Referencia oficial do componente na Matriz Curricular CETAM: 80h (padronizada em 10h no pre-curso CAMPUS IA).
+
+Topicos estruturados:
+15.1 Interface do Unity Editor, hierarquia de cenas, Prefabs aninhados e fluxo de trabalho 2D
+15.2 Scripting C# com MonoBehaviour: ciclo de vida (Awake, OnEnable, Start, Update, FixedUpdate)
+15.3 Fisica 2D no Unity: Rigidbody2D, Box/Circle/CompositeCollider2D, Raycast2D e deteccao de chao
+15.4 Construcao de cenarios com Grid e Tilemaps 2D, camadas de ordenacao (Sorting Layers) e Parallax
+15.5 Maquinas de animacao (Animator 2D), Eventos em C# e ScriptableObjects para dados desacoplados
+
+Competencias esperadas:
+- Estruturar cenas, prefabs e scripts C# seguindo o ciclo de vida do Unity (Awake, Start, Update, FixedUpdate)
+- Implementar movimentação, física 2D, tilemaps e máquinas de animação (Animator) para personagens 2D
+- Organizar dados de itens e fases com ScriptableObjects mantendo código desacoplado
+
+--- Página 2: Secao 2: Explicacao Didatica, Exemplo Pratico e Aplicacoes Profissionais
+Explicacao didatica: O Unity organiza tudo em GameObjects compostos por Components, controlados por scripts C# herdados de MonoBehaviour. Um erro comum de iniciantes e alterar velocidades fisicas dentro de Update() (que varia com o FPS) em vez de FixedUpdate() (passo fisico fixo, padrao 50 Hz). Exemplo pratico: ler o input horizontal em Update() para nao perder cliques curtos, e aplicar rb.velocity = new Vector2(inputX * speed, rb.velocity.y) dentro de FixedUpdate(). Para construir fases 2D sem emendas que prendam o personagem, combinamos TilemapCollider2D com CompositeCollider2D, gerando um contorno fisico continuo. ScriptableObjects guardam atributos de armas e inimigos fora das cenas.
+
+Aplicacoes profissionais:
+Producao profissional de jogos 2D comerciais em Unity (plataformas, metroidvanias, roguelikes, puzzles) para PC, web e mobile.
+
+--- Página 3: Secao 3: Atividades de Fixacao, Exercicios Praticos e Recursos Complementares
+Exercicios praticos:
+Exercicio 1: Explicar a diferenca pratica entre Update() e FixedUpdate() ao programar pulo e movimento com Rigidbody2D.
+Exercicio 2: Projetar um ScriptableObject "DadosInimigoSO" com vidaMaxima, velocidade, dano e prefabDrop.
+Exercicio 3: Configurar a ordem de camadas (Background -> Cenario -> Coletaveis -> Player -> Foreground -> UI) usando Sorting Layers.
+
+Materiais complementares e status de videoaula:
+Videoaula pendente de gravacao pelo estudio institucional (isAvailable: false). Revise o ciclo de vida MonoBehaviour e exemplos C# na apostila.
+
+--- Página 4: Secao 4: Questionario de Avaliacao e Gabarito Comentado
+1. Ao programar física 2D no Unity utilizando Rigidbody2D, em qual método do ciclo de vida do MonoBehaviour devem ser aplicadas forças e velocidades contínuas?
+  A) Em FixedUpdate(), pois executa em passo temporal fixo sincronizado com o motor de física 2D.
+  B) Em Awake(), pois executa apenas uma única vez antes da cena iniciar.
+  C) Dentro do método OnGUI() exclusivamente.
+Gabarito: Alternativa A
+
+2. Qual é o principal benefício do uso de ScriptableObjects em projetos Unity 2D?
+  A) Substituir o compilador C# por scripts sem tipagem.
+  B) Armazenar dados compartilháveis (atributos de armas, inimigos, fases) como assets independentes de cena, reduzindo duplicação e facilitando balanceamento.
+  C) Renderizar sombras volumétricas 3D automaticamente em sprites 2D.
+Gabarito: Alternativa B
+
+3. Para construir cenários modulares 2D com colisões eficientes no Unity, qual recurso combina paletas de peças em grade com TilemapCollider2D e CompositeCollider2D?
+  A) Criar manualmente milhares de cubos 3D sem colisor composto.
+  B) Desenhar colisões em tempo real analisando texto de arquivos README.
+  C) O sistema de Grid + Tilemap 2D, mesclando contornos de colisão com CompositeCollider2D para evitar enroscos entre blocos adjacentes.
+Gabarito: Alternativa C
+
+Criterio de correcao e justificativa: FixedUpdate mantém a simulação física determinística; ScriptableObjects desacoplam dados de configuração de instâncias em cena; e Tilemap + CompositeCollider2D otimizam cenários 2D. (Nota minima 7,0 na plataforma CAMPUS IA).
+

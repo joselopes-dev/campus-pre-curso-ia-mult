@@ -1,0 +1,54 @@
+# TI-301 — GESTÃO DE HELP-DESK E SERVICE-DESK
+# Técnico de Nível Médio em Informática — Pré-Curso CAMPUS IA (200 HORAS NA CAMPUS IA)
+# MÓDULO: Módulo III | CARGA HORÁRIA CAMPUS IA: 10 HORAS
+# REFERÊNCIA CURRICULAR OFICIAL: Matriz de 1.200 horas totais (400h por módulo), preservada apenas como referência curricular.
+
+--- Página 1: Secao 1: Ementa, Topicos e Subtopicos — TI-301: Gestão de Help-Desk e Service-Desk
+Diferença entre Help-Desk e Service-Desk, boas práticas ITIL, ciclo de vida de incidentes e requisições, níveis de atendimento (N1/N2/N3), SLA, base de conhecimento e indicadores de suporte técnico.
+
+Topicos estruturados:
+1.1 Conceitos e diferenças entre Help-Desk (N1/atendimento reativo) e Service-Desk (ponto único SPOC)
+1.2 Fundamentos ITIL: Gerenciamento de Incidentes, Problemas, Mudanças e Requisições
+1.3 Priorização por Impacto x Urgência, definição de SLA/OLA e escalonamento N1/N2/N3
+1.4 Base de conhecimento (KB) e indicadores: FCR, MTTR, backlog e CSAT/NPS
+
+Competencias esperadas:
+- Classificar, priorizar e escalonar chamados técnicos de acordo com impacto, urgência e SLA
+- Diferenciar incidente, problema e requisição de serviço segundo práticas ITIL
+- Elaborar artigos de base de conhecimento e analisar métricas como MTTR e satisfação do usuário
+
+--- Página 2: Secao 2: Explicacao Didatica, Exemplo Pratico e Aplicacoes Profissionais
+Exemplo prático de matriz de priorização e SLA: Queda do servidor de autenticação afetando 200 alunos = Impacto Alto + Urgência Alta -> Prioridade Crítica (P1), SLA de resposta 15 min e resolução em 2h, com escalonamento imediato para N2/Infraestrutura e registro posterior de Problema para investigar a causa-raiz.
+
+Aplicacoes profissionais:
+Operação e coordenação de centrais de suporte, implantação de ferramentas de chamados (GLPI/OTRS/Jira Service Management) e melhoria contínua.
+
+--- Página 3: Secao 3: Atividades de Fixacao, Exercicios Praticos e Recursos Complementares
+Exercicios praticos:
+Exercício 1: Classifique 5 cenários reais entre Incidente, Requisição de Serviço e Problema.
+Exercício 2: Redija um artigo passo a passo para Base de Conhecimento resolvendo erro comum de conexão VPN.
+
+Materiais complementares e status de videoaula:
+Leitura complementar: Fundamentos ITIL 4 e documentação GLPI (gestão de ativos e chamados). Videoaula expositiva institucional: pendente de gravação pelo estúdio.
+
+--- Página 4: Secao 4: Questionario de Avaliacao e Gabarito Comentado
+1. Qual distinção conceitual existe entre "Incidente" e "Problema" na gestão de serviços de TI (ITIL)?
+  A) Incidente é qualquer interrupção ou redução de qualidade não planejada de um serviço; Problema é a causa-raiz de um ou mais incidentes.
+  B) São sinônimos exatos sem diferença operacional.
+  C) Problema refere-se apenas a compras de novos monitores.
+Gabarito: Alternativa A
+
+2. Para que serve o SLA (Service Level Agreement / Acordo de Nível de Serviço) em um Service-Desk?
+  A) Definir formalmente prazos de resposta, tempo máximo de resolução, prioridades e metas de disponibilidade acordadas com o cliente.
+  B) Impedir que usuários abram chamados fora da segunda-feira.
+  C) Substituir o treinamento dos analistas de Nível 1.
+Gabarito: Alternativa A
+
+3. Como uma Base de Conhecimento (KB) bem mantida impacta os indicadores do suporte técnico?
+  A) Aumenta a taxa de resolução no primeiro contato (FCR) e reduz o tempo médio de atendimento (MTTR).
+  B) Aumenta o retrabalho porque ninguém deve consultar soluções anteriores.
+  C) Elimina a necessidade de registrar chamados no sistema.
+Gabarito: Alternativa A
+
+Criterio de correcao e justificativa: A ITIL distingue incidente (sintoma/interrupção) de problema (causa-raiz), usa SLA para governança de prazos e reduz o MTTR via Base de Conhecimento. (Nota minima 7,0 na plataforma CAMPUS IA).
+

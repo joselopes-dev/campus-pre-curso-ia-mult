@@ -1,0 +1,183 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 6 0 R 9 0 R 12 0 R] /Count 4 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1430 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([TI-301: GESTAO DE HELP-DESK E SERVICE-DESK - PAGINA 1]) '
+(Tecnico de Nivel Medio em Informatica   Pre-Curso CAMPUS IA \(200H NA CAMPUS) '
+(IA | MATRIZ OFICIAL 1.200H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL   PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Curricular Oficial: 1.200h \(400h/modulo\) | Pre-Curso CAMPUS IA:) '
+(200h \(20 x 10h\)) '
+(Secao 1: Ementa, Topicos e Subtopicos   TI-301: Gestao de Help-Desk e) '
+(Service-Desk) '
+(Diferenca entre Help-Desk e Service-Desk, boas praticas ITIL, ciclo de vida) '
+(de incidentes e requisicoes, niveis de atendimento \(N1/N2/N3\), SLA, base de) '
+(conhecimento e indicadores de suporte tecnico.) '
+(Topicos estruturados:) '
+(1.1 Conceitos e diferencas entre Help-Desk \(N1/atendimento reativo\) e) '
+(Service-Desk \(ponto unico SPOC\)) '
+(1.2 Fundamentos ITIL: Gerenciamento de Incidentes, Problemas, Mudancas e) '
+(Requisicoes) '
+(1.3 Priorizacao por Impacto x Urgencia, definicao de SLA/OLA e escalonamento) '
+(N1/N2/N3) '
+(1.4 Base de conhecimento \(KB\) e indicadores: FCR, MTTR, backlog e CSAT/NPS) '
+(Competencias esperadas:) '
+(- Classificar, priorizar e escalonar chamados tecnicos de acordo com) '
+(impacto, urgencia e SLA) '
+(- Diferenciar incidente, problema e requisicao de servico segundo praticas) '
+(ITIL) '
+(- Elaborar artigos de base de conhecimento e analisar metricas como MTTR e) '
+(satisfacao do usuario) '
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 8 0 R >> >> >>
+endobj
+7 0 obj
+<< /Length 994 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([TI-301: GESTAO DE HELP-DESK E SERVICE-DESK - PAGINA 2]) '
+(Tecnico de Nivel Medio em Informatica   Pre-Curso CAMPUS IA \(200H NA CAMPUS) '
+(IA | MATRIZ OFICIAL 1.200H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL   PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Curricular Oficial: 1.200h \(400h/modulo\) | Pre-Curso CAMPUS IA:) '
+(200h \(20 x 10h\)) '
+(Secao 2: Explicacao Didatica, Exemplo Pratico e Aplicacoes Profissionais) '
+(Exemplo pratico de matriz de priorizacao e SLA: Queda do servidor de) '
+(autenticacao afetando 200 alunos = Impacto Alto + Urgencia Alta ->) '
+(Prioridade Critica \(P1\), SLA de resposta 15 min e resolucao em 2h, com) '
+(escalonamento imediato para N2/Infraestrutura e registro posterior de) '
+(Problema para investigar a causa-raiz.) '
+(Aplicacoes profissionais:) '
+(Operacao e coordenacao de centrais de suporte, implantacao de ferramentas de) '
+(chamados \(GLPI/OTRS/Jira Service Management\) e melhoria continua.) '
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 10 0 R /Resources << /Font << /F1 11 0 R >> >> >>
+endobj
+10 0 obj
+<< /Length 953 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([TI-301: GESTAO DE HELP-DESK E SERVICE-DESK - PAGINA 3]) '
+(Tecnico de Nivel Medio em Informatica   Pre-Curso CAMPUS IA \(200H NA CAMPUS) '
+(IA | MATRIZ OFICIAL 1.200H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL   PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Curricular Oficial: 1.200h \(400h/modulo\) | Pre-Curso CAMPUS IA:) '
+(200h \(20 x 10h\)) '
+(Secao 3: Atividades de Fixacao, Exercicios Praticos e Recursos) '
+(Complementares) '
+(Exercicios praticos:) '
+(Exercicio 1: Classifique 5 cenarios reais entre Incidente, Requisicao de) '
+(Servico e Problema.) '
+(Exercicio 2: Redija um artigo passo a passo para Base de Conhecimento) '
+(resolvendo erro comum de conexao VPN.) '
+(Materiais complementares e status de videoaula:) '
+(Leitura complementar: Fundamentos ITIL 4 e documentacao GLPI \(gestao de) '
+(ativos e chamados\). Videoaula expositiva institucional: pendente de gravacao) '
+(pelo estudio.) '
+ET
+endstream
+endobj
+11 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 13 0 R /Resources << /Font << /F1 14 0 R >> >> >>
+endobj
+13 0 obj
+<< /Length 1914 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([TI-301: GESTAO DE HELP-DESK E SERVICE-DESK - PAGINA 4]) '
+(Tecnico de Nivel Medio em Informatica   Pre-Curso CAMPUS IA \(200H NA CAMPUS) '
+(IA | MATRIZ OFICIAL 1.200H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL   PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Curricular Oficial: 1.200h \(400h/modulo\) | Pre-Curso CAMPUS IA:) '
+(200h \(20 x 10h\)) '
+(Secao 4: Questionario de Avaliacao e Gabarito Comentado) '
+(1. Qual distincao conceitual existe entre "Incidente" e "Problema" na gestao) '
+(de servicos de TI \(ITIL\)?) '
+(A\) Incidente e qualquer interrupcao ou reducao de qualidade nao planejada de) '
+(um servico; Problema e a causa-raiz de um ou mais incidentes.) '
+(B\) Sao sinonimos exatos sem diferenca operacional.) '
+(C\) Problema refere-se apenas a compras de novos monitores.) '
+(Gabarito: Alternativa A) '
+(2. Para que serve o SLA \(Service Level Agreement / Acordo de Nivel de) '
+(Servico\) em um Service-Desk?) '
+(A\) Definir formalmente prazos de resposta, tempo maximo de resolucao,) '
+(prioridades e metas de disponibilidade acordadas com o cliente.) '
+(B\) Impedir que usuarios abram chamados fora da segunda-feira.) '
+(C\) Substituir o treinamento dos analistas de Nivel 1.) '
+(Gabarito: Alternativa A) '
+(3. Como uma Base de Conhecimento \(KB\) bem mantida impacta os indicadores do) '
+(suporte tecnico?) '
+(A\) Aumenta a taxa de resolucao no primeiro contato \(FCR\) e reduz o tempo) '
+(medio de atendimento \(MTTR\).) '
+(B\) Aumenta o retrabalho porque ninguem deve consultar solucoes anteriores.) '
+(C\) Elimina a necessidade de registrar chamados no sistema.) '
+(Gabarito: Alternativa A) '
+(Criterio de correcao e justificativa: A ITIL distingue incidente) '
+(\(sintoma/interrupcao\) de problema \(causa-raiz\), usa SLA para governanca de) '
+(prazos e reduz o MTTR via Base de Conhecimento. \(Nota minima 7,0 na) '
+(plataforma CAMPUS IA\).) '
+ET
+endstream
+endobj
+14 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 15
+0000000000 65535 f 
+0000000009 0000 n 
+0000000058 0000 n 
+0000000134 0000 n 
+0000000260 0000 n 
+0000001742 0000 n 
+0000001839 0000 n 
+0000001965 0000 n 
+0000003010 0000 n 
+0000003107 0000 n 
+0000003235 0000 n 
+0000004240 0000 n 
+0000004338 0000 n 
+0000004467 0000 n 
+0000006434 0000 n 
+trailer
+<< /Size 15 /Root 1 0 R >>
+startxref
+6532
+%%EOF

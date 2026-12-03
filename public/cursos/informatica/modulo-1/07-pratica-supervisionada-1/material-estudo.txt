@@ -1,0 +1,54 @@
+# TI-107 — PRÁTICA PROFISSIONAL SUPERVISIONADA I
+# Técnico de Nível Médio em Informática — Pré-Curso CAMPUS IA (200 HORAS NA CAMPUS IA)
+# MÓDULO: Módulo I | CARGA HORÁRIA CAMPUS IA: 10 HORAS
+# REFERÊNCIA CURRICULAR OFICIAL: Matriz de 1.200 horas totais (400h por módulo), preservada apenas como referência curricular.
+
+--- Página 1: Secao 1: Ementa, Topicos e Subtopicos — TI-107: Prática Profissional Supervisionada I
+Integração prática dos conteúdos do Módulo I: diagnóstico e manutenção de estações de trabalho, configuração de sistema operacional, atendimento técnico ético e entrega de relatório técnico documentado.
+
+Topicos estruturados:
+1.1 Integração aplicada: hardware, sistemas operacionais, lógica e postura profissional
+1.2 Execução supervisionada de checklist de diagnóstico, backup e implantação de estação
+1.3 Registro de Ordem de Serviço (OS) técnica e controle de conformidade
+1.4 Elaboração de relatório técnico consolidado das atividades do Módulo I
+
+Competencias esperadas:
+- Executar procedimentos supervisionados de montagem, formatação, backup e validação de estações
+- Aplicar algoritmos simples de automação e organização de ordens de serviço técnicas
+- Registrar evidências, checklists e lições aprendidas em relatório técnico padronizado
+
+--- Página 2: Secao 2: Explicacao Didatica, Exemplo Pratico e Aplicacoes Profissionais
+Exemplo de Ordem de Serviço preenchida: Ativo #LAB-014 | Sintoma: reinicializações aleatórias | Diagnóstico: temperatura de CPU em 94°C por cooler obstruído | Ação: limpeza preventiva, aplicação de pasta térmica e teste de estresse por 20 min (máx. 64°C) | Status: validado com assinatura do usuário.
+
+Aplicacoes profissionais:
+Vivência prática inicial em ambientes de suporte técnico, laboratórios de informática e centrais de manutenção.
+
+--- Página 3: Secao 3: Atividades de Fixacao, Exercicios Praticos e Recursos Complementares
+Exercicios praticos:
+Exercício 1: Preencha um modelo completo de Ordem de Serviço simulando troca de SSD e restauração de sistema.
+Exercício 2: Elabore um relatório técnico de 1 página documentando fluxo de atendimento ético e técnico.
+
+Materiais complementares e status de videoaula:
+Leitura complementar: Modelos institucionais de Ordem de Serviço e listas de verificação de bancada. Videoaula expositiva institucional: pendente de gravação pelo estúdio.
+
+--- Página 4: Secao 4: Questionario de Avaliacao e Gabarito Comentado
+1. Antes de formatar ou reinstalar o sistema operacional em uma estação de usuário na prática supervisionada, qual etapa é obrigatória?
+  A) Apagar todas as partições imediatamente para ganhar tempo.
+  B) Realizar inventário dos aplicativos necessários e backup verificado dos dados do usuário.
+  C) Desativar a senha de administrador permanentemente.
+Gabarito: Alternativa B
+
+2. Após montar e instalar o sistema operacional em um computador, o que o checklist de entrega deve validar?
+  A) Reconhecimento correto de CPU/RAM/disco, drivers atualizados, conectividade de rede, temperatura estável e ativação de proteção básica.
+  B) Apenas se o LED frontal acende.
+  C) Somente a troca do papel de parede.
+Gabarito: Alternativa A
+
+3. Qual é a função do relatório técnico da Prática Profissional Supervisionada I?
+  A) Registrar diagnóstico inicial, procedimentos executados, evidências de testes e recomendações de manutenção ao cliente/orientador.
+  B) Servir apenas como folha de assinatura em branco.
+  C) Substituir o certificado de conclusão do curso.
+Gabarito: Alternativa A
+
+Criterio de correcao e justificativa: Na prática técnica de suporte, backup validado antes de qualquer intervenção, checklist pós-serviço e relatório documentado garantem segurança e rastreabilidade. (Nota minima 7,0 na plataforma CAMPUS IA).
+

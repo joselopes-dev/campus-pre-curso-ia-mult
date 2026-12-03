@@ -1,0 +1,184 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 6 0 R 9 0 R 12 0 R] /Count 4 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 1485 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([TI-106: METODOLOGIA PARA ELABORACAO DE PROJETOS TECNICOS - PAGINA 1]) '
+(Tecnico de Nivel Medio em Informatica   Pre-Curso CAMPUS IA \(200H NA CAMPUS) '
+(IA | MATRIZ OFICIAL 1.200H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL   PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Curricular Oficial: 1.200h \(400h/modulo\) | Pre-Curso CAMPUS IA:) '
+(200h \(20 x 10h\)) '
+(Secao 1: Ementa, Topicos e Subtopicos   TI-106: Metodologia para Elaboracao) '
+(de Projetos Tecnicos) '
+(Planejamento e estruturacao de projetos tecnicos em TI, definicao de escopo,) '
+(justificativa e cronograma, normas ABNT, levantamento de requisitos,) '
+(documentacao tecnica e apresentacao de resultados.) '
+(Topicos estruturados:) '
+(1.1 Ciclo de vida de projetos tecnicos: iniciacao, planejamento, execucao,) '
+(monitoramento e encerramento) '
+(1.2 Definicao de problema, justificativa, objetivos gerais e especificos e) '
+(escopo) '
+(1.3 Estrutura Analitica do Projeto \(EAP\), cronograma, orcamento e gestao de) '
+(riscos) '
+(1.4 Redacao tecnica conforme normas ABNT \(NBR 14724 / NBR 6023\) e) '
+(apresentacao de projetos) '
+(Competencias esperadas:) '
+(- Estruturar projetos tecnicos com problema, objetivos, metodologia,) '
+(cronograma e referencias ABNT) '
+(- Documentar especificacoes tecnicas, orcamentos de hardware/software e) '
+(analise de viabilidade) '
+(- Comunicar solucoes tecnologicas por meio de relatorios claros e) '
+(apresentacoes estruturadas) '
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 8 0 R >> >> >>
+endobj
+7 0 obj
+<< /Length 1017 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([TI-106: METODOLOGIA PARA ELABORACAO DE PROJETOS TECNICOS - PAGINA 2]) '
+(Tecnico de Nivel Medio em Informatica   Pre-Curso CAMPUS IA \(200H NA CAMPUS) '
+(IA | MATRIZ OFICIAL 1.200H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL   PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Curricular Oficial: 1.200h \(400h/modulo\) | Pre-Curso CAMPUS IA:) '
+(200h \(20 x 10h\)) '
+(Secao 2: Explicacao Didatica, Exemplo Pratico e Aplicacoes Profissionais) '
+(Exemplo de estrutura de escopo tecnico: Problema -> "Laboratorio escolar sem) '
+(controle de inventario de maquinas"; Objetivo Geral -> "Implantar sistema) '
+(web local de inventario com registro de manutencoes"; Entregaveis -> \(1\)) '
+(Levantamento de 30 maquinas; \(2\) Banco SQL normalizado; \(3\) Interface de) '
+(consulta; \(4\) Manual do operador.) '
+(Aplicacoes profissionais:) '
+(Elaboracao de propostas de implantacao de sistemas e redes, documentacao de) '
+(TCC/praticas supervisionadas e comunicacao com gestores.) '
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 10 0 R /Resources << /Font << /F1 11 0 R >> >> >>
+endobj
+10 0 obj
+<< /Length 982 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([TI-106: METODOLOGIA PARA ELABORACAO DE PROJETOS TECNICOS - PAGINA 3]) '
+(Tecnico de Nivel Medio em Informatica   Pre-Curso CAMPUS IA \(200H NA CAMPUS) '
+(IA | MATRIZ OFICIAL 1.200H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL   PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Curricular Oficial: 1.200h \(400h/modulo\) | Pre-Curso CAMPUS IA:) '
+(200h \(20 x 10h\)) '
+(Secao 3: Atividades de Fixacao, Exercicios Praticos e Recursos) '
+(Complementares) '
+(Exercicios praticos:) '
+(Exercicio 1: Redija objetivo geral e 3 objetivos especificos mensuraveis) '
+(para um projeto de modernizacao de rede.) '
+(Exercicio 2: Formate 3 referencias bibliograficas tecnicas seguindo a NBR) '
+(6023 da ABNT.) '
+(Materiais complementares e status de videoaula:) '
+(Leitura complementar: Guia PMBOK \(conceitos fundamentais de escopo e EAP\) e) '
+(manuais de normalizacao ABNT. Videoaula expositiva institucional: pendente) '
+(de gravacao pelo estudio.) '
+ET
+endstream
+endobj
+11 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+12 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 13 0 R /Resources << /Font << /F1 14 0 R >> >> >>
+endobj
+13 0 obj
+<< /Length 1810 >>
+stream
+BT
+/F1 10.5 Tf
+45 742 Td
+14 TL
+([TI-106: METODOLOGIA PARA ELABORACAO DE PROJETOS TECNICOS - PAGINA 4]) '
+(Tecnico de Nivel Medio em Informatica   Pre-Curso CAMPUS IA \(200H NA CAMPUS) '
+(IA | MATRIZ OFICIAL 1.200H REF.\)) '
+(MATERIAL DIDATICO INSTITUCIONAL   PRE-CURSO CAMPUS IA \(10H POR COMPONENTE\)) '
+(Referencia Curricular Oficial: 1.200h \(400h/modulo\) | Pre-Curso CAMPUS IA:) '
+(200h \(20 x 10h\)) '
+(Secao 4: Questionario de Avaliacao e Gabarito Comentado) '
+(1. Em um projeto tecnico de Informatica, o que deve constar na secao de) '
+(Escopo e Objetivos?) '
+(A\) Apenas opinioes pessoais sem definicao de entregas ou prazos.) '
+(B\) Delimitacao clara do problema, objetivo geral, objetivos especificos) '
+(mensuraveis e fronteiras do que sera entregue.) '
+(C\) Somente o preco de venda sem explicar o produto.) '
+(Gabarito: Alternativa B) '
+(2. Para que serve a EAP \(Estrutura Analitica do Projeto\) ou cronograma de) '
+(marcos em projetos de TI?) '
+(A\) Dividir o projeto em pacotes de trabalho menores, facilitando estimativa) '
+(de prazos, responsaveis e acompanhamento.) '
+(B\) Impedir alteracoes controladas de requisitos.) '
+(C\) Substituir a documentacao de testes.) '
+(Gabarito: Alternativa A) '
+(3. Qual norma e pratica academica garante integridade documental em) '
+(relatorios tecnicos brasileiros?) '
+(A\) Citacao correta de fontes e formatacao padronizada segundo as normas da) '
+(ABNT.) '
+(B\) Copiar textos tecnicos da internet sem referencia bibliografica.) '
+(C\) Omitir metodologia e resultados obtidos.) '
+(Gabarito: Alternativa A) '
+(Criterio de correcao e justificativa: Projetos tecnicos bem estruturados) '
+(definem escopo mensuravel, quebram atividades em cronogramas/EAP e citam) '
+(referencias segundo padroes da ABNT. \(Nota minima 7,0 na plataforma CAMPUS) '
+(IA\).) '
+ET
+endstream
+endobj
+14 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+xref
+0 15
+0000000000 65535 f 
+0000000009 0000 n 
+0000000058 0000 n 
+0000000134 0000 n 
+0000000260 0000 n 
+0000001797 0000 n 
+0000001894 0000 n 
+0000002020 0000 n 
+0000003089 0000 n 
+0000003186 0000 n 
+0000003314 0000 n 
+0000004348 0000 n 
+0000004446 0000 n 
+0000004575 0000 n 
+0000006438 0000 n 
+trailer
+<< /Size 15 /Root 1 0 R >>
+startxref
+6536
+%%EOF
